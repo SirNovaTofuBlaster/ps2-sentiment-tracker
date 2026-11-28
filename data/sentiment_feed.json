@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-11-28 16:29:03 UTC",
+  "last_updated": "2026-11-28 16:42:10 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming God of War II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752663535",
+      "matched_game": "God of War II",
+      "matched_games": [
+        "God of War II"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-28 16:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752662701",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-28 16:15 UTC"
+    },
     {
       "headline": "So, Did GTA 6 Live up to the Hype?",
       "source": "Polygon.com",
@@ -175,19 +213,20 @@
       "timestamp": "2026-11-28 15:34 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Kingdom Hearts II and God of War",
+      "headline": "Thread on /v/ naming Zone of the Enders, God of War, Devil May Cry 3: Dante's Awakening and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752659763",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "Zone of the Enders",
       "matched_games": [
+        "Zone of the Enders",
+        "God of War",
         "Devil May Cry 3: Dante's Awakening",
-        "Kingdom Hearts II",
-        "God of War"
+        "Kingdom Hearts II"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -215,14 +254,15 @@
       "timestamp": "2026-11-28 15:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming 50 Cent: Bulletproof",
+      "headline": "Thread on /v/ naming 50 Cent: Bulletproof and The Shield",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752659668",
       "matched_game": "50 Cent: Bulletproof",
       "matched_games": [
-        "50 Cent: Bulletproof"
+        "50 Cent: Bulletproof",
+        "The Shield"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1313,6 +1353,25 @@
       "views": 219
     },
     {
+      "headline": "Thread on /v/ naming God Hand",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752648002",
+      "matched_game": "God Hand",
+      "matched_games": [
+        "God Hand"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-28 10:31 UTC"
+    },
+    {
       "headline": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
       "source": "Polygon.com",
       "source_type": "news",
@@ -1620,14 +1679,15 @@
       "timestamp": "2026-11-28 10:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Deus Ex",
+      "headline": "Thread on /vg/ naming Deus Ex and Silent Hill 3",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/589279329",
       "matched_game": "Deus Ex",
       "matched_games": [
-        "Deus Ex"
+        "Deus Ex",
+        "Silent Hill 3"
       ],
       "match_score": 100,
       "match_method": "exact",
@@ -2166,18 +2226,18 @@
       "timestamp": "2026-11-28 05:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Odin Sphere, King's Field IV, Yakuza and 2 more",
+      "headline": "Thread on /v/ naming God Hand, King's Field IV, Yakuza and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752637905",
-      "matched_game": "Odin Sphere",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Odin Sphere",
+        "God Hand",
         "King's Field IV",
         "Yakuza",
-        "Eternal Ring",
-        "God Hand"
+        "Odin Sphere",
+        "Eternal Ring"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -177519,165 +177579,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-14 16:42 UTC"
-    },
-    {
-      "headline": "NVIDIA’s PC Gaming Technology Milestones - A little history for newcomers, and a trip down memory lane for those who were there.",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xw6r1j/nvidias_pc_gaming_technology_milestones_a_little/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:36 UTC"
-    },
-    {
-      "headline": "What's a game you can play over and over again and NEVER get tired of?",
-      "source": "r/gamingsuggestions",
-      "source_type": "reddit",
-      "feed": "reddit:gamingsuggestions",
-      "link": "https://www.reddit.com/r/gamingsuggestions/comments/1xw6q4w/whats_a_game_you_can_play_over_and_over_again_and/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex, Alone in the Dark, Half-Life and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751605164",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Alone in the Dark",
-        "Half-Life",
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:35 UTC"
-    },
-    {
-      "headline": "10 Near-Perfect Nintendo Switch Games Nobody Played",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/best-switch-hidden-gems/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:34 UTC"
-    },
-    {
-      "headline": "Is This an ok Voltage Curve?",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xw6o0s/is_this_an_ok_voltage_curve/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:33 UTC"
-    },
-    {
-      "headline": "I made a GIF showing the creation process of my Alien DJ pixel art",
-      "source": "r/retrogaming",
-      "source_type": "reddit",
-      "feed": "reddit:retrogaming",
-      "link": "https://www.reddit.com/r/retrogaming/comments/1xw6nvg/i_made_a_gif_showing_the_creation_process_of_my/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:32 UTC"
-    },
-    {
-      "headline": "Lost my ps5, finally getting a new one",
-      "source": "r/playstation",
-      "source_type": "reddit",
-      "feed": "reddit:playstation",
-      "link": "https://www.reddit.com/r/playstation/comments/1xw6mrj/lost_my_ps5_finally_getting_a_new_one/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:31 UTC"
-    },
-    {
-      "headline": "My PC will be 6 years old this January! Anyone else running an old PC?",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xw6m7k/my_pc_will_be_6_years_old_this_january_anyone/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:31 UTC"
-    },
-    {
-      "headline": "When GTA 5 Took On Zuckerberg and Won - Art of the Level",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=bxVx8AAkOno",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-14 16:30 UTC",
-      "views": 58822
     }
   ]
 }
