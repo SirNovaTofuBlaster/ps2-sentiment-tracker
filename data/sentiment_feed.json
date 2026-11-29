@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 14:19:47 UTC",
+  "last_updated": "2026-11-29 14:33:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -660,14 +660,15 @@
       "timestamp": "2026-11-29 11:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims",
+      "headline": "Thread on /v/ naming The Sims and The Hulk",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752721591",
       "matched_game": "The Sims",
       "matched_games": [
-        "The Sims"
+        "The Sims",
+        "The Hulk"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1265,6 +1266,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 07:58 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752715127",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 07:42 UTC"
     },
     {
       "headline": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
@@ -165119,161 +165139,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-15 14:37 UTC"
-    },
-    {
-      "headline": "This RTS inspired by Star Wars: Empire at War promises colossal space encounters and planetary battles with 'hundreds of thousands of units'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/rts/this-rts-inspired-by-star-wars-empire-at-war-promises-colossal-space-encounters-and-planetary-battles-with-hundreds-of-thousands-of-units/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751667365",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
-      "matched_games": [
-        "Devil May Cry 3: Dante's Awakening"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:29 UTC"
-    },
-    {
-      "headline": "Aut'ork - Rainbow lotus studio - an auto-battler where you build an army from the ground up",
-      "source": "r/Games",
-      "source_type": "reddit",
-      "feed": "reddit:games",
-      "link": "https://www.reddit.com/r/Games/comments/1xwwucm/autork_rainbow_lotus_studio_an_autobattler_where/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:28 UTC"
-    },
-    {
-      "headline": "Is this real?",
-      "source": "r/gameverifying",
-      "source_type": "reddit",
-      "feed": "reddit:gameverifying",
-      "link": "https://www.reddit.com/r/gameverifying/comments/1xwwsqf/is_this_real/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:26 UTC"
-    },
-    {
-      "headline": "Sky Duel - TuxViper - 1v1 retro pixel-art biplane dogfight",
-      "source": "r/Games",
-      "source_type": "reddit",
-      "feed": "reddit:games",
-      "link": "https://www.reddit.com/r/Games/comments/1xwwroo/sky_duel_tuxviper_1v1_retro_pixelart_biplane/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:24 UTC"
-    },
-    {
-      "headline": "Picked this up",
-      "source": "r/PlaystationCollectors",
-      "source_type": "reddit",
-      "feed": "reddit:playstationcollectors",
-      "link": "https://www.reddit.com/r/PlaystationCollectors/comments/1xwwq71/picked_this_up/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:23 UTC"
-    },
-    {
-      "headline": "Mine a little - PotDev - Incremental game anout mining",
-      "source": "r/Games",
-      "source_type": "reddit",
-      "feed": "reddit:games",
-      "link": "https://www.reddit.com/r/Games/comments/1xwwq6a/mine_a_little_potdev_incremental_game_anout_mining/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:23 UTC"
-    },
-    {
-      "headline": "any good multi-player open world games for women? no shooters.",
-      "source": "r/gamingsuggestions",
-      "source_type": "reddit",
-      "feed": "reddit:gamingsuggestions",
-      "link": "https://www.reddit.com/r/gamingsuggestions/comments/1xwwpfy/any_good_multiplayer_open_world_games_for_women/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:22 UTC"
-    },
-    {
-      "headline": "Pickups for this week. Pretty good haul I think.",
-      "source": "r/gamecollecting",
-      "source_type": "reddit",
-      "feed": "reddit:gamecollecting",
-      "link": "https://www.reddit.com/r/gamecollecting/comments/1xwwo4q/pickups_for_this_week_pretty_good_haul_i_think/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 14:20 UTC"
     }
   ]
 }
