@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 06:27:58 UTC",
+  "last_updated": "2026-11-29 06:38:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -40,15 +40,15 @@
       "views": 989
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Grand Theft Auto III",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752709489",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
-        "Grand Theft Auto III",
-        "Grand Theft Auto: San Andreas"
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -282,6 +282,27 @@
       "hype": 0,
       "timestamp": "2026-11-29 04:21 UTC",
       "views": 13481
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts, Teen Titans and The Punisher",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752706076",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "Teen Titans",
+        "The Punisher"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 04:09 UTC"
     },
     {
       "headline": "Boxed Nintendo 64 Games",
@@ -1002,20 +1023,20 @@
       "timestamp": "2026-11-29 00:19 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Silent Hill 3, Half-Life, Black and 1 more",
+      "headline": "Thread on /vr/ naming Half-Life, Black, Medal of Honor Frontline and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12959359",
-      "matched_game": "Silent Hill 3",
+      "matched_game": "Half-Life",
       "matched_games": [
-        "Silent Hill 3",
         "Half-Life",
         "Black",
-        "Medal of Honor Frontline"
+        "Medal of Honor Frontline",
+        "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1836,22 +1857,23 @@
       "timestamp": "2026-11-28 20:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow of the Colossus, Final Fantasy X, Spider-Man and 3 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Final Fantasy X, Spider-Man and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752679858",
-      "matched_game": "Shadow of the Colossus",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Shadow of the Colossus",
+        "Resident Evil 4",
         "Final Fantasy X",
         "Spider-Man",
-        "Resident Evil 4",
         "Ty the Tasmanian Tiger",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Shadow of the Colossus",
+        "Red Faction"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5584,7 +5606,7 @@
       "timestamp": "2026-11-28 09:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Crouching Tiger Hidden Dragon and SoulCalibur III",
+      "headline": "Thread on /v/ naming Crouching Tiger Hidden Dragon, SoulCalibur III and Jackie Chan Adventures",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -5592,7 +5614,8 @@
       "matched_game": "Crouching Tiger Hidden Dragon",
       "matched_games": [
         "Crouching Tiger Hidden Dragon",
-        "SoulCalibur III"
+        "SoulCalibur III",
+        "Jackie Chan Adventures"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -168836,110 +168859,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-15 06:46 UTC"
-    },
-    {
-      "headline": "Xbox Game Pass",
-      "source": "r/SteamDeck",
-      "source_type": "reddit",
-      "feed": "reddit:steamdeck",
-      "link": "https://www.reddit.com/r/SteamDeck/comments/1xwojoa/xbox_game_pass/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751651036",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:30 UTC"
-    },
-    {
-      "headline": "Minecraft Is Getting Joy-Con Mouse Controls On Switch 2 In A Future Update",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/minecraft-is-getting-joy-con-mouse-controls-on-switch-2-in-a-future-update",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:30 UTC"
-    },
-    {
-      "headline": "OMG the legends are true!",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xwofu7/omg_the_legends_are_true/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:29 UTC"
-    },
-    {
-      "headline": "What games are out there where you can drive a car, but also walk around the map?",
-      "source": "r/gamingsuggestions",
-      "source_type": "reddit",
-      "feed": "reddit:gamingsuggestions",
-      "link": "https://www.reddit.com/r/gamingsuggestions/comments/1xwoetq/what_games_are_out_there_where_you_can_drive_a/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:27 UTC"
-    },
-    {
-      "headline": "Insanely Good How this Pc port is - PGR 4 Edition 2026",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xwoefl/insanely_good_how_this_pc_port_is_pgr_4_edition/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 06:27 UTC"
     }
   ]
 }
