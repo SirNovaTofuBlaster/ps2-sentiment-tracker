@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 18:10:51 UTC",
+  "last_updated": "2026-11-29 18:24:54 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -19,6 +19,25 @@
       "hype": 0,
       "timestamp": "2026-11-29 18:00 UTC",
       "views": 18
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752740825",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 18:00 UTC"
     },
     {
       "headline": "RuneScape hack exposes player account emails and encrypted passwords, potentially affecting millions",
@@ -55,14 +74,15 @@
       "timestamp": "2026-11-29 17:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752739352",
       "matched_game": "Grand Theft Auto: Vice City",
       "matched_games": [
-        "Grand Theft Auto: Vice City"
+        "Grand Theft Auto: Vice City",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1031,18 +1051,19 @@
       "timestamp": "2026-11-29 15:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and God Hand",
+      "headline": "Thread on /v/ naming Devil May Cry, God Hand and Devil May Cry 3: Dante's Awakening",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752730518",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "Devil May Cry",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
-        "God Hand"
+        "Devil May Cry",
+        "God Hand",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1931,6 +1952,25 @@
       "timestamp": "2026-11-29 11:43 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752722737",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 11:38 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -2817,15 +2857,58 @@
       "timestamp": "2026-11-29 06:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Marvel vs. Capcom 2 and Sniper Elite",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Final Fantasy X, Final Fantasy XII and 1 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752712257",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "Final Fantasy X",
+        "Final Fantasy XII",
+        "Kingdom Hearts II"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 06:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex and Okami",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752711601",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-29 06:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XI, Sniper Elite and Marvel vs. Capcom 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752710510",
-      "matched_game": "Marvel vs. Capcom 2",
+      "matched_game": "Final Fantasy XI",
       "matched_games": [
-        "Marvel vs. Capcom 2",
-        "Sniper Elite"
+        "Final Fantasy XI",
+        "Sniper Elite",
+        "Marvel vs. Capcom 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -161716,218 +161799,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-15 18:25 UTC"
-    },
-    {
-      "headline": "Has anyone built a custom Steam Machine?",
-      "source": "r/SteamDeck",
-      "source_type": "reddit",
-      "feed": "reddit:steamdeck",
-      "link": "https://www.reddit.com/r/SteamDeck/comments/1xx2pl4/has_anyone_built_a_custom_steam_machine/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:23 UTC"
-    },
-    {
-      "headline": "Happy 22nd Anniversary to Need For Speed Underground 2",
-      "source": "r/ps2",
-      "source_type": "reddit",
-      "feed": "reddit:ps2",
-      "link": "https://www.reddit.com/r/ps2/comments/1xx2puf/happy_22nd_anniversary_to_need_for_speed/",
-      "matched_game": "Need for Speed Underground 2",
-      "matched_games": [
-        "Need for Speed Underground 2"
-      ],
-      "match_score": 92,
-      "match_method": "variant",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:23 UTC"
-    },
-    {
-      "headline": "Creating a family account for multiple Switch consoles",
-      "source": "r/NintendoSwitch",
-      "source_type": "reddit",
-      "feed": "reddit:nintendoswitch",
-      "link": "https://www.reddit.com/r/NintendoSwitch/comments/1xx2ouc/creating_a_family_account_for_multiple_switch/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:22 UTC"
-    },
-    {
-      "headline": "TARZAN",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/tmkFiOAWh7Y",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:22 UTC",
-      "views": 1278
-    },
-    {
-      "headline": "Latest acquisitions (Japanese titles)",
-      "source": "r/gamecollecting",
-      "source_type": "reddit",
-      "feed": "reddit:gamecollecting",
-      "link": "https://www.reddit.com/r/gamecollecting/comments/1xx2okb/latest_acquisitions_japanese_titles/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:22 UTC"
-    },
-    {
-      "headline": "X-MEN WOLVERINE",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/T9dKGX-wBnk",
-      "matched_game": "X-Men Origins: Wolverine",
-      "matched_games": [
-        "X-Men Origins: Wolverine"
-      ],
-      "match_score": 92,
-      "match_method": "variant",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:21 UTC",
-      "views": 1505
-    },
-    {
-      "headline": "Decent Costco Buy?",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xx2kf8/decent_costco_buy/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:17 UTC"
-    },
-    {
-      "headline": "It's Time To Get Real About This...",
-      "source": "YouTube: RGT 85",
-      "source_type": "youtube",
-      "feed": "youtube:UCA5RGaQc-a8tIX_AqTTmWdw",
-      "link": "https://www.youtube.com/watch?v=apvD74KC22c",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:16 UTC",
-      "views": 87206
-    },
-    {
-      "headline": "Yule Dads - A festive party game where Dads ride shopping trolleys and fight for the last presents on Christmas Eve",
-      "source": "r/Games",
-      "source_type": "reddit",
-      "feed": "reddit:games",
-      "link": "https://www.reddit.com/r/Games/comments/1xx2h9y/yule_dads_a_festive_party_game_where_dads_ride/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:14 UTC"
-    },
-    {
-      "headline": "How to ride a Sam Altman",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xx2h82/how_to_ride_a_sam_altman/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:14 UTC"
-    },
-    {
-      "headline": "Completing This Pokemon 3DS Console",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/8zxHz2eHAvQ",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:14 UTC",
-      "views": 7159
-    },
-    {
-      "headline": "Kill Fee - Solo dev - Hotline Miami meets a cyberpunk Rainbow Six",
-      "source": "r/Games",
-      "source_type": "reddit",
-      "feed": "reddit:games",
-      "link": "https://www.reddit.com/r/Games/comments/1xx2gq8/kill_fee_solo_dev_hotline_miami_meets_a_cyberpunk/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-15 18:13 UTC"
     }
   ]
 }
