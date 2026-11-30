@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-11-30 13:19:15 UTC",
+  "last_updated": "2026-11-30 13:27:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Sonic Heroes",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/589506095",
+      "matched_game": "Sonic Heroes",
+      "matched_games": [
+        "Sonic Heroes"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-30 13:16 UTC"
+    },
     {
       "headline": "GTA 6 chega aos 120 fps numa PS5 Pro desbloqueada e quase parece real com NVIDIA DLSS 5",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -159,7 +178,7 @@
       "timestamp": "2026-11-30 12:43 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3, Silent Hill 2, Resident Evil 4 and 1 more",
+      "headline": "Thread on /v/ naming Silent Hill 3, Silent Hill 4: The Room, Silent Hill 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -167,9 +186,9 @@
       "matched_game": "Silent Hill 3",
       "matched_games": [
         "Silent Hill 3",
+        "Silent Hill 4: The Room",
         "Silent Hill 2",
-        "Resident Evil 4",
-        "Silent Hill 4: The Room"
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2078,17 +2097,21 @@
       "timestamp": "2026-11-30 04:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Outbreak",
+      "headline": "Thread on /v/ naming ICO, Resident Evil Outbreak, Odin Sphere and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752778380",
-      "matched_game": "Resident Evil Outbreak",
+      "matched_game": "ICO",
       "matched_games": [
-        "Resident Evil Outbreak"
+        "ICO",
+        "Resident Evil Outbreak",
+        "Odin Sphere",
+        "Sonic Unleashed",
+        "Burnout 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -151261,108 +151284,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-16 13:28 UTC"
-    },
-    {
-      "headline": "Final Fantasy 7 Remake Director Confirms He Doesn’t Let Fans’ Reactions Shape His Games",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/final-fantasy-7-director-naoki-hamaguchi/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-16 13:24 UTC"
-    },
-    {
-      "headline": "How to play games with no native controller support on Xbox Ally handheld",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xxp73r/how_to_play_games_with_no_native_controller/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-16 13:21 UTC"
-    },
-    {
-      "headline": "Can GTA 6 make $2 billion in its opening weekend? One industry analyst has run the numbers, and seems to think so",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/can-gta-6-make-2-billion-in-its-opening-weekend-one-industry-analyst-has-run-the-numbers-and-seems-to-think-so",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-16 13:20 UTC"
-    },
-    {
-      "headline": "too poor for a new gpu so i upgraded mine",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xxp558/too_poor_for_a_new_gpu_so_i_upgraded_mine/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-16 13:19 UTC"
-    },
-    {
-      "headline": "Clean HDMI Mod on a Fat PS2 5000x (work in progress)",
-      "source": "r/ps2homebrew",
-      "source_type": "reddit",
-      "feed": "reddit:ps2homebrew",
-      "link": "https://www.reddit.com/r/ps2homebrew/comments/1xxp57k/clean_hdmi_mod_on_a_fat_ps2_5000x_work_in_progress/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-16 13:19 UTC"
-    },
-    {
-      "headline": "Astrologers proclaim the week of reposting this masterpiece",
-      "source": "r/retrogaming",
-      "source_type": "reddit",
-      "feed": "reddit:retrogaming",
-      "link": "https://www.reddit.com/r/retrogaming/comments/1xxp5nr/astrologers_proclaim_the_week_of_reposting_this/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-16 13:19 UTC"
     }
   ]
 }
