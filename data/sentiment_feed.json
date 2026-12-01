@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 19:12:57 UTC",
+  "last_updated": "2026-12-01 19:21:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -153,7 +153,7 @@
         "Shadow of the Colossus"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1952,6 +1952,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-01 16:23 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Punisher",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752875151",
+      "matched_game": "The Punisher",
+      "matched_games": [
+        "The Punisher"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 16:23 UTC"
     },
@@ -7824,18 +7843,19 @@
       "timestamp": "2026-12-01 06:53 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Persona 4, Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752852478",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Persona 4",
       "matched_games": [
-        "Final Fantasy X",
-        "Kingdom Hearts"
+        "Persona 4",
+        "Kingdom Hearts",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -9374,19 +9394,19 @@
       "timestamp": "2026-12-01 00:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Zone of the Enders, Marvel vs. Capcom 2, Grand Theft Auto: San Andreas and 3 more",
+      "headline": "Thread on /v/ naming Marvel vs. Capcom 2, Grand Theft Auto: San Andreas, Samurai Warriors and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752834657",
-      "matched_game": "Zone of the Enders",
+      "matched_game": "Marvel vs. Capcom 2",
       "matched_games": [
-        "Zone of the Enders",
         "Marvel vs. Capcom 2",
         "Grand Theft Auto: San Andreas",
         "Samurai Warriors",
         "God Hand",
-        "Phantasy Star Universe"
+        "Phantasy Star Universe",
+        "Zone of the Enders"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135269,93 +135289,6 @@
       "sentiment": 50,
       "hype": 2,
       "timestamp": "2026-11-17 19:22 UTC"
-    },
-    {
-      "headline": "What Does It Take For World Of Warcraft To Be Nominated At The Game Awards?",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/what-does-it-take-for-world-of-warcraft-to-be-nominated-at-the-game-awards/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 19:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Sniper Elite",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751813960",
-      "matched_game": "Sniper Elite",
-      "matched_games": [
-        "Sniper Elite"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 19:18 UTC"
-    },
-    {
-      "headline": "Ex-CEO Jensen Huang Says He’d Be ‘Honored’ To Return To Nvidia But The AI Tech Giant Is Saying No Thanks",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/ex-ceo-jensen-huang-says-hed-be-honored-to-return-to-nvidia-but-the-ai-tech-giant-is-saying-no-thanks-2000757760",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 19:15 UTC"
-    },
-    {
-      "headline": "Mass Effect Spiritual Successor Exodus Has Revealed Its Version Of FemShep And I Have A Couple Of Questions",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/mass-effect-spiritual-successor-exodus-has-revealed-its-version-of-femshep-and-i-have-a-couple-of-questions-2000757696",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 19:13 UTC"
-    },
-    {
-      "headline": "Game Awards Nominees 2026 Live Reaction - Kinda Funny Games Daily 11.17.26",
-      "source": "Podcast: Kinda Funny Games Daily: Video Games News Podcast",
-      "source_type": "podcast",
-      "feed": "https://feeds.megaphone.fm/ROOSTER8838278962",
-      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA4903786693.mp3",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 19:13 UTC"
     }
   ]
 }
