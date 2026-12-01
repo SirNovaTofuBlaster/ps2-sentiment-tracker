@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 23:27:55 UTC",
+  "last_updated": "2026-12-01 23:55:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -158,6 +158,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 60,
+      "hype": 0,
+      "timestamp": "2026-12-01 22:58 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752900864",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 22:58 UTC"
     },
@@ -556,6 +575,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 21:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Batman Begins",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752896238",
+      "matched_game": "Batman Begins",
+      "matched_games": [
+        "Batman Begins"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 21:43 UTC"
     },
     {
       "headline": "'The Super Mario Galaxy Movie’ Soars to No. 1 on Netflix After Just One Day",
@@ -1384,17 +1422,19 @@
       "timestamp": "2026-12-01 19:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming Resident Evil 4, God Hand and Katamari Damacy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752888102",
-      "matched_game": "God Hand",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "God Hand"
+        "Resident Evil 4",
+        "God Hand",
+        "Katamari Damacy"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -6222,6 +6262,25 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-01 13:49 UTC"
+    },
+    {
+      "headline": "Thread on /vrpg/ naming Monster Hunter",
+      "source": "4chan /vrpg/",
+      "source_type": "4chan",
+      "feed": "4chan:vrpg",
+      "link": "https://boards.4chan.org/vrpg/thread/4178200",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 13:47 UTC"
     },
     {
       "headline": "The Dark Queen of Mortholme - Announcement Trailer | PS5 Games",
@@ -135226,116 +135285,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-17 23:55 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751829754",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:53 UTC"
-    },
-    {
-      "headline": "The Games Industry Is Losing Its Mind",
-      "source": "YouTube: Bellular News",
-      "source_type": "youtube",
-      "feed": "youtube:UC3nPaf5MeeDTHA2JN7clidg",
-      "link": "https://www.youtube.com/watch?v=914ejh6CJ7s",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:49 UTC",
-      "views": 1062442
-    },
-    {
-      "headline": "BioWare Is Dead, But Mass Effect’s Spiritual Successor Exodus Just Gave Us A Glimpse of A Spicy Romance",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/bioware-is-dead-but-mass-effects-spiritual-successor-exodus-just-gave-us-a-glimpse-of-a-spicy-romance/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:46 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Special Forces and Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751829076",
-      "matched_game": "Special Forces",
-      "matched_games": [
-        "Special Forces",
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:41 UTC"
-    },
-    {
-      "headline": "NBA 2K27 x GTA 6: Vice City llega a la Temporada 3 con cosméticos y acceso gratis en GTA+",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/grand-theft-auto-vi/115391/nba-2k27-temporada-3-vice-city-gta-6-rockstar-games",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Arcana Heart",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751828486",
-      "matched_game": "Arcana Heart",
-      "matched_games": [
-        "Arcana Heart"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 23:30 UTC"
     }
   ]
 }
