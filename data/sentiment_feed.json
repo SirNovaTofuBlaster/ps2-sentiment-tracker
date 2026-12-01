@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 04:45:56 UTC",
+  "last_updated": "2026-12-01 04:54:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -127,6 +127,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 03:23 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752844778",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 03:22 UTC"
     },
     {
       "headline": "Thread on /vr/ naming Half-Life",
@@ -1982,6 +2001,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-11-30 21:58 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752826392",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-30 21:58 UTC"
     },
@@ -50425,13 +50463,14 @@
       "timestamp": "2026-11-25 06:41 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Katamari Damacy",
+      "headline": "Thread on /vr/ naming Half-Life and Katamari Damacy",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12953031",
-      "matched_game": "Katamari Damacy",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Katamari Damacy"
       ],
       "match_score": 100,
@@ -141174,83 +141213,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-17 04:56 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Blade 2 and Devil May Cry 3: Dante's Awakening",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751779609",
-      "matched_game": "Blade 2",
-      "matched_games": [
-        "Blade 2",
-        "Devil May Cry 3: Dante's Awakening"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 04:53 UTC"
-    },
-    {
-      "headline": "Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xybjpc/joint_statement_from_department_of_commerce_and/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 04:53 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X, Resident Evil 4, Shadow of the Colossus and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751779479",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Resident Evil 4",
-        "Shadow of the Colossus",
-        "Jak and Daxter: The Precursor Legacy",
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-17 04:49 UTC"
-    },
-    {
-      "headline": "\"They Never Even Unpacked the Racks\": Police Raid on Nvidia Partner Megaspeed Finds Empty Server Frames and Missing H100 GPUs Amid Allegations Chips Were Flown to China During Retail Shortages",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xybg6e/they_never_even_unpacked_the_racks_police_raid_on/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 04:48 UTC"
     }
   ]
 }
