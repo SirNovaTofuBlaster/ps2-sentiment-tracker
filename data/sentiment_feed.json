@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 12:29:05 UTC",
+  "last_updated": "2026-12-01 12:38:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -254,6 +254,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-01 12:02 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming G-Force",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752862473",
+      "matched_game": "G-Force",
+      "matched_games": [
+        "G-Force"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 12:02 UTC"
     },
@@ -1597,6 +1616,25 @@
       "timestamp": "2026-12-01 09:44 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752857728",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 09:43 UTC"
+    },
+    {
       "headline": "How an iOS Minecraft Launcher Actually Works",
       "source": "Forum: Lemmy games",
       "source_type": "forum",
@@ -2676,6 +2714,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-01 04:10 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Warriors Orochi",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752846638",
+      "matched_game": "Warriors Orochi",
+      "matched_games": [
+        "Warriors Orochi"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 04:04 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
@@ -138150,128 +138207,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-17 12:39 UTC"
-    },
-    {
-      "headline": "Disney Dreamlight Valley “The Keepsake Sea” update out this week, patch notes",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/disney-dreamlight-valley-the-keepsake-sea-update-out-this-week-patch-notes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:37 UTC"
-    },
-    {
-      "headline": "Should i go for this deal",
-      "source": "r/pcmasterrace",
-      "source_type": "reddit",
-      "feed": "reddit:pcmasterrace",
-      "link": "https://www.reddit.com/r/pcmasterrace/comments/1xyjcxg/should_i_go_for_this_deal/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:36 UTC"
-    },
-    {
-      "headline": "Zelda: Ocarina of Time Is Keeping Physical Games Alive, Sales Report Says",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-physical-sales/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:35 UTC"
-    },
-    {
-      "headline": "Anyone mods Dynasty Warriors 4 Xtreme Legends?",
-      "source": "r/PCSX2",
-      "source_type": "reddit",
-      "feed": "reddit:pcsx2",
-      "link": "https://www.reddit.com/r/PCSX2/comments/1xyjabr/anyone_mods_dynasty_warriors_4_xtreme_legends/",
-      "matched_game": "Dynasty Warriors 4: Xtreme Legends",
-      "matched_games": [
-        "Dynasty Warriors 4: Xtreme Legends"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:33 UTC"
-    },
-    {
-      "headline": "\"Games are best made by people\": The IWGB and other European unions publish joint manifesto calling on workers, employers and consumers to reject genAI",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/games-are-best-made-by-people-the-iwgb-and-other-european-unions-publish-joint-manifesto-calling-on-workers-employers-and-consumers-to-reject-genai",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:30 UTC"
-    },
-    {
-      "headline": "ROBLOX Pinky Promise Chapter 2 JUMPSCARE",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/watch?v=oafz3sLBhHw",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:29 UTC",
-      "views": 368
-    },
-    {
-      "headline": "Cierra un nuevo estudio indie poco más de un mes después de lanzar su juego: 'Esta es la realidad'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026321026/cierra-un-nuevo-estudio-indie-poco-mas-de-un-mes-despues-de-lanzar-su-juego-esta-es-la-realidad/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-17 12:29 UTC"
     }
   ]
 }
