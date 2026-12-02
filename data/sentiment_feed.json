@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 04:18:40 UTC",
+  "last_updated": "2026-12-02 04:46:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1004,6 +1004,25 @@
       "hype": 0,
       "timestamp": "2026-12-02 00:17 UTC",
       "views": 308
+    },
+    {
+      "headline": "Thread on /v/ naming Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752905579",
+      "matched_game": "Max Payne",
+      "matched_games": [
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 00:17 UTC"
     },
     {
       "headline": "ACE COMBAT ONLINE Season 2 Livestream",
@@ -10972,7 +10991,7 @@
       "timestamp": "2026-12-01 07:02 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Arcade, Iron Man, Spider-Man and 1 more",
+      "headline": "Thread on /v/ naming The Arcade, Ghost Rider, Iron Man and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -10980,6 +10999,7 @@
       "matched_game": "The Arcade",
       "matched_games": [
         "The Arcade",
+        "Ghost Rider",
         "Iron Man",
         "Spider-Man",
         "The Thing"
@@ -135279,83 +135299,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-18 04:56 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751843921",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:44 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming EyeToy, Sega Superstars and Sonic Riders",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12939316",
-      "matched_game": "EyeToy",
-      "matched_games": [
-        "EyeToy",
-        "Sega Superstars",
-        "Sonic Riders"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:41 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming God Hand",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751843775",
-      "matched_game": "God Hand",
-      "matched_games": [
-        "God Hand"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:41 UTC"
-    },
-    {
-      "headline": "Let's Play GTA IV (PS3) - Part 8",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/watch?v=R7l7YHpxa9o",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:22 UTC",
-      "views": 524
     }
   ]
 }
