@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 04:01:52 UTC",
+  "last_updated": "2026-12-02 04:15:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -6710,17 +6710,18 @@
       "views": 24325
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "headline": "Thread on /v/ naming The Sims and Grand Theft Auto III",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752870178",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "The Sims",
       "matched_games": [
+        "The Sims",
         "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -27596,7 +27597,7 @@
       "timestamp": "2026-11-29 04:31 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Kingdom Hearts, Kingdom Hearts II and Monsters Inc.",
+      "headline": "Thread on /vg/ naming Kingdom Hearts, Kingdom Hearts II, Monsters Inc. and 1 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -27605,7 +27606,8 @@
       "matched_games": [
         "Kingdom Hearts",
         "Kingdom Hearts II",
-        "Monsters Inc."
+        "Monsters Inc.",
+        "Shadow the Hedgehog"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135303,23 +135305,6 @@
       "hype": 0,
       "timestamp": "2026-11-18 04:22 UTC",
       "views": 524
-    },
-    {
-      "headline": "Infinity Nikki’s Latest Trailers Are Narrated By… Elon Musk’s Mom?",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54543669",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:13 UTC"
     }
   ]
 }
