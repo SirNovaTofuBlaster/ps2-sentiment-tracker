@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 07:53:42 UTC",
+  "last_updated": "2026-12-02 08:07:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -749,19 +749,19 @@
       "timestamp": "2026-12-02 01:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts II, King Arthur and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Kingdom Hearts II and King Arthur",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752910292",
-      "matched_game": "Kingdom Hearts II",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Kingdom Hearts II",
-        "King Arthur",
-        "Kingdom Hearts"
+        "King Arthur"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -11763,7 +11763,7 @@
       "views": 1625
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4 and Persona 3",
+      "headline": "Thread on /vg/ naming Persona 4, Persona 3 and Silent Hill 2",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -11771,7 +11771,8 @@
       "matched_game": "Persona 4",
       "matched_games": [
         "Persona 4",
-        "Persona 3"
+        "Persona 3",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135139,64 +135140,6 @@
       "hype": 0,
       "timestamp": "2026-11-18 08:09 UTC",
       "views": 500
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Resident Evil 4 and The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751850950",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
-      "matched_games": [
-        "Metal Gear Solid 3: Snake Eater",
-        "Resident Evil 4",
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 08:05 UTC"
-    },
-    {
-      "headline": "Beating EVERY PS2 Game #145 - OG Persona 4 (part 38)",
-      "source": "YouTube: PS2 or Die",
-      "source_type": "youtube",
-      "feed": "youtube:UC81naFdSS2bKzj51XDVltBQ",
-      "link": "https://www.youtube.com/watch?v=CW6gDZhdP1Y",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 07:59 UTC",
-      "views": 693
-    },
-    {
-      "headline": "Sony avisa: no podrás jugar a GTA 6 si no tienes PS5 actualizada a la última versión",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026322003/sony-avisa-no-podras-jugar-a-gta-6-si-no-tienes-ps5-actualizada-a-la-ultima-version/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 07:58 UTC"
     }
   ]
 }
