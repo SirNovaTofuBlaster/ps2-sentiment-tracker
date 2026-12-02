@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 23:08:29 UTC",
+  "last_updated": "2026-12-02 23:17:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -89,6 +89,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 22:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752966721",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 22:46 UTC"
     },
     {
       "headline": "All Resource Crusher Blueprint locations in Subnautica 2",
@@ -953,17 +972,19 @@
       "timestamp": "2026-12-02 19:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life, Monster Hunter, Resident Evil Code: Veronica X and 1 more",
+      "headline": "Thread on /v/ naming Heroes of Might and Magic, Monster Hunter, Half-Life and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752955732",
-      "matched_game": "Half-Life",
+      "matched_game": "Heroes of Might and Magic",
       "matched_games": [
-        "Half-Life",
+        "Heroes of Might and Magic",
         "Monster Hunter",
+        "Half-Life",
         "Resident Evil Code: Veronica X",
-        "Xenosaga Episode III"
+        "Xenosaga Episode III",
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3154,7 +3175,7 @@
       "views": 655
     },
     {
-      "headline": "Thread on /v/ naming Iron Man, Fantastic Four, God of War and 5 more",
+      "headline": "Thread on /v/ naming Iron Man, Spider-Man, Fantastic Four and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -3162,9 +3183,9 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man",
+        "Spider-Man",
         "Fantastic Four",
         "God of War",
-        "Spider-Man",
         "Deus Ex",
         "Fantastic 4",
         "Spider-Man 2",
@@ -132327,24 +132348,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-18 23:19 UTC"
-    },
-    {
-      "headline": "Target Black Friday Deals 2026",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/LVO7TNyvCmY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:11 UTC",
-      "views": 5208
     }
   ]
 }
