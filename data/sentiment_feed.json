@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 16:32:53 UTC",
+  "last_updated": "2026-12-02 16:46:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1107,6 +1107,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-02 15:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Tomb Raider: Anniversary",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752939319",
+      "matched_game": "Tomb Raider: Anniversary",
+      "matched_games": [
+        "Tomb Raider: Anniversary"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 15:00 UTC"
     },
@@ -4559,6 +4578,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 06:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III, The Sims and The Hulk",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752922182",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III",
+        "The Sims",
+        "The Hulk"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 06:42 UTC"
     },
     {
       "headline": "HUNGER release countdown: Exact date and time",
@@ -133424,92 +133464,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-11-18 16:46 UTC"
-    },
-    {
-      "headline": "The Six Biggest Game Awards Snubs",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/game-awards-snubs-crimson-desert-marathon-nominees-2000758065",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 16:45 UTC"
-    },
-    {
-      "headline": "Minecraft got them sent to PRISON!",
-      "source": "YouTube: RetroGamingNow",
-      "source_type": "youtube",
-      "feed": "youtube:UCTWbP-2W-_6mzWLg2oZmT7Q",
-      "link": "https://www.youtube.com/shorts/qvy8U54uJho",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 16:41 UTC",
-      "views": 15578
-    },
-    {
-      "headline": "\"Abducting your own lover no longer gives you opinion of yourself\" declare the notes for Crusader Kings 3's free Florin update, released alongside Silk and Silver",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/abducting-your-own-lover-no-longer-gives-you-opinion-of-yourself-declare-the-notes-for-crusader-kings-3s-free-florin-update-released-alongside-silk-and-silver",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 16:40 UTC"
-    },
-    {
-      "headline": "How To Get A Parachute In GTA 6 (And Best Places To Use It)",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/how-to-get-a-parachute-in-gta-6-and-best-places-to-use-it/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 16:35 UTC"
-    },
-    {
-      "headline": "Rockstar Founder Issues Rare Statement As GTA 6 Launches To Superb Reviews And Huge Sales",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/rockstar-founder-issues-rare-statement-as-gta-6-launches-to-superb-reviews-and-huge-sales/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 16:35 UTC"
     }
   ]
 }
