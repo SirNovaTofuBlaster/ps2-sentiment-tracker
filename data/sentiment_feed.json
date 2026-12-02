@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-02 07:25:38 UTC",
+  "last_updated": "2026-12-02 07:39:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752923315",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 07:17 UTC"
+    },
     {
       "headline": "Red Dead Online celebra la Navidad con regalos, el triple de recompensas y descuentos durante todo diciembre",
       "source": "Vandal",
@@ -2723,14 +2742,14 @@
       "timestamp": "2026-12-01 20:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Miami Vice, Persona 4, Persona 3 and 6 more",
+      "headline": "Thread on /v/ naming Okami, Persona 4, Persona 3 and 7 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752893069",
-      "matched_game": "Miami Vice",
+      "matched_game": "Okami",
       "matched_games": [
-        "Miami Vice",
+        "Okami",
         "Persona 4",
         "Persona 3",
         "Final Fantasy XII",
@@ -2738,10 +2757,11 @@
         "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
         "LEGO Indiana Jones: The Original Adventures",
-        "Monster Hunter"
+        "Monster Hunter",
+        "Miami Vice"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
