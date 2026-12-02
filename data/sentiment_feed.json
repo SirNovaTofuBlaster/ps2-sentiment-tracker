@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-02 13:29:15 UTC",
+  "last_updated": "2026-12-02 13:38:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Crazy Taxi",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752935520",
+      "matched_game": "Crazy Taxi",
+      "matched_games": [
+        "Crazy Taxi"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 13:33 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dynasty Warriors 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752935135",
+      "matched_game": "Dynasty Warriors 3",
+      "matched_games": [
+        "Dynasty Warriors 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 13:23 UTC"
+    },
     {
       "headline": "Digital Foundry desmente rumores de downgrade gráfico em GTA 6",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -20,18 +58,21 @@
       "timestamp": "2026-12-02 13:22 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Scarface: The World Is Yours and The Godfather",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Max Payne, Jak II and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752935001",
-      "matched_game": "Scarface: The World Is Yours",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
+        "Grand Theft Auto: San Andreas",
+        "Max Payne",
+        "Jak II",
         "Scarface: The World Is Yours",
         "The Godfather"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -133899,96 +133940,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 13:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751865902",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 13:37 UTC"
-    },
-    {
-      "headline": "Grand Theft Auto 6 - Xbox Series X|S Versions Finally Revealed - DF Tech Review",
-      "source": "YouTube: Digital Foundry",
-      "source_type": "youtube",
-      "feed": "youtube:UC9PBzalIcEQCsiIkq36PyUA",
-      "link": "https://www.youtube.com/watch?v=F3lxGD8HX2k",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 13:36 UTC",
-      "views": 1045771
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751865572",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 13:31 UTC"
-    },
-    {
-      "headline": "GTA 6 Finally Explains Why You Can Hear The Police Radio Chatter",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/gta-6-finally-explains-why-you-can-hear-the-police-radio-chatter-2000755960",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 13:30 UTC"
-    },
-    {
-      "headline": "Clair Obscur Studio Has Lost One of Its Most Important Developers",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/clair-obscur-studio-has-lost-one-of-its-most-important-developers",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 13:30 UTC"
     }
   ]
 }
