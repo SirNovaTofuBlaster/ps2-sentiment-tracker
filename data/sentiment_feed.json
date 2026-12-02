@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 04:51:06 UTC",
+  "last_updated": "2026-12-02 04:59:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1867,13 +1867,14 @@
       "views": 7368
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752898153",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
+        "Grand Theft Auto III",
         "Grand Theft Auto: San Andreas",
         "Grand Theft Auto: Vice City"
       ],
@@ -2478,21 +2479,22 @@
       "timestamp": "2026-12-01 20:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming LEGO Indiana Jones: The Original Adventures, Monster Hunter, Persona 4 and 5 more",
+      "headline": "Thread on /v/ naming Miami Vice, Persona 4, Persona 3 and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752893069",
-      "matched_game": "LEGO Indiana Jones: The Original Adventures",
+      "matched_game": "Miami Vice",
       "matched_games": [
-        "LEGO Indiana Jones: The Original Adventures",
-        "Monster Hunter",
+        "Miami Vice",
         "Persona 4",
         "Persona 3",
         "Final Fantasy XII",
         "Final Fantasy X",
         "Devil May Cry 3: Dante's Awakening",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "LEGO Indiana Jones: The Original Adventures",
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -9712,6 +9714,25 @@
       "hype": 0,
       "timestamp": "2026-12-01 11:29 UTC",
       "views": 1580
+    },
+    {
+      "headline": "Thread on /v/ naming The Italian Job",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752861291",
+      "matched_game": "The Italian Job",
+      "matched_games": [
+        "The Italian Job"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 11:29 UTC"
     },
     {
       "headline": "No ha salido todavía El profesor Layton y el Nuevo Mundo a vapor, pero Level-5 ya ha anunciado una secuela",
@@ -135349,25 +135370,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-11-18 05:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751844404",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 04:56 UTC"
     }
   ]
 }
