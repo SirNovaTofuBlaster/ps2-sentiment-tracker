@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 07:12:40 UTC",
+  "last_updated": "2026-12-02 07:25:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1603,6 +1603,26 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-01 23:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752902643",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-01 23:27 UTC"
     },
     {
       "headline": "Dawn of War 4 THOTHMEK vs AHMNOK",
@@ -10740,14 +10760,16 @@
       "timestamp": "2026-12-01 09:43 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life",
+      "headline": "Thread on /v/ naming Silent Hill 2, Half-Life and Teen Titans",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752857687",
-      "matched_game": "Half-Life",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Half-Life"
+        "Silent Hill 2",
+        "Half-Life",
+        "Teen Titans"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135173,23 +135195,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 07:39 UTC"
-    },
-    {
-      "headline": "Sony se queda fuera del GOTY en The Game Awards 2026 y rompe una racha de 11 ediciones",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026322002/sony-se-queda-fuera-del-goty-en-the-game-awards-2026-y-rompe-una-racha-de-11-ediciones/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 07:24 UTC"
     }
   ]
 }
