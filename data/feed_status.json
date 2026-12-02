@@ -590,8 +590,10 @@
     "ok": true
   },
   "https://lemmy.world/feeds/c/games.xml?sort=New": {
+    "error": "ReadTimeout",
+    "failing_since": "2026-12-02 05:46 UTC",
     "latest": "2026-12-02 04:40 UTC",
-    "ok": true
+    "ok": false
   },
   "https://lemmy.world/feeds/c/retrogaming.xml?sort=New": {
     "latest": "2026-12-02 04:51 UTC",
@@ -704,7 +706,7 @@
     "ok": true
   },
   "https://www.destructoid.com/feed/": {
-    "latest": "2026-12-01 22:17 UTC",
+    "latest": "2026-12-02 05:21 UTC",
     "ok": true
   },
   "https://www.eurogamer.net/feed": {
