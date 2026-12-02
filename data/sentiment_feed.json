@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 06:47:10 UTC",
+  "last_updated": "2026-12-02 07:09:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,15 +20,15 @@
       "timestamp": "2026-12-02 06:25 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2 and Silent Hill 3",
+      "headline": "Thread on /v/ naming Silent Hill 3 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752921407",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Silent Hill 2",
-        "Silent Hill 3"
+        "Silent Hill 3",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -40,13 +40,14 @@
       "timestamp": "2026-12-02 06:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry",
+      "headline": "Thread on /v/ naming Monster Hunter and Devil May Cry",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752921050",
-      "matched_game": "Devil May Cry",
+      "matched_game": "Monster Hunter",
       "matched_games": [
+        "Monster Hunter",
         "Devil May Cry"
       ],
       "match_score": 100,
@@ -135155,43 +135156,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 07:24 UTC"
-    },
-    {
-      "headline": "GTA 6 permitirá avistar 62 tipos de aves y registrarlas en un diario de fauna",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026322001/gta-6-permitira-avistar-62-tipos-de-aves-y-registrarlas-en-un-diario-de-fauna/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 07:01 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Dark Cloud and Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751848754",
-      "matched_game": "Dark Cloud",
-      "matched_games": [
-        "Dark Cloud",
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 07:00 UTC"
     }
   ]
 }
