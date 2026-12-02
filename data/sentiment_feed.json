@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-02 03:03:50 UTC",
+  "last_updated": "2026-12-02 03:17:57 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming The Sims",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/589697004",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 03:12 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752912896",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 02:45 UTC"
+    },
     {
       "headline": "'Obsession' Sequel Officially Confirmed For 2027 Release — But There's a Catch",
       "source": "Polygon.com",
@@ -243,6 +281,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 01:44 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Yakuza",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752909882",
+      "matched_game": "Yakuza",
+      "matched_games": [
+        "Yakuza"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 01:36 UTC"
     },
     {
       "headline": "Diablo 4’s Best Replacement Is Officially Out in 2 Weeks",
@@ -1526,13 +1583,14 @@
       "views": 5247
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752898153",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Grand Theft Auto: Vice City",
       "matched_games": [
+        "Grand Theft Auto: Vice City",
         "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
@@ -2136,17 +2194,21 @@
       "timestamp": "2026-12-01 20:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 4",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Persona 4, Persona 3 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752893069",
-      "matched_game": "Persona 4",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
-        "Persona 4"
+        "Devil May Cry 3: Dante's Awakening",
+        "Persona 4",
+        "Persona 3",
+        "Final Fantasy XII",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135282,61 +135344,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-18 03:19 UTC"
-    },
-    {
-      "headline": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/sally-brown-best-quotes-peanuts-charlie-brown/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:10 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Tekken 5",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751840047",
-      "matched_game": "Tekken 5",
-      "matched_games": [
-        "Tekken 5"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:10 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751840000",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:09 UTC"
     }
   ]
 }
