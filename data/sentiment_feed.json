@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 23:17:47 UTC",
+  "last_updated": "2026-12-02 23:31:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -51,6 +51,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-02 22:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752967237",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 22:55 UTC"
     },
@@ -339,6 +358,25 @@
       "hype": 0,
       "timestamp": "2026-12-02 22:00 UTC",
       "views": 1509
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752963858",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 21:58 UTC"
     },
     {
       "headline": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
@@ -3086,14 +3124,15 @@
       "timestamp": "2026-12-02 16:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Spider-Man and Iron Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752943967",
       "matched_game": "Spider-Man",
       "matched_games": [
-        "Spider-Man"
+        "Spider-Man",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3175,7 +3214,7 @@
       "views": 655
     },
     {
-      "headline": "Thread on /v/ naming Iron Man, Spider-Man, Fantastic Four and 5 more",
+      "headline": "Thread on /v/ naming Iron Man, Fantastic Four, God of War and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -3183,9 +3222,9 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man",
-        "Spider-Man",
         "Fantastic Four",
         "God of War",
+        "Spider-Man",
         "Deus Ex",
         "Fantastic 4",
         "Spider-Man 2",
@@ -132226,128 +132265,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 23:31 UTC"
-    },
-    {
-      "headline": "PSN Down Sporadically for Some as GTA 6 Launches Around the World",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/psn-down-sporadically-for-some-as-gta-6-launches-around-the-world",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:30 UTC"
-    },
-    {
-      "headline": "Awesome Games Done Quick 2027 Has The Most Exciting Lineup Of Games I’ve Seen In Years",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/awesome-games-done-quick-2027-has-the-most-exciting-lineup-of-games-ive-seen-in-years-2000758185",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:30 UTC"
-    },
-    {
-      "headline": "The First Zombie announced for Nintendo Switch [update: release date]",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/the-first-zombie-announced-for-nintendo-switch/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-18 23:30 UTC"
-    },
-    {
-      "headline": "A 45-Year-Old Commodore Program Was Recovered From a Paper Printout — And It Works Again",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/54574349",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:29 UTC"
-    },
-    {
-      "headline": "¿Qué tan bien aguanta el Xbox Series S a GTA 6? Probamos su rendimiento y revelan sus secretos técnicos",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/grand-theft-auto-vi/115412/que-tan-bien-aguanta-el-xbox-series-s-a-gta-6-probamos-su-rendimiento-y-revelan-sus-secretos-tecnico",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:27 UTC"
-    },
-    {
-      "headline": "Madden star John Mulaney reveals his favorite video game of all time! #madden #johnmulaney #gaming",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/uzOh7h9G4zs",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:24 UTC",
-      "views": 29490
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751910746",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 23:19 UTC"
     }
   ]
 }
