@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 17:02:42 UTC",
+  "last_updated": "2026-12-02 17:16:54 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -198,7 +198,7 @@
       "timestamp": "2026-12-02 16:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man and Fantastic Four",
+      "headline": "Thread on /v/ naming Iron Man, God of War, Fantastic Four and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -206,7 +206,9 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man",
-        "Fantastic Four"
+        "God of War",
+        "Fantastic Four",
+        "Spider-Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -548,6 +550,27 @@
       "hype": 0,
       "timestamp": "2026-12-02 16:00 UTC",
       "views": 8
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII, Unlimited SaGa and Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752942487",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII",
+        "Unlimited SaGa",
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 16:00 UTC"
     },
     {
       "headline": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
@@ -2954,14 +2977,15 @@
       "views": 1559
     },
     {
-      "headline": "Thread on /vr/ naming Phantom Brave",
+      "headline": "Thread on /vr/ naming Phantom Brave and Rogue Galaxy",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12964957",
       "matched_game": "Phantom Brave",
       "matched_games": [
-        "Phantom Brave"
+        "Phantom Brave",
+        "Rogue Galaxy"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4773,15 +4797,16 @@
       "timestamp": "2026-12-02 07:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III and Silent Hill 4: The Room",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752923129",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
+        "Grand Theft Auto: San Andreas",
         "Grand Theft Auto III",
-        "Grand Theft Auto: San Andreas"
+        "Silent Hill 4: The Room"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -133126,206 +133151,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 17:18 UTC"
-    },
-    {
-      "headline": "GTA 6 Players Have Already Discovered the Most Evil Crime in the Game",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-kick-bodega-cat/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:12 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Final Fantasy X",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12940506",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:12 UTC"
-    },
-    {
-      "headline": "Just a few of our favorite Skyrim Creations 🔥",
-      "source": "YouTube: Bethesda Softworks",
-      "source_type": "youtube",
-      "feed": "youtube:UCvZHe-SP3xC7DdOk4Ri8QBw",
-      "link": "https://www.youtube.com/shorts/oZQqPOZBnI0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:11 UTC",
-      "views": 65052
-    },
-    {
-      "headline": "Beating EVERY PS2 Game #145 - OG Persona 4 (part 38)",
-      "source": "YouTube: PS2 or Die",
-      "source_type": "youtube",
-      "feed": "youtube:UC81naFdSS2bKzj51XDVltBQ",
-      "link": "https://www.youtube.com/watch?v=HnERtYFC0Ko",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:10 UTC",
-      "views": 562
-    },
-    {
-      "headline": "Korridor turns those Youtube ads for vertical mobile shooters into a new, \"deeply strategic\" genre, and I can't decide if it's lying",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/korridor-turns-those-youtube-ads-for-vertical-mobile-shooters-into-a-new-deeply-strategic-genre-and-i-cant-decide-if-its-lying",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:10 UTC"
-    },
-    {
-      "headline": "Wooting admits 'We found an issue with the Large Knob…'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-admits-we-found-an-issue-with-the-large-knob/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:09 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751880661",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:08 UTC"
-    },
-    {
-      "headline": "Jason Loves Cats In GTA 6, But Not All Of Them",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/jason-loves-cats-in-gta-6-but-not-all-of-them/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:07 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Jak II, Jak 3 and Final Fantasy X",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12940489",
-      "matched_game": "Jak II",
-      "matched_games": [
-        "Jak II",
-        "Jak 3",
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:04 UTC"
-    },
-    {
-      "headline": "Finally, You Can Now Update Your Analogue 3D Via WiFi",
-      "source": "Retro Dodo",
-      "source_type": "news",
-      "feed": "https://retrododo.com/feed/",
-      "link": "https://retrododo.com/finally-you-can-now-update-your-analogue-3d-via-wifi/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:02 UTC"
-    },
-    {
-      "headline": "Pokémon 3DS XL Console Value",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/OZ_RSQGbK5k",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 17:02 UTC",
-      "views": 2515
     }
   ]
 }
