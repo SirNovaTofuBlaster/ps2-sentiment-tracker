@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 02:54:31 UTC",
+  "last_updated": "2026-12-02 03:03:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -205,19 +205,19 @@
       "timestamp": "2026-12-02 01:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts II, King Arthur and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Kingdom Hearts II and King Arthur",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752910292",
-      "matched_game": "Kingdom Hearts II",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Kingdom Hearts II",
-        "King Arthur",
-        "Kingdom Hearts"
+        "King Arthur"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135337,41 +135337,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-18 03:09 UTC"
-    },
-    {
-      "headline": "PS5 Gets Last-Minute Software Update That’s Required To Play GTA 6",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/ps5-gets-last-minute-software-update-thats-required-to-play-gta-6-2000757868",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:02 UTC"
-    },
-    {
-      "headline": "SLIVER Train 🤣🤣 #memes",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/shorts/hqYYJyuFIjA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:00 UTC",
-      "views": 5878
     }
   ]
 }
