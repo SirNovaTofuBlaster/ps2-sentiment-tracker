@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-02 03:53:07 UTC",
+  "last_updated": "2026-12-02 04:01:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752915406",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 03:41 UTC"
+    },
     {
       "headline": "'Blade Runner 2099' Ending Explained: Will There Be a Season 2?",
       "source": "Polygon.com",
@@ -1168,13 +1187,14 @@
       "timestamp": "2026-12-01 23:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 2",
+      "headline": "Thread on /v/ naming Sonic Heroes and Devil May Cry 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752903441",
-      "matched_game": "Devil May Cry 2",
+      "matched_game": "Sonic Heroes",
       "matched_games": [
+        "Sonic Heroes",
         "Devil May Cry 2"
       ],
       "match_score": 100,
@@ -2336,22 +2356,24 @@
       "timestamp": "2026-12-01 20:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Persona 4, Persona 3 and 3 more",
+      "headline": "Thread on /v/ naming LEGO Indiana Jones: The Original Adventures, Monster Hunter, Persona 4 and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752893069",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "LEGO Indiana Jones: The Original Adventures",
       "matched_games": [
-        "Resident Evil 4",
+        "LEGO Indiana Jones: The Original Adventures",
+        "Monster Hunter",
         "Persona 4",
         "Persona 3",
         "Final Fantasy XII",
         "Final Fantasy X",
-        "Devil May Cry 3: Dante's Awakening"
+        "Devil May Cry 3: Dante's Awakening",
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135298,74 +135320,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-18 04:13 UTC"
-    },
-    {
-      "headline": "Miami Heat Players Flaunt Neat-Looking GTA 6-Themed PS5 Pros",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/miami-heat-players-flaunt-neat-looking-gta-6-themed-ps5-pros-2000757883",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:56 UTC"
-    },
-    {
-      "headline": "Avatar Fighting Game New Update Improves Performance On Switch 2",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/avatar-fighting-game-new-update-improves-performance-on-switch-2",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:55 UTC"
-    },
-    {
-      "headline": "Avatar Fighting Game's New Update Improves Performance On Switch 2",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/avatar-fighting-games-new-update-improves-performance-on-switch-2",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:55 UTC"
-    },
-    {
-      "headline": "Darktide's new Sister Novitiate class gets a holy hand grenade and a crossbow that can pin enemies to walls",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fps/darktides-new-sister-novitiate-class-gets-a-holy-hand-grenade-and-a-crossbow-that-can-pin-enemies-to-walls/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-18 03:53 UTC"
     }
   ]
 }
