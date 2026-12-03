@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 09:10:51 UTC",
+  "last_updated": "2026-12-03 09:38:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -157,6 +157,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-03 08:05 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752991361",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-03 08:05 UTC"
     },
@@ -22425,15 +22444,16 @@
       "timestamp": "2026-12-01 03:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Rumble Roses and SoulCalibur III",
+      "headline": "Thread on /v/ naming SoulCalibur II, SoulCalibur III and Rumble Roses",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752843891",
-      "matched_game": "Rumble Roses",
+      "matched_game": "SoulCalibur II",
       "matched_games": [
-        "Rumble Roses",
-        "SoulCalibur III"
+        "SoulCalibur II",
+        "SoulCalibur III",
+        "Rumble Roses"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -131446,149 +131466,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-19 09:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751944407",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751944290",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:32 UTC"
-    },
-    {
-      "headline": "For any Stalker and Cataclysm dark days fans ZED ZONE scratches that itch really hard.",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54593390",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:28 UTC"
-    },
-    {
-      "headline": "How To Get A Boat In GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/how-to-get-a-boat-in-gta-6/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:23 UTC"
-    },
-    {
-      "headline": "¿Cuánto se tarda en cruzar el mapa de GTA 6? Lo cronometran a pie, en coche y en avioneta",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026323015/cuanto-se-tarda-en-cruzar-el-mapa-de-gta-6-lo-cronometran-a-pie-en-coche-y-en-avioneta/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:21 UTC"
-    },
-    {
-      "headline": "Kemi Badenoch, política de Reino Unido: 'Me preocupa el niño que va a jugar a GTA 6 durante todo el día'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026323014/kemi-badenoch-politica-de-reino-unido-me-preocupa-el-nino-que-va-a-jugar-a-gta-6-durante-todo-el-dia/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:16 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Grand Theft Auto: Vice City and Grand Theft Auto III",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12941758",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:15 UTC"
-    },
-    {
-      "headline": "Nintendo Download – November 19, 2026 (Europe)",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-download-november-19-2026-europe/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 09:12 UTC"
     }
   ]
 }
