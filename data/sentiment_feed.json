@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 02:11:42 UTC",
+  "last_updated": "2026-12-03 02:25:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -181,6 +181,25 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-03 01:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Total Overdose",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752974760",
+      "matched_game": "Total Overdose",
+      "matched_games": [
+        "Total Overdose"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-03 01:15 UTC"
     },
     {
       "headline": "Thread on /v/ naming Max Payne",
@@ -803,6 +822,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 22:57 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/752967313",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-02 22:56 UTC"
     },
     {
       "headline": "Meme Stock Vulture GameStop Auctions Off Priceless Game Informer Vault",
@@ -132145,42 +132183,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-19 02:31 UTC"
-    },
-    {
-      "headline": "If you somehow get 6 stars in GTA 6, there is only one way to lose the cops. #gta6 #gameplay #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/2pYAzjbYVms",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 02:24 UTC",
-      "views": 326167
-    },
-    {
-      "headline": "Join us for a two-night Game with IGN event at Dave & Buster’s.  Presented by Dave & Buster's",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/IA-3L1skQJw",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 02:16 UTC",
-      "views": 5099
     }
   ]
 }
