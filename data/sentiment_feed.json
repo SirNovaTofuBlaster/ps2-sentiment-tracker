@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 14:38:42 UTC",
+  "last_updated": "2026-12-03 14:52:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -3531,17 +3531,19 @@
       "timestamp": "2026-12-03 01:51 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Monster Hunter and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/752976137",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
-        "Monster Hunter"
+        "Devil May Cry 3: Dante's Awakening",
+        "Monster Hunter",
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130731,80 +130733,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-19 14:52 UTC"
-    },
-    {
-      "headline": "Why GTA 6 Doesn’t Include Disney World",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/why-gta-6-doesnt-include-disney-world/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 14:46 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III, Final Fantasy X and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/751960417",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III",
-        "Final Fantasy X",
-        "Area 51"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-19 14:45 UTC"
-    },
-    {
-      "headline": "Does GTA 6 have an 'easy mode'? Not officially, but there are two very important settings you can change to make the game less difficult",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/gta-6-easy-mode-accessibility-options",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 14:42 UTC"
-    },
-    {
-      "headline": "GTA 6 (Grand Theft Auto 6) - Official Global Launch Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=3FbHbWWNH-c",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-19 14:41 UTC",
-      "views": 377474
     }
   ]
 }
