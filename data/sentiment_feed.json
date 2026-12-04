@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-04 08:47:19 UTC",
+  "last_updated": "2026-12-04 08:57:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753061587",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 08:47 UTC"
+    },
     {
       "headline": "The Talos Principle 3 confirma su lanzamiento en XBOX Series y anuncia su fecha de lanzamiento para marzo",
       "source": "Vandal",
@@ -54,14 +73,15 @@
       "timestamp": "2026-12-04 08:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3",
+      "headline": "Thread on /v/ naming Silent Hill 3 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753060823",
       "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Silent Hill 3"
+        "Silent Hill 3",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -409,6 +429,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-04 06:08 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753055927",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 06:03 UTC"
     },
     {
       "headline": "Dispatch Season 2 announced",
@@ -133040,95 +133079,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-20 08:59 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Warriors",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752030049",
-      "matched_game": "The Warriors",
-      "matched_games": [
-        "The Warriors"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 08:55 UTC"
-    },
-    {
-      "headline": "All Magazines, Books, And Comics In GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/gta-6-magazines-books-comics-locations-guide/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 08:54 UTC"
-    },
-    {
-      "headline": "How To Retrieve All Lost And Damaged Cars In GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/how-to-retrieve-all-lost-and-damaged-cars-in-gta-6/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 08:52 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Total Overdose",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752029928",
-      "matched_game": "Total Overdose",
-      "matched_games": [
-        "Total Overdose"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 08:52 UTC"
-    },
-    {
-      "headline": "Total War: Warhammer 40,000 muestra más de una hora de campaña con los Marines Espaciales",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026324008/total-war-warhammer-40000-muestra-mas-de-una-hora-de-campana-con-los-marines-espaciales/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 08:50 UTC"
     }
   ]
 }
