@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-04 01:06:17 UTC",
+  "last_updated": "2026-12-04 01:16:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753042853",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 01:04 UTC"
+    },
     {
       "headline": "10 beginner's tips to help your planet flourish in Petit Planet",
       "source": "Polygon.com",
@@ -437,14 +456,15 @@
       "views": 88
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts and .hack//Infection",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753039524",
       "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        ".hack//Infection"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -6106,6 +6126,27 @@
       "hype": 0,
       "timestamp": "2026-12-03 18:17 UTC",
       "views": 2113
+    },
+    {
+      "headline": "Thread on /v/ naming Red Dead Revolver, Call of Duty 3 and God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753018081",
+      "matched_game": "Red Dead Revolver",
+      "matched_games": [
+        "Red Dead Revolver",
+        "Call of Duty 3",
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-03 18:16 UTC"
     },
     {
       "headline": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch",
@@ -133330,59 +133371,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-20 01:17 UTC"
-    },
-    {
-      "headline": "How To Save Guns And Weapons You Find In GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/how-to-save-weapons-you-find-in-gta-6/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 01:15 UTC"
-    },
-    {
-      "headline": "GTA 6 Sights and Silencers Explained",
-      "source": "YouTube: GameSpot",
-      "source_type": "youtube",
-      "feed": "youtube:UCbu2SsF-Or3Rsn3NxqODImw",
-      "link": "https://www.youtube.com/shorts/g1q_pnzmYvY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 01:15 UTC",
-      "views": 52497
-    },
-    {
-      "headline": "GTA 6: How to Change Clothes, Customize Outfits, and Store Clothes in Your Car",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=qbhJRtgCx30",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 01:13 UTC",
-      "views": 40833
     }
   ]
 }
