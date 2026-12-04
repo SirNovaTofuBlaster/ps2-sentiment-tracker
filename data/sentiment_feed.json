@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 11:42:19 UTC",
+  "last_updated": "2026-12-04 11:51:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -37,6 +37,25 @@
       "hype": 0,
       "timestamp": "2026-12-04 11:38 UTC",
       "views": 5
+    },
+    {
+      "headline": "Thread on /vr/ naming Final Fantasy X",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12968245",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 11:35 UTC"
     },
     {
       "headline": "Mega Man Zero NES ROM Hack Is Finally Complete With Great New Features",
@@ -441,6 +460,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 10:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753064936",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 10:33 UTC"
     },
     {
       "headline": "Dispatch Season 2 Now Official, in the Early Stages of Development",
@@ -1113,17 +1151,18 @@
       "timestamp": "2026-12-04 08:23 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Marvel vs. Capcom 2, Final Fantasy X, Grand Theft Auto: San Andreas and 1 more",
+      "headline": "Thread on /v/ naming Iron Man, Final Fantasy X, Grand Theft Auto: San Andreas and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753060648",
-      "matched_game": "Marvel vs. Capcom 2",
+      "matched_game": "Iron Man",
       "matched_games": [
-        "Marvel vs. Capcom 2",
+        "Iron Man",
         "Final Fantasy X",
         "Grand Theft Auto: San Andreas",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Marvel vs. Capcom 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2155,6 +2194,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-04 02:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Charlie's Angels",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753047447",
+      "matched_game": "Charlie's Angels",
+      "matched_games": [
+        "Charlie's Angels"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 02:41 UTC"
     },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto: Vice City",
@@ -132814,45 +132872,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-20 11:52 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter and Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752036606",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 11:46 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752036597",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 11:45 UTC"
     }
   ]
 }
