@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-04 00:07:06 UTC",
+  "last_updated": "2026-12-04 00:18:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753039524",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 00:06 UTC"
+    },
     {
       "headline": "Thread on /vg/ naming Final Fantasy XI",
       "source": "4chan /vg/",
@@ -134,6 +153,25 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-03 23:31 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Headhunter: Redemption",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753037547",
+      "matched_game": "Headhunter: Redemption",
+      "matched_games": [
+        "Headhunter: Redemption"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3873,14 +3911,15 @@
       "timestamp": "2026-12-03 20:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Silent Hill 2, Katamari Damacy and 12 more",
+      "headline": "Thread on /v/ naming Persona 3 FES, Rule of Rose, Silent Hill 2 and 14 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753025618",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_game": "Persona 3 FES",
       "matched_games": [
-        "Metal Gear Solid 3: Snake Eater",
+        "Persona 3 FES",
+        "Rule of Rose",
         "Silent Hill 2",
         "Katamari Damacy",
         "Grand Theft Auto: San Andreas",
@@ -3894,10 +3933,11 @@
         "Deus Ex",
         "Max Payne",
         "Rogue Galaxy",
-        "Shadow Hearts"
+        "Shadow Hearts",
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -6868,19 +6908,20 @@
       "timestamp": "2026-12-03 16:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII, Monster Hunter and Final Fantasy X",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Monster Hunter, Final Fantasy X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753011292",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Final Fantasy XII",
+        "Kingdom Hearts",
         "Monster Hunter",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Final Fantasy XII"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
