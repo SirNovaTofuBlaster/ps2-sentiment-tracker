@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 17:38:44 UTC",
+  "last_updated": "2026-12-04 17:52:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -803,6 +803,25 @@
       "timestamp": "2026-12-04 16:22 UTC"
     },
     {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753080936",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 16:22 UTC"
+    },
+    {
       "headline": "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
       "source": "Polygon.com",
       "source_type": "news",
@@ -1449,6 +1468,26 @@
       "timestamp": "2026-12-04 15:47 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto III and Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753078996",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III",
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 15:46 UTC"
+    },
+    {
       "headline": "Situação insólita no PlayStation Direct: há filas de espera para comprar PS5 usadas",
       "source": "Eurogamer.pt Latest Articles Feed",
       "source_type": "news",
@@ -1948,18 +1987,18 @@
       "timestamp": "2026-12-04 15:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming ICO and Shadow of the Colossus",
+      "headline": "Thread on /v/ naming Shadow of the Colossus and ICO",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753076769",
-      "matched_game": "ICO",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "ICO",
-        "Shadow of the Colossus"
+        "Shadow of the Colossus",
+        "ICO"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -132936,44 +132975,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-20 17:53 UTC"
-    },
-    {
-      "headline": "PS3 🖤",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/fdFBzN07f8k",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:39 UTC",
-      "views": 3272
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex and God of War",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752057621",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "God of War"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:39 UTC"
     }
   ]
 }
