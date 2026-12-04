@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 04:57:12 UTC",
+  "last_updated": "2026-12-04 05:08:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -407,17 +407,18 @@
       "timestamp": "2026-12-04 02:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex",
+      "headline": "Thread on /v/ naming Monster Hunter and Deus Ex",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753045894",
-      "matched_game": "Deus Ex",
+      "matched_game": "Monster Hunter",
       "matched_games": [
+        "Monster Hunter",
         "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -11941,7 +11942,7 @@
       "views": 12885
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Hitman: Contracts, Splinter Cell and 1 more",
+      "headline": "Thread on /v/ naming Deus Ex, Hitman: Blood Money, Splinter Cell and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -11949,9 +11950,10 @@
       "matched_game": "Deus Ex",
       "matched_games": [
         "Deus Ex",
-        "Hitman: Contracts",
+        "Hitman: Blood Money",
         "Splinter Cell",
-        "Iron Man"
+        "Iron Man",
+        "Hitman: Contracts"
       ],
       "match_score": 100,
       "match_method": "exact",
@@ -35508,7 +35510,7 @@
       "timestamp": "2026-12-01 03:25 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Final Fantasy X and The Thing",
+      "headline": "Thread on /vr/ naming Final Fantasy X, Kingdom Hearts and The Thing",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -35516,6 +35518,7 @@
       "matched_game": "Final Fantasy X",
       "matched_games": [
         "Final Fantasy X",
+        "Kingdom Hearts",
         "The Thing"
       ],
       "match_score": 100,
@@ -133079,60 +133082,6 @@
       "hype": 0,
       "timestamp": "2026-11-20 05:08 UTC",
       "views": 25564
-    },
-    {
-      "headline": "10 Funniest 'Far Side' Comics About Cavemen and Their Early Innovations",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/10-funniest-far-side-comics-starring-cavemen-and-early-inventions/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 05:00 UTC"
-    },
-    {
-      "headline": "Honda Prelude (BB6) from Kaido Racer #ps2 #gameplay #shorts",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/shorts/iizLvFIRNpQ",
-      "matched_game": "Kaido Racer",
-      "matched_games": [
-        "Kaido Racer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 05:00 UTC",
-      "views": 555
-    },
-    {
-      "headline": "Move Over, GTA 6! It's Me, Games Court",
-      "source": "Podcast: The Back Page: A Video Games Podcast",
-      "source_type": "podcast",
-      "feed": "https://feeds.acast.com/public/shows/6249ec6c14fbed0013d3ce7e",
-      "link": "https://shows.acast.com/the-back-page-a-video-games-podcast/episodes/move-over-gta-6-its-me-games-court",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 05:00 UTC"
     }
   ]
 }
