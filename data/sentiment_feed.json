@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-04 17:29:23 UTC",
+  "last_updated": "2026-12-04 17:38:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753084254",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 17:26 UTC"
+    },
     {
       "headline": "Free update for Marvel’s Wolverine adds replayability, an X-Men 97 suit, and more",
       "source": "Destructoid",
@@ -2939,6 +2958,26 @@
       "timestamp": "2026-12-04 13:01 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Deus Ex and Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753070364",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 13:01 UTC"
+    },
+    {
       "headline": "'I Remember Thinking He Had Gorgeous Eyes' - Artist Behind SNES Populous Talks Level Design & Meeting Peter Molyneux",
       "source": "Time Extension",
       "source_type": "news",
@@ -3815,17 +3854,18 @@
       "timestamp": "2026-12-04 11:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex",
+      "headline": "Thread on /v/ naming Shadow of the Colossus and Deus Ex",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753066921",
-      "matched_game": "Deus Ex",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
+        "Shadow of the Colossus",
         "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -132934,100 +132974,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-20 17:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Driver: Parallel Lines, The Simpsons: Hit & Run, The Godfather and 3 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752057336",
-      "matched_game": "Driver: Parallel Lines",
-      "matched_games": [
-        "Driver: Parallel Lines",
-        "The Simpsons: Hit & Run",
-        "The Godfather",
-        "The Getaway",
-        "True Crime: Streets of LA",
-        "Just Cause"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752057172",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:32 UTC"
-    },
-    {
-      "headline": "Build-A-Bear reveals Donkey Kong plush",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/build-a-bear-reveals-donkey-kong-plush/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:30 UTC"
-    },
-    {
-      "headline": "There’s An Infinite Money Glitch In GTA 6, But Many Players Are Refusing To Use It And It Might Be A Waste Of Time Anyway",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:30 UTC"
-    },
-    {
-      "headline": "GTA 6 incluye a la 'Chica del Bikini' de su primer tráiler con un guiño a las teorías de los fans",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/grand-theft-auto-vi/115428/gta-6-incluye-a-la-chica-del-bikini-de-su-primer-trailer-con-un-guino-a-las-teorias-de-los-fans",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 17:29 UTC"
     }
   ]
 }
