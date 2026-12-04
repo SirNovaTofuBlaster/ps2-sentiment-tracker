@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 13:38:11 UTC",
+  "last_updated": "2026-12-04 13:47:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -854,6 +854,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 11:44 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753067312",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 11:42 UTC"
     },
     {
       "headline": "جوستك اصلي PS4",
@@ -2096,18 +2115,19 @@
       "timestamp": "2026-12-04 08:23 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man, Final Fantasy X, Grand Theft Auto: San Andreas and 2 more",
+      "headline": "Thread on /v/ naming Silent Hill 2, Final Fantasy X, Grand Theft Auto: San Andreas and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753060648",
-      "matched_game": "Iron Man",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Iron Man",
+        "Silent Hill 2",
         "Final Fantasy X",
         "Grand Theft Auto: San Andreas",
         "Kingdom Hearts",
-        "Marvel vs. Capcom 2"
+        "Marvel vs. Capcom 2",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -132773,81 +132793,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-20 13:48 UTC"
-    },
-    {
-      "headline": "God Hand Recomp Out NOW! The Weirdest PS2 Game is Here",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=RdsUdbNojDc",
-      "matched_game": "God Hand",
-      "matched_games": [
-        "God Hand"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 13:45 UTC",
-      "views": 13260
-    },
-    {
-      "headline": "Sunken Echo: The Fancy Hat quest walkthrough in Disney Dreamlight Valley The Keepsake Sea",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/sunken-echo-the-fancy-hat-quest-walkthrough-in-disney-dreamlight-valley-the-keepsake-sea/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 13:43 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Soul Calibur 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752042609",
-      "matched_game": "Soul Calibur 2",
-      "matched_games": [
-        "Soul Calibur 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 13:42 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752042601",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-20 13:42 UTC"
     }
   ]
 }
