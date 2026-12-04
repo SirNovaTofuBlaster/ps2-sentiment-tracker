@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 01:16:47 UTC",
+  "last_updated": "2026-12-04 01:30:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -314,6 +314,25 @@
       "timestamp": "2026-12-04 00:53 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Silent Hill 4: The Room",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753042276",
+      "matched_game": "Silent Hill 4: The Room",
+      "matched_games": [
+        "Silent Hill 4: The Room"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 00:53 UTC"
+    },
+    {
       "headline": "Twenty-Eight Years Later, the Fans Who Kept Thief Alive Are Writing Its Next Chapter",
       "source": "Forum: Lemmy games",
       "source_type": "forum",
@@ -454,6 +473,25 @@
       "hype": 0,
       "timestamp": "2026-12-04 00:30 UTC",
       "views": 88
+    },
+    {
+      "headline": "Thread on /v/ naming Guitar Hero",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753039702",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 00:08 UTC"
     },
     {
       "headline": "Thread on /v/ naming Kingdom Hearts and .hack//Infection",
@@ -4567,14 +4605,14 @@
       "timestamp": "2026-12-03 20:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Dark Cloud 2, Silent Hill 2, Katamari Damacy and 15 more",
+      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy, Silent Hill 2, Katamari Damacy and 16 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753025618",
-      "matched_game": "Dark Cloud 2",
+      "matched_game": "Jak and Daxter: The Precursor Legacy",
       "matched_games": [
-        "Dark Cloud 2",
+        "Jak and Daxter: The Precursor Legacy",
         "Silent Hill 2",
         "Katamari Damacy",
         "Grand Theft Auto: San Andreas",
@@ -4591,10 +4629,11 @@
         "Shadow Hearts",
         "Metal Gear Solid 3: Snake Eater",
         "Persona 3 FES",
-        "Rule of Rose"
+        "Rule of Rose",
+        "Dark Cloud 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5454,14 +5493,17 @@
       "timestamp": "2026-12-03 19:22 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil 4, Haunting Ground, Devil May Cry and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753021838",
       "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Haunting Ground",
+        "Devil May Cry",
+        "The Mummy"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -133337,40 +133379,6 @@
       "hype": 0,
       "timestamp": "2026-11-20 01:30 UTC",
       "views": 125661
-    },
-    {
-      "headline": "How To Get A Tank In GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/how-to-get-a-tank-in-gta-6/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 01:27 UTC"
-    },
-    {
-      "headline": "Goodbye Seoul launches in early 2027",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/goodbye-seoul-launches-in-early-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-20 01:17 UTC"
     }
   ]
 }
