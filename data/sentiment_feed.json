@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05 10:14:51 UTC",
+  "last_updated": "2026-12-05 10:42:30 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753134148",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 10:13 UTC"
+    },
     {
       "headline": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
       "source": "Polygon.com",
@@ -316,6 +335,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-05 08:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Heroes of Might and Magic",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753131362",
+      "matched_game": "Heroes of Might and Magic",
+      "matched_games": [
+        "Heroes of Might and Magic"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 08:45 UTC"
     },
@@ -131943,43 +131981,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-21 10:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Spider-Man 2 and Spider-Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752115543",
-      "matched_game": "Spider-Man 2",
-      "matched_games": [
-        "Spider-Man 2",
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 10:32 UTC"
-    },
-    {
-      "headline": "Esto pasa al llegar al límite del mapa en GTA 6: hemos intentado escapar de Leonida por mar y aire",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026325007/esto-pasa-al-llegar-al-limite-del-mapa-en-gta-6-hemos-intentado-escapar-de-leonida-por-mar-y-aire/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 10:15 UTC"
     }
   ]
 }
