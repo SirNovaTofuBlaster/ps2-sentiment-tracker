@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 23:25:46 UTC",
+  "last_updated": "2026-12-05 23:39:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -74,6 +74,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 22:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753171808",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 22:46 UTC"
     },
     {
       "headline": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
@@ -1836,6 +1855,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 17:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753154383",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 17:50 UTC"
     },
     {
       "headline": "$80 Gameboy Advance Worth Buying?",
@@ -131084,61 +131122,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-21 23:40 UTC"
-    },
-    {
-      "headline": "New Dungeons & Dragons Live-Action Series Officially Replaces Netflix's Forgotten Realms",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/dungeons-and-dragons-ravenloft-tv-show-netflix/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 23:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752159678",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 23:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening Special Edition",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752159369",
-      "matched_game": "Devil May Cry 3: Dante's Awakening Special Edition",
-      "matched_games": [
-        "Devil May Cry 3: Dante's Awakening Special Edition"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 23:29 UTC"
     }
   ]
 }
