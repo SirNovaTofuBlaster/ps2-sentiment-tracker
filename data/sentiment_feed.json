@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05 02:47:51 UTC",
+  "last_updated": "2026-12-05 03:01:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753117264",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 02:53 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Persona 4",
       "source": "4chan /v/",
@@ -929,17 +948,18 @@
       "views": 6781
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man 3",
+      "headline": "Thread on /v/ naming Grand Theft Auto III and Spider-Man 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753105192",
-      "matched_game": "Spider-Man 3",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
+        "Grand Theft Auto III",
         "Spider-Man 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1790,6 +1810,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 21:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Space Channel 5",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753098201",
+      "matched_game": "Space Channel 5",
+      "matched_games": [
+        "Space Channel 5"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 21:24 UTC"
     },
     {
       "headline": "Dawn of War IV Is A Brutal And Fun RTS Revival | The Game Informer Show",
@@ -2843,6 +2882,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 19:12 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dark Angel and King Arthur",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753090228",
+      "matched_game": "Dark Angel",
+      "matched_games": [
+        "Dark Angel",
+        "King Arthur"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-04 19:11 UTC"
     },
     {
       "headline": "All FC 27 Ultimate Gauntlet 5 rewards and tasks",
@@ -132135,60 +132194,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 03:07 UTC"
-    },
-    {
-      "headline": "Wuthering Waves: Embers of the Everbright - Official Gameplay Reveal",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=k8X8Gt5KhKI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 03:00 UTC",
-      "views": 500891
-    },
-    {
-      "headline": "'Overrated Game': GTA 6 PS5 Review Bombing Has Started After Record-Breaking Release",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/overrated-game-gta-6-ps5-review-bombing-has-started-after-record-breaking-release",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 35,
-      "hype": 0,
-      "timestamp": "2026-11-21 03:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752096538",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 03:00 UTC"
     }
   ]
 }
