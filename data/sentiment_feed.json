@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 18:27:12 UTC",
+  "last_updated": "2026-12-05 18:36:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 18:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753156093",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 18:17 UTC"
     },
     {
       "headline": "Bye Sweet Carole",
@@ -1474,21 +1493,24 @@
       "views": 174
     },
     {
-      "headline": "Thread on /v/ naming Area 51, Final Fantasy X, Spider-Man 2 and 2 more",
+      "headline": "Thread on /v/ naming Medal of Honor Frontline, Persona 3 FES, Persona 4 and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753142971",
-      "matched_game": "Area 51",
+      "matched_game": "Medal of Honor Frontline",
       "matched_games": [
-        "Area 51",
+        "Medal of Honor Frontline",
+        "Persona 3 FES",
+        "Persona 4",
         "Final Fantasy X",
         "Spider-Man 2",
         "Spider-Man",
-        "Metal Slug 5"
+        "Metal Slug 5",
+        "Area 51"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2195,6 +2217,25 @@
       "timestamp": "2026-12-05 11:35 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753136479",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 11:27 UTC"
+    },
+    {
       "headline": "Obsidian aparca Avowed 2 por Fallout y Bethesda se defiende: 'Nadie obliga a nadie a hacer un juego que no quiere'",
       "source": "Vandal",
       "source_type": "news",
@@ -2659,6 +2700,25 @@
       "hype": 2,
       "timestamp": "2026-12-05 09:42 UTC",
       "views": 20483
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753132957",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 09:36 UTC"
     },
     {
       "headline": "PS3 XBOX 360 GAMES",
@@ -131259,23 +131319,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-21 18:38 UTC"
-    },
-    {
-      "headline": "Sunken Echo: The Seashell quest walkthrough in Disney Dreamlight Valley The Keepsake Sea",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/sunken-echo-the-seashell-quest-walkthrough-in-disney-dreamlight-valley-the-keepsake-sea/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 18:33 UTC"
     }
   ]
 }
