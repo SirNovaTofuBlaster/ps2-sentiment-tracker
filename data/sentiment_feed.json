@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05 14:36:22 UTC",
+  "last_updated": "2026-12-05 14:45:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753143647",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 14:31 UTC"
+    },
     {
       "headline": "Stranger Than Heaven Act 3 Minami Story Trailer Released",
       "source": "YouTube: Mithrie - Gaming News",
@@ -57,14 +76,17 @@
       "views": 6
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Metal Slug 5, Final Fantasy X, Spider-Man 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753142971",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Metal Slug 5",
       "matched_games": [
-        "Final Fantasy X"
+        "Metal Slug 5",
+        "Final Fantasy X",
+        "Spider-Man 2",
+        "Spider-Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -219,14 +241,15 @@
       "timestamp": "2026-12-05 13:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil 4 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753141313",
       "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -948,14 +971,15 @@
       "timestamp": "2026-12-05 10:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Fatal Frame",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753134148",
       "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Fatal Frame"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -2101,6 +2125,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 03:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming LEGO Batman",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753117852",
+      "matched_game": "LEGO Batman",
+      "matched_games": [
+        "LEGO Batman"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 03:03 UTC"
     },
     {
       "headline": "Marvel's Digital App is Officially Shutting Down in 2026",
@@ -131634,42 +131677,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-11-21 14:47 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752127168",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 14:44 UTC"
-    },
-    {
-      "headline": "GTA 6 Transgressor locations: How to restore the first car for Wyman",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 14:43 UTC"
     }
   ]
 }
