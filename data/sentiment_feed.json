@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 05:59:00 UTC",
+  "last_updated": "2026-12-05 06:09:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -128,6 +128,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 05:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Soul Calibur 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753122908",
+      "matched_game": "Soul Calibur 2",
+      "matched_games": [
+        "Soul Calibur 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 04:44 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 3, Woody Woodpecker, Kingdom Hearts and 4 more",
@@ -430,6 +449,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 02:23 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Resident Evil 4",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12969242",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 02:22 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -132048,27 +132086,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 06:21 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Resident Evil 4 and Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752105641",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "Resident Evil 4",
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 06:08 UTC"
     }
   ]
 }
