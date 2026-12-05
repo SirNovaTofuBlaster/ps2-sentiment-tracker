@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 17:29:25 UTC",
+  "last_updated": "2026-12-05 17:38:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -464,19 +464,19 @@
       "timestamp": "2026-12-05 15:53 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Monster Hunter and Okami",
+      "headline": "Thread on /v/ naming Okami, Monster Hunter and Resident Evil Code: Veronica X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753147080",
-      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_game": "Okami",
       "matched_games": [
-        "Resident Evil Code: Veronica X",
+        "Okami",
         "Monster Hunter",
-        "Okami"
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1962,6 +1962,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 10:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753133582",
+      "matched_game": "Max Payne",
+      "matched_games": [
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 09:55 UTC"
     },
     {
       "headline": "Thread on /v/ naming Van Helsing",
@@ -131011,97 +131030,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 17:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Shadow of the Colossus",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752137496",
-      "matched_game": "Shadow of the Colossus",
-      "matched_games": [
-        "Shadow of the Colossus"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 17:35 UTC"
-    },
-    {
-      "headline": "How to steal the BF Bandito in GTA 6",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 17:34 UTC"
-    },
-    {
-      "headline": "F/A-18 Interceptor - New retrogaming review published on GamesNostalgia",
-      "source": "GamesNostalgia - Retrogaming Reviews, Gaming History and Guides",
-      "source_type": "news",
-      "feed": "https://gamesnostalgia.com/rss2.xml",
-      "link": "https://gamesnostalgia.net/game/fa-18-interceptor",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 17:32 UTC"
-    },
-    {
-      "headline": "Some special guests joined us for a road trip to LA Comic Con #ToyotaPartner",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/uXZP3KIYMtE",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 17:30 UTC",
-      "views": 7708
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex and Just Cause",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752137074",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Just Cause"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 17:29 UTC"
     }
   ]
 }
