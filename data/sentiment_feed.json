@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 16:32:15 UTC",
+  "last_updated": "2026-12-05 16:41:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2236,6 +2236,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 07:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Tomb Raider: Legend",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753128206",
+      "matched_game": "Tomb Raider: Legend",
+      "matched_games": [
+        "Tomb Raider: Legend"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 07:01 UTC"
     },
     {
       "headline": "Thread on /v/ naming Splinter Cell",
@@ -61123,16 +61142,17 @@
       "timestamp": "2026-11-29 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Gauntlet: Dark Legacy, Burnout 3 and SSX 3",
+      "headline": "Thread on /vr/ naming Unreal Tournament, Burnout 3, SSX 3 and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12960540",
-      "matched_game": "Gauntlet: Dark Legacy",
+      "matched_game": "Unreal Tournament",
       "matched_games": [
-        "Gauntlet: Dark Legacy",
+        "Unreal Tournament",
         "Burnout 3",
-        "SSX 3"
+        "SSX 3",
+        "Gauntlet: Dark Legacy"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -131373,78 +131393,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 16:41 UTC"
-    },
-    {
-      "headline": "GTA 6 La Cascara Motel safe code",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 16:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Just Cause",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752133730",
-      "matched_game": "Just Cause",
-      "matched_games": [
-        "Just Cause"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 16:33 UTC"
-    },
-    {
-      "headline": "Apple TV’s New 8-Part Crime Thriller Is Already a No. 1 Streaming Hit",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/anthony-mackie-12-12-12-apple-tv-streaming-success-november-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 16:32 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming God of War",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752133658",
-      "matched_game": "God of War",
-      "matched_games": [
-        "God of War"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 16:32 UTC"
     }
   ]
 }
