@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-05 13:37:17 UTC",
+  "last_updated": "2026-12-05 13:47:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753141313",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 13:38 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dragon Quest VIII: Journey of the Cursed King",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753141034",
+      "matched_game": "Dragon Quest VIII: Journey of the Cursed King",
+      "matched_games": [
+        "Dragon Quest VIII: Journey of the Cursed King"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 13:31 UTC"
+    },
     {
       "headline": "Fallout 76 está gratuito para jogar no PC e Xbox até 9 de dezembro",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -88,6 +126,25 @@
       "hype": 0,
       "timestamp": "2026-12-05 13:00 UTC",
       "views": 2358
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753139542",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 12:52 UTC"
     },
     {
       "headline": "Mister Jägger explica cómo nació OH DEMON! Fix My Tv: '¿Y si eres un demonio que tiene que arreglar una tele?'",
@@ -10386,16 +10443,17 @@
       "timestamp": "2026-12-04 11:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sniper Elite, Deus Ex and Shadow of the Colossus",
+      "headline": "Thread on /v/ naming Splinter Cell, Deus Ex, Shadow of the Colossus and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753066921",
-      "matched_game": "Sniper Elite",
+      "matched_game": "Splinter Cell",
       "matched_games": [
-        "Sniper Elite",
+        "Splinter Cell",
         "Deus Ex",
-        "Shadow of the Colossus"
+        "Shadow of the Colossus",
+        "Sniper Elite"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -131725,42 +131783,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-21 13:49 UTC"
-    },
-    {
-      "headline": "GTA 6 is a cozy game",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-a-cozy-game/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 13:45 UTC"
-    },
-    {
-      "headline": "The Ultimate GTA Quiz! (YouTube)",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54677503",
-      "matched_game": "The Ultimate Trivia Quiz",
-      "matched_games": [
-        "The Ultimate Trivia Quiz"
-      ],
-      "match_score": 89,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 13:39 UTC"
     }
   ]
 }
