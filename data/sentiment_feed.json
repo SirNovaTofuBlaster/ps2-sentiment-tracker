@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-05 22:44:02 UTC",
+  "last_updated": "2026-12-05 23:12:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII and Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753172317",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII",
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 22:55 UTC"
+    },
     {
       "headline": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
       "source": "Polygon.com",
@@ -37,14 +57,15 @@
       "timestamp": "2026-12-05 22:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 4",
+      "headline": "Thread on /v/ naming Persona 4 and Persona 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753170639",
       "matched_game": "Persona 4",
       "matched_games": [
-        "Persona 4"
+        "Persona 4",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1636,6 +1657,23 @@
       "hype": 0,
       "timestamp": "2026-12-05 18:00 UTC",
       "views": 24665
+    },
+    {
+      "headline": "GameProse: How Video Game Magazines Evolved at the Turn of the Millennium",
+      "source": "Podcast: Millennium Edition | Nintendo, SEGA, and Games of the 2000s",
+      "source_type": "podcast",
+      "feed": "https://feeds.acast.com/public/shows/69e6e95d0b4baf3bf24eb30f",
+      "link": "https://shows.acast.com/millennium-edition-gamecube-dreamcast/episodes/6b1442501f77d4a31556f32c",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-05 18:00 UTC"
     },
     {
       "headline": "Cronos: Lazarus review - mais ação que não dura muito tempo",
@@ -4530,13 +4568,14 @@
       "timestamp": "2026-12-05 07:21 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy XII",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753128810",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
         "Final Fantasy XII"
       ],
       "match_score": 100,
@@ -130974,115 +131013,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 23:19 UTC"
-    },
-    {
-      "headline": "Heroes of Might and Magic 3 Remake - Official Closed Playtest Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=9Snwgs6IH0o",
-      "matched_game": "Heroes of Might and Magic",
-      "matched_games": [
-        "Heroes of Might and Magic"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-21 23:00 UTC",
-      "views": 182723
-    },
-    {
-      "headline": "Sakurai says some people see Kirby Air Riders as a “fake Mario Kart”",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/sakurai-says-some-people-see-kirby-air-riders-as-a-fake-mario-kart/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 23:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752157458",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 23:00 UTC"
-    },
-    {
-      "headline": "Final Fantasy Toy Counterfeiting Ring Ends In $300,000 Bust Of Tifa Lockhart Statues",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/shanghai-police-bust-up-bootleg-tifa-lockhart-toy-operation-2000759206",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 22:54 UTC"
-    },
-    {
-      "headline": "Alt Video is a digital, faux Blockbuster video store that you can fill with movies from your Letterboxd watchlist and Plex server",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/alt-video-is-a-digital-faux-blockbuster-video-store-that-you-can-fill-with-movies-from-your-letterboxd-watchlist-and-plex-server",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 22:50 UTC"
-    },
-    {
-      "headline": "Not Steam Too",
-      "source": "YouTube: Bellular News",
-      "source_type": "youtube",
-      "feed": "youtube:UC3nPaf5MeeDTHA2JN7clidg",
-      "link": "https://www.youtube.com/watch?v=zq0HqRQEbeA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 22:46 UTC",
-      "views": 823184
     }
   ]
 }
