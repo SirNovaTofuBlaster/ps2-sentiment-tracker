@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05 06:55:15 UTC",
+  "last_updated": "2026-12-05 07:05:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Splinter Cell",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753128148",
+      "matched_game": "Splinter Cell",
+      "matched_games": [
+        "Splinter Cell"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 07:00 UTC"
+    },
     {
       "headline": "Let's Play GTA San Andreas DE (PS4) - Part 7",
       "source": "YouTube: Jimbo Gaming PlayStation 2 ",
@@ -2717,15 +2736,15 @@
       "timestamp": "2026-12-04 20:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Resident Evil Code: Veronica X",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753095560",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
-        "Resident Evil 4",
-        "Resident Evil Code: Veronica X"
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -17857,13 +17876,14 @@
       "timestamp": "2026-12-03 19:03 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Persona 4",
+      "headline": "Thread on /vr/ naming God of War and Persona 4",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12967248",
-      "matched_game": "Persona 4",
+      "matched_game": "God of War",
       "matched_games": [
+        "God of War",
         "Persona 4"
       ],
       "match_score": 100,
@@ -132069,42 +132089,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-21 07:12 UTC"
-    },
-    {
-      "headline": "Thread on /vrpg/ naming The Sims",
-      "source": "4chan /vrpg/",
-      "source_type": "4chan",
-      "feed": "4chan:vrpg",
-      "link": "https://boards.4chan.org/vrpg/thread/4166374",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-21 07:01 UTC"
-    },
-    {
-      "headline": "431: Grand Theft Auto 6 INSANE internet hate, GTA 6 highest reviewed game ever, The Game Awards",
-      "source": "Podcast: The XB2 — An Xbox & Gaming Podcast",
-      "source_type": "podcast",
-      "feed": "https://feeds.megaphone.fm/NSR2628308212",
-      "link": "https://traffic.megaphone.fm/NSR5940327248.mp3",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-21 06:56 UTC"
     }
   ]
 }
