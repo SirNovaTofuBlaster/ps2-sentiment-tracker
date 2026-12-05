@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05 09:16:47 UTC",
+  "last_updated": "2026-12-05 09:44:27 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753132107",
+      "matched_game": "Kingdom Hearts II",
+      "matched_games": [
+        "Kingdom Hearts II"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 09:09 UTC"
+    },
     {
       "headline": "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
       "source": "Polygon.com",
@@ -243,6 +262,25 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-05 07:33 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God Hand",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753129051",
+      "matched_game": "God Hand",
+      "matched_games": [
+        "God Hand"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 07:26 UTC"
     },
     {
       "headline": "Thread on /v/ naming Haunting Ground, Woody Woodpecker and God Hand",
@@ -1429,14 +1467,15 @@
       "timestamp": "2026-12-05 00:41 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Black",
+      "headline": "Thread on /vr/ naming Black and Cold Winter",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12969131",
       "matched_game": "Black",
       "matched_games": [
-        "Black"
+        "Black",
+        "Cold Winter"
       ],
       "match_score": 100,
       "match_method": "exact",
