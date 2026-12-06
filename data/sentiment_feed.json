@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-06 18:32:18 UTC",
+  "last_updated": "2026-12-06 18:43:55 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Deus Ex",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590207826",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 18:38 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753224356",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 18:30 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Need for Speed ProStreet",
       "source": "4chan /v/",
@@ -1377,16 +1415,16 @@
       "timestamp": "2026-12-06 14:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Grand Theft Auto: San Andreas and Grand Theft Auto III",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753210421",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
-        "Grand Theft Auto III",
+        "Metal Gear Solid 2: Sons of Liberty",
         "Grand Theft Auto: San Andreas",
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -2007,13 +2045,14 @@
       "views": 2351
     },
     {
-      "headline": "Thread on /v/ naming Splinter Cell and Just Cause",
+      "headline": "Thread on /v/ naming Legacy of Kain: Defiance, Splinter Cell and Just Cause",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753205043",
-      "matched_game": "Splinter Cell",
+      "matched_game": "Legacy of Kain: Defiance",
       "matched_games": [
+        "Legacy of Kain: Defiance",
         "Splinter Cell",
         "Just Cause"
       ],
@@ -4446,6 +4485,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 23:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Thing",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753173892",
+      "matched_game": "The Thing",
+      "matched_games": [
+        "The Thing"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 23:21 UTC"
     },
     {
       "headline": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
@@ -130434,24 +130492,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-22 18:43 UTC"
-    },
-    {
-      "headline": "Grand Theft Auto 6 on the Playstation Tv",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/8RrcqyXdgFA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 18:39 UTC",
-      "views": 8595
     }
   ]
 }
