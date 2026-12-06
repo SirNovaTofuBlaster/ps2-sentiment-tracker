@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 14:40:07 UTC",
+  "last_updated": "2026-12-06 14:51:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -123,6 +123,25 @@
       "match_score": 100,
       "match_method": "fuzzy",
       "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 14:17 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753210998",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": null,
@@ -130847,62 +130866,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-22 14:51 UTC"
-    },
-    {
-      "headline": "Red Dead Redemption 2 PC Ray Tracing Tested: Reality Redemption Mod Analysis",
-      "source": "YouTube: Digital Foundry",
-      "source_type": "youtube",
-      "feed": "youtube:UC9PBzalIcEQCsiIkq36PyUA",
-      "link": "https://www.youtube.com/watch?v=w0jvceSXt8I",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 14:50 UTC",
-      "views": 351866
-    },
-    {
-      "headline": "Thread on /vr/ naming FIFA 2002",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12948212",
-      "matched_game": "FIFA 2002",
-      "matched_games": [
-        "FIFA 2002"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 14:43 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752200406",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
-      "matched_games": [
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 14:41 UTC"
     }
   ]
 }
