@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 22:07:37 UTC",
+  "last_updated": "2026-12-06 22:15:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -616,6 +616,23 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 19:00 UTC"
+    },
+    {
+      "headline": "Top 5 Games That Deserve Prequels | The Flight",
+      "source": "Podcast: Retro Hangover",
+      "source_type": "podcast",
+      "feed": "https://feeds.captivate.fm/retrohangover/",
+      "link": "https://retrohangover.captivate.fm/episode/top-5-games-that-deserve-prequels-the-flight",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-06 19:00 UTC"
     },
@@ -1300,6 +1317,25 @@
       "match_score": 0,
       "match_method": null,
       "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-06 17:00 UTC"
+    },
+    {
+      "headline": "Iron Man, Rayman, and The PC Gaming Show - Easy Allies Podcast - Dec 4, 2026",
+      "source": "Podcast: The Easy Allies Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/IMP2654482957",
+      "link": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/mgln.ai/e/1468/traffic.megaphone.fm/IMP7625551140.mp3",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
@@ -130218,61 +130254,6 @@
       "hype": 0,
       "timestamp": "2026-11-22 22:20 UTC",
       "views": 5963
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752229453",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 22:13 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752229278",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 22:10 UTC"
-    },
-    {
-      "headline": "Physicist’s Long-Lost 1977 Fantasy Text Adventure Discovered On Hard Drive",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/physicists-long-lost-1977-fantasy-text-adventure-discovered-on-hard-drive-2000759290",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 22:10 UTC"
     }
   ]
 }
