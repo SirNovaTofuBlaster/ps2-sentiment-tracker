@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 05:04:27 UTC",
+  "last_updated": "2026-12-06 05:13:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -92,6 +92,25 @@
       "hype": 0,
       "timestamp": "2026-12-06 04:45 UTC",
       "views": 1731
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753190221",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 04:37 UTC"
     },
     {
       "headline": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
@@ -233,7 +252,7 @@
         "God of War"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -583,22 +602,23 @@
       "timestamp": "2026-12-06 01:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City, Max Payne, Grand Theft Auto: San Andreas and 3 more",
+      "headline": "Thread on /v/ naming Kingdom Hearts II, Max Payne, Grand Theft Auto: San Andreas and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753181387",
-      "matched_game": "Grand Theft Auto: Vice City",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "Grand Theft Auto: Vice City",
+        "Kingdom Hearts II",
         "Max Payne",
         "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto: Vice City",
         "Grand Theft Auto III",
         "Final Fantasy X",
         "Miami Vice"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4033,6 +4053,25 @@
       "hype": 0,
       "timestamp": "2026-12-05 14:58 UTC",
       "views": 156810
+    },
+    {
+      "headline": "Thread on /v/ naming Astro Boy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753144494",
+      "matched_game": "Astro Boy",
+      "matched_games": [
+        "Astro Boy"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 14:47 UTC"
     },
     {
       "headline": "Thread on /v/ naming Jurassic: The Hunted, LEGO Star Wars, Tony Hawk's Underground and 7 more",
@@ -130903,26 +130942,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-22 05:13 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and The Sopranos",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752177153",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "The Sopranos"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 05:05 UTC"
     }
   ]
 }
