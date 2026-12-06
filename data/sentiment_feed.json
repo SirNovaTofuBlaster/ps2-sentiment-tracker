@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-06 12:14:42 UTC",
+  "last_updated": "2026-12-06 12:27:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming King Arthur",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753206163",
+      "matched_game": "King Arthur",
+      "matched_games": [
+        "King Arthur"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 12:20 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Monster Hunter",
       "source": "4chan /v/",
@@ -307,6 +326,26 @@
       "timestamp": "2026-12-06 10:28 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Resident Evil 4 and Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753201889",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 10:19 UTC"
+    },
+    {
       "headline": "BioWare rechazó hacer Star Wars KOTOR 2 por una exigencia imposible de LucasArts: lo querían listo en 18 meses",
       "source": "Vandal",
       "source_type": "news",
@@ -341,6 +380,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-06 10:03 UTC"
+    },
+    {
+      "headline": "Thread on /vrpg/ naming Eternal Poison",
+      "source": "4chan /vrpg/",
+      "source_type": "4chan",
+      "feed": "4chan:vrpg",
+      "link": "https://boards.4chan.org/vrpg/thread/4183194",
+      "matched_game": "Eternal Poison",
+      "matched_games": [
+        "Eternal Poison"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 10:01 UTC"
     },
     {
       "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
@@ -5412,18 +5470,20 @@
       "views": 3902
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3, God Hand, Outlaw Golf and 2 more",
+      "headline": "Thread on /v/ naming Shadow of Rome, Urban Reign, God Hand and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753145162",
-      "matched_game": "Devil May Cry 3",
+      "matched_game": "Shadow of Rome",
       "matched_games": [
-        "Devil May Cry 3",
+        "Shadow of Rome",
+        "Urban Reign",
         "God Hand",
         "Outlaw Golf",
         "Devil May Cry 3: Dante's Awakening",
-        "Tomb Raider: Underworld"
+        "Tomb Raider: Underworld",
+        "Devil May Cry 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -130862,44 +130922,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-22 12:44 UTC"
-    },
-    {
-      "headline": "The Goonies MSX - New retrogaming review published on GamesNostalgia",
-      "source": "GamesNostalgia - Retrogaming Reviews, Gaming History and Guides",
-      "source_type": "news",
-      "feed": "https://gamesnostalgia.com/rss2.xml",
-      "link": "https://gamesnostalgia.net/game/the-goonies-msx",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 12:21 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, God of War and Tony Hawk's Pro Skater 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752193192",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "God of War",
-        "Tony Hawk's Pro Skater 3"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 12:19 UTC"
     }
   ]
 }
