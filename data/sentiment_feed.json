@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 08:05:40 UTC",
+  "last_updated": "2026-12-06 08:19:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -134,6 +134,25 @@
       "hype": 0,
       "timestamp": "2026-12-06 06:45 UTC",
       "views": 3581
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753194601",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 06:35 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
@@ -675,13 +694,14 @@
       "timestamp": "2026-12-06 04:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life",
+      "headline": "Thread on /v/ naming Max Payne and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753189667",
-      "matched_game": "Half-Life",
+      "matched_game": "Max Payne",
       "matched_games": [
+        "Max Payne",
         "Half-Life"
       ],
       "match_score": 100,
@@ -130980,42 +131000,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-22 08:22 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752184618",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 08:16 UTC"
-    },
-    {
-      "headline": "Este icónico juego de estrategia tiene una de las premisas más locas de los videojuegos y cumple hoy 30 años",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026326001/este-iconico-juego-de-estrategia-tiene-una-de-las-premisas-mas-locas-de-los-videojuegos-y-cumple-hoy-30-anos/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 08:15 UTC"
     }
   ]
 }
