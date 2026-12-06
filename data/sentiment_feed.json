@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-06 19:41:48 UTC",
+  "last_updated": "2026-12-06 19:55:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Mercenaries: Playground of Destruction",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753229507",
+      "matched_game": "Mercenaries: Playground of Destruction",
+      "matched_games": [
+        "Mercenaries: Playground of Destruction"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 19:52 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753228846",
+      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_games": [
+        "Jak and Daxter: The Precursor Legacy"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 19:42 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Area 51",
       "source": "4chan /v/",
@@ -1619,15 +1657,16 @@
       "timestamp": "2026-12-06 14:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Thing and The Hulk",
+      "headline": "Thread on /v/ naming Iron Man, The Hulk and The Thing",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753210727",
-      "matched_game": "The Thing",
+      "matched_game": "Iron Man",
       "matched_games": [
-        "The Thing",
-        "The Hulk"
+        "Iron Man",
+        "The Hulk",
+        "The Thing"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -10286,6 +10325,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 03:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753118143",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-05 03:09 UTC"
     },
     {
       "headline": "Thread on /v/ naming LEGO Batman",
@@ -130401,44 +130459,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-22 19:58 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Sly 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752219332",
-      "matched_game": "Sly 3",
-      "matched_games": [
-        "Sly 3"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 19:46 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752219252",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
-      "matched_games": [
-        "Jak and Daxter: The Precursor Legacy"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 19:45 UTC"
     }
   ]
 }
