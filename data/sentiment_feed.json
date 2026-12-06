@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-06 03:17:44 UTC",
+  "last_updated": "2026-12-06 03:31:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753187062",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 03:26 UTC"
+    },
     {
       "headline": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
       "source": "PCGamer latest",
@@ -3573,13 +3592,14 @@
       "views": 2943
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming Outlaw Golf and God Hand",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753145162",
-      "matched_game": "God Hand",
+      "matched_game": "Outlaw Golf",
       "matched_games": [
+        "Outlaw Golf",
         "God Hand"
       ],
       "match_score": 100,
@@ -12017,15 +12037,15 @@
       "timestamp": "2026-12-04 15:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims and The Sims 2",
+      "headline": "Thread on /v/ naming The Sims 2 and The Sims",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753078882",
-      "matched_game": "The Sims",
+      "matched_game": "The Sims 2",
       "matched_games": [
-        "The Sims",
-        "The Sims 2"
+        "The Sims 2",
+        "The Sims"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -71864,7 +71884,7 @@
       "timestamp": "2026-11-28 16:52 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
+      "headline": "Thread on /vr/ naming Grand Theft Auto III, Grand Theft Auto: Vice City and Grand Theft Auto: San Andreas",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -71872,8 +71892,8 @@
       "matched_game": "Grand Theft Auto III",
       "matched_games": [
         "Grand Theft Auto III",
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto: Vice City"
+        "Grand Theft Auto: Vice City",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -130871,23 +130891,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-22 03:31 UTC"
-    },
-    {
-      "headline": "GBS-C + iPad4 Screen: A Young Player's Entry-Level Setup for Playing Sega Saturn",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/54701778",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 03:26 UTC"
     }
   ]
 }
