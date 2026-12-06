@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 02:49:45 UTC",
+  "last_updated": "2026-12-06 03:03:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1099,20 +1099,20 @@
       "timestamp": "2026-12-05 21:42 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Shadow of the Colossus, ICO and 1 more",
+      "headline": "Thread on /v/ naming Shadow of the Colossus, ICO, Resident Evil 4 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753168137",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "Resident Evil 4",
         "Shadow of the Colossus",
         "ICO",
+        "Resident Evil 4",
         "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130906,42 +130906,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-22 03:03 UTC"
-    },
-    {
-      "headline": "61 Years Later, Charlie Brown's Greatest Enemy Is Still an Undefeated 'Peanuts' Icon",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/kite-eating-tree-peanuts/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-22 03:00 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Monster Hunter",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/588630203",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-22 02:53 UTC"
     }
   ]
 }
