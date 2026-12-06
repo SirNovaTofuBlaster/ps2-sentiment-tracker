@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-06 15:38:08 UTC",
+  "last_updated": "2026-12-06 15:49:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753214024",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 15:20 UTC"
+    },
     {
       "headline": "Let's Play GTA San Andreas DE (PS4) - Part 9",
       "source": "YouTube: Jimbo Gaming PlayStation 2 ",
@@ -1672,6 +1691,27 @@
       "timestamp": "2026-12-06 08:28 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753198132",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III",
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto: Vice City"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-06 08:27 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -3296,18 +3336,19 @@
       "views": 1567
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Deus Ex",
+      "headline": "Thread on /v/ naming Final Fantasy X, Deus Ex and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753177808",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Deus Ex"
+        "Final Fantasy X",
+        "Deus Ex",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130625,41 +130666,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-11-22 15:53 UTC"
-    },
-    {
-      "headline": "The McElroys faced a strange demand...",
-      "source": "YouTube: Polygon",
-      "source_type": "youtube",
-      "feed": "youtube:UCuVxaQDraOja6xKidcmoufA",
-      "link": "https://www.youtube.com/shorts/TT8hc7EcRzo",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 15:45 UTC",
-      "views": 35897
-    },
-    {
-      "headline": "All sprites in the Fortnite Chapter 7 mini season",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fortnite-chapter-7-mini-season-all-sprites-list-abilities/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-22 15:44 UTC"
     }
   ]
 }
