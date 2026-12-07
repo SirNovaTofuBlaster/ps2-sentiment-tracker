@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-07 07:05:27 UTC",
+  "last_updated": "2026-12-07 07:16:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753266050",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-07 07:04 UTC"
+    },
     {
       "headline": "Guns of Eschaton release countdown: Exact date and time",
       "source": "Destructoid",
@@ -18,6 +37,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 06:48 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Bard's Tale and Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753265287",
+      "matched_game": "The Bard's Tale",
+      "matched_games": [
+        "The Bard's Tale",
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-07 06:43 UTC"
     },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto III",
@@ -4526,18 +4565,18 @@
       "timestamp": "2026-12-06 12:35 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Burnout 3 and Final Fantasy X",
+      "headline": "Thread on /vr/ naming Final Fantasy X and Burnout 3",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12971327",
-      "matched_game": "Burnout 3",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Burnout 3",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Burnout 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -7866,7 +7905,7 @@
       "timestamp": "2026-12-05 21:42 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Shadow of the Colossus, ICO and 3 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Shadow of the Colossus, ICO and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -7878,10 +7917,11 @@
         "ICO",
         "Resident Evil Code: Veronica X",
         "Splinter Cell",
-        "Deus Ex"
+        "Deus Ex",
+        "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130406,62 +130446,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-23 07:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming God Hand and Blade 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752257497",
-      "matched_game": "God Hand",
-      "matched_games": [
-        "God Hand",
-        "Blade 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-23 07:10 UTC"
-    },
-    {
-      "headline": "Solución Wordle en español y tildes hoy 23 de noviembre y pistas a la palabra oculta",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026327002/solucion-wordle-en-espanol-y-tildes-hoy-23-de-noviembre-y-pistas-a-la-palabra-oculta/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-23 07:08 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752257427",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-23 07:08 UTC"
     }
   ]
 }
