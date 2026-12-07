@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 22:34:16 UTC",
+  "last_updated": "2026-12-07 22:42:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -256,13 +256,14 @@
       "timestamp": "2026-12-07 21:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Resident Evil Code: Veronica X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753305035",
-      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
+        "Devil May Cry 3: Dante's Awakening",
         "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
@@ -649,6 +650,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 20:43 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Teen Titans",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753301649",
+      "matched_game": "Teen Titans",
+      "matched_games": [
+        "Teen Titans"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-07 20:39 UTC"
     },
     {
       "headline": "The Game Awards 2026 Winner Predictions - Kinda Funny Gamescast",
@@ -129910,25 +129930,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-23 22:44 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Ratchet & Clank",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752308298",
-      "matched_game": "Ratchet & Clank",
-      "matched_games": [
-        "Ratchet & Clank"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-23 22:39 UTC"
     }
   ]
 }
