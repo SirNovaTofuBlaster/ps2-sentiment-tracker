@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-08 07:23:36 UTC",
+  "last_updated": "2026-12-08 07:37:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Okami",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753334916",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 07:30 UTC"
+    },
     {
       "headline": "Let it Die: Inferno - Infinity Season Trailer | PS5 Games",
       "source": "YouTube: PlayStation",
@@ -693,13 +712,14 @@
       "views": 5781
     },
     {
-      "headline": "Thread on /v/ naming The Punisher",
+      "headline": "Thread on /v/ naming Zone of the Enders and The Punisher",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753320848",
-      "matched_game": "The Punisher",
+      "matched_game": "Zone of the Enders",
       "matched_games": [
+        "Zone of the Enders",
         "The Punisher"
       ],
       "match_score": 100,
@@ -2349,16 +2369,20 @@
       "timestamp": "2026-12-07 21:42 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Katamari Damacy, Silent Hill 2 and 5 more",
+      "headline": "Thread on /v/ naming Prince of Persia: The Sands of Time, Metal Gear Solid 2, Kingdom Hearts and 9 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753305640",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Prince of Persia: The Sands of Time",
       "matched_games": [
+        "Prince of Persia: The Sands of Time",
+        "Metal Gear Solid 2",
+        "Kingdom Hearts",
+        "Silent Hill 2",
+        "Persona 4",
         "Final Fantasy X",
         "Katamari Damacy",
-        "Silent Hill 2",
         "Okami",
         "Devil May Cry 3",
         "Odin Sphere",
@@ -2366,7 +2390,7 @@
         "Rule of Rose"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -129953,62 +129977,6 @@
       "hype": 1,
       "timestamp": "2026-11-24 07:38 UTC",
       "views": 489
-    },
-    {
-      "headline": "Browsing PS5 for the worst (aka best) game to play for my birthday",
-      "source": "YouTube: PeteDorr",
-      "source_type": "youtube",
-      "feed": "youtube:UCeTvRtfRFyWXdO_ZbyArPjA",
-      "link": "https://www.youtube.com/watch?v=_-IU64bN2uc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 45,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:35 UTC",
-      "views": 3828
-    },
-    {
-      "headline": "GTA 6 arrasa en PlayStation: ha logrado el mayor lanzamiento en la historia de la plataforma de Sony",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026328003/gta-6-arrasa-en-playstation-ha-logrado-el-mayor-lanzamiento-en-la-historia-de-la-plataforma-de-sony/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III and Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752334537",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III",
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:26 UTC"
     }
   ]
 }
