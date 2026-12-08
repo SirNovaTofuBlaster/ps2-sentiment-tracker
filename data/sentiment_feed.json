@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 00:29:07 UTC",
+  "last_updated": "2026-12-08 00:38:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -891,14 +891,17 @@
       "timestamp": "2026-12-07 22:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming The Thing, Silent Hill 2, Deus Ex and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753306732",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "The Thing",
       "matched_games": [
-        "Silent Hill 2"
+        "The Thing",
+        "Silent Hill 2",
+        "Deus Ex",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1002,17 +1005,22 @@
       "timestamp": "2026-12-07 21:42 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Okami, Devil May Cry 3, Silent Hill 2 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753305640",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Okami",
       "matched_games": [
-        "Final Fantasy X"
+        "Okami",
+        "Devil May Cry 3",
+        "Silent Hill 2",
+        "Odin Sphere",
+        "Final Fantasy X",
+        "Katamari Damacy"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -8721,19 +8729,20 @@
       "views": 30681
     },
     {
-      "headline": "Thread on /v/ naming Fight Club, Resident Evil Code: Veronica X and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Resident Evil 4, Resident Evil Code: Veronica X, Kingdom Hearts and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753258259",
-      "matched_game": "Fight Club",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Fight Club",
+        "Resident Evil 4",
         "Resident Evil Code: Veronica X",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Fight Club"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130117,43 +130126,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-24 00:42 UTC"
-    },
-    {
-      "headline": "25 Years Later, GTA 3 Is Still the Most Fascinating Open-World Experiment",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-3-retrospective-rockstar-games/",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 00:35 UTC"
-    },
-    {
-      "headline": "Ghost Justice - Official Atmospheric Teaser Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=iK9Y4JNq48s",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 00:30 UTC",
-      "views": 45429
     }
   ]
 }
