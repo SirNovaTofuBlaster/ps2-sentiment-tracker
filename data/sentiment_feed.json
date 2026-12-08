@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 07:13:56 UTC",
+  "last_updated": "2026-12-08 07:23:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -19,6 +19,25 @@
       "hype": 0,
       "timestamp": "2026-12-08 07:00 UTC",
       "views": 99
+    },
+    {
+      "headline": "Thread on /vr/ naming The Arcade",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12973997",
+      "matched_game": "The Arcade",
+      "matched_games": [
+        "The Arcade"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 06:58 UTC"
     },
     {
       "headline": "Thread on /v/ naming Final Fantasy X",
@@ -55,6 +74,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 06:29 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Crash Twinsanity and Sonic Heroes",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753332081",
+      "matched_game": "Crash Twinsanity",
+      "matched_games": [
+        "Crash Twinsanity",
+        "Sonic Heroes"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 06:08 UTC"
     },
     {
       "headline": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
@@ -2310,24 +2349,24 @@
       "timestamp": "2026-12-07 21:42 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Rule of Rose, Final Fantasy X, Katamari Damacy and 5 more",
+      "headline": "Thread on /v/ naming Final Fantasy X, Katamari Damacy, Silent Hill 2 and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753305640",
-      "matched_game": "Rule of Rose",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Rule of Rose",
         "Final Fantasy X",
         "Katamari Damacy",
         "Silent Hill 2",
         "Okami",
         "Devil May Cry 3",
         "Odin Sphere",
-        "Shin Megami Tensei: Nocturne"
+        "Shin Megami Tensei: Nocturne",
+        "Rule of Rose"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5487,22 +5526,22 @@
       "views": 36248
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, God Hand, King Arthur and 3 more",
+      "headline": "Thread on /v/ naming God Hand, King Arthur, Kingdom Hearts II and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753287848",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
         "God Hand",
         "King Arthur",
         "Kingdom Hearts II",
         "Devil May Cry",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -129970,84 +130009,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-24 07:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752334206",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:16 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752334217",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:16 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Spider-Man",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12951501",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:15 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII, Final Fantasy X and Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752334105",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII",
-        "Final Fantasy X",
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 07:13 UTC"
     }
   ]
 }
