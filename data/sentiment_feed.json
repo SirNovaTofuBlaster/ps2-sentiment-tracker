@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-08 05:41:38 UTC",
+  "last_updated": "2026-12-08 06:11:32 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vr/ naming Final Fantasy X",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12973968",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 05:52 UTC"
+    },
     {
       "headline": "Warframe: Tau release countdown: Exact date and time",
       "source": "Destructoid",
@@ -20,17 +39,18 @@
       "timestamp": "2026-12-08 05:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753330102",
-      "matched_game": "Half-Life",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -114,6 +134,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 04:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753327456",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 04:10 UTC"
     },
     {
       "headline": "Pokémon White Version 2",
@@ -294,6 +333,25 @@
       "hype": 0,
       "timestamp": "2026-12-08 02:44 UTC",
       "views": 3374
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753323120",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 02:40 UTC"
     },
     {
       "headline": "Beating EVERY PS2 Game #146: The Polar Express (part 2)",
@@ -130010,58 +130068,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-11-24 06:20 UTC"
-    },
-    {
-      "headline": "Jamin Warren, founder, Killscreen.",
-      "source": "Podcast: My Perfect Console with Simon Parkin",
-      "source_type": "podcast",
-      "feed": "https://feeds.acast.com/public/shows/63b458521043e00011114396",
-      "link": "https://shows.acast.com/my-perfect-console/episodes/jamin-warren-founder-killscreen",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 06:00 UTC"
-    },
-    {
-      "headline": "We made a daily history game where you guess the year. How forgiving should a near miss be?",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54784862",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 05:51 UTC"
-    },
-    {
-      "headline": "Cyberpunk 2 Creative Director Jokes Game Is Cancelled",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/watch?v=LYX2bWflTm0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 05:45 UTC",
-      "views": 244
     }
   ]
 }
