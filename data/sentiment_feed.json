@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 01:52:55 UTC",
+  "last_updated": "2026-12-08 02:20:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 01:37 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753319839",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 01:34 UTC"
     },
     {
       "headline": "Marvel rinde un emotivo homenaje a Sir Patrick Stewart en un evento para fans en Londres, antes del estreno de Avengers: Doomsday",
@@ -4890,14 +4909,15 @@
       "views": 1007
     },
     {
-      "headline": "Thread on /vr/ naming Ratchet & Clank",
+      "headline": "Thread on /vr/ naming Ratchet & Clank and Ape Escape 3",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12973185",
       "matched_game": "Ratchet & Clank",
       "matched_games": [
-        "Ratchet & Clank"
+        "Ratchet & Clank",
+        "Ape Escape 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -17899,7 +17919,7 @@
       "timestamp": "2026-12-05 18:04 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4, Okami and Persona 3",
+      "headline": "Thread on /vg/ naming Persona 4, Okami, Persona 3 and 1 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -17908,7 +17928,8 @@
       "matched_games": [
         "Persona 4",
         "Okami",
-        "Persona 3"
+        "Persona 3",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -129858,146 +129879,6 @@
       "hype": 0,
       "timestamp": "2026-11-24 02:20 UTC",
       "views": 12003
-    },
-    {
-      "headline": "What's everyone playing that ISN'T GTA VI?",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54778020",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 02:08 UTC"
-    },
-    {
-      "headline": "Kendo Rage 1 & 2 announced for Nintendo Switch",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/kendo-rage-1-2-announced-for-nintendo-switch/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-24 02:03 UTC"
-    },
-    {
-      "headline": "Final Fantasy VII Revelation Has Been Rated For Switch 2 By The ESRB",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/final-fantasy-vii-revelation-has-been-rated-for-switch-2-by-the-esrb",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 02:00 UTC"
-    },
-    {
-      "headline": "GTA 6 Is 'Probably the Greatest Artistic Achievement in History', Says Cyberpunk 2 Director",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/gta-6-is-probably-the-greatest-artistic-achievement-in-history-says-cyberpunk-2-director",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-24 02:00 UTC"
-    },
-    {
-      "headline": "Tetris® 99 – 58th MAXIMUS CUP Gameplay Trailer – Nintendo Switch",
-      "source": "YouTube: Nintendo of America",
-      "source_type": "youtube",
-      "feed": "youtube:UCGIY_O-8vW4rfX98KlMkvRg",
-      "link": "https://www.youtube.com/watch?v=7AXiDrvTd7k",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 02:00 UTC",
-      "views": 88194
-    },
-    {
-      "headline": "SSX Recomp Out NOW! SO GOOD! Another Xbox 360 Recomp",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=RYwE72ItP1A",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 02:00 UTC",
-      "views": 13368
-    },
-    {
-      "headline": "Kendo Rage 1&2 announced for PS5, Switch, and PC",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/kendo-rage-1-2-announced-for-ps5-switch-and-pc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-24 01:59 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752320283",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 01:53 UTC"
     }
   ]
 }
