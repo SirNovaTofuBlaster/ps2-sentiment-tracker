@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 16:49:10 UTC",
+  "last_updated": "2026-12-08 16:57:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -367,6 +367,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-08 16:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753356241",
+      "matched_game": "Spider-Man 2",
+      "matched_games": [
+        "Spider-Man 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 16:14 UTC"
     },
@@ -1408,6 +1427,25 @@
       "hype": 0,
       "timestamp": "2026-12-08 14:53 UTC",
       "views": 1966
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753351773",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 14:51 UTC"
     },
     {
       "headline": "Let's Play GTA San Andreas DE (PS4) - Part 11",
@@ -2842,22 +2880,23 @@
       "views": 1350
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Shadow the Hedgehog, Indigo Prophecy and 3 more",
+      "headline": "Thread on /v/ naming Need for Speed Undercover, Shadow the Hedgehog, Indigo Prophecy and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753345262",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Need for Speed Undercover",
       "matched_games": [
-        "Grand Theft Auto III",
+        "Need for Speed Undercover",
         "Shadow the Hedgehog",
         "Indigo Prophecy",
         "Dog's Life",
         "Half-Life",
-        "Grand Theft Auto: San Andreas"
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -129965,111 +130004,6 @@
       "hype": 0,
       "timestamp": "2026-11-24 17:00 UTC",
       "views": 1048069
-    },
-    {
-      "headline": "This GTA 6 Moment Is A Trolling Master Class From Rockstar",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-fake-looney-tunes-wall-where-is-map-location-car-crash-videos/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:56 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752359819",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:56 UTC"
-    },
-    {
-      "headline": "Final Fantasy 14 Is Letting Players Travel Between North American And European Servers For The First Time In 16 Years And Fans Are Psyched",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/final-fantasy-14-is-letting-players-travel-between-north-america-and-european-servers-for-the-first-time-in-16-years-and-fans-are-psyched-2001000012",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:51 UTC"
-    },
-    {
-      "headline": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/rpg/attention-strategy-rpg-sickos-the-fire-emblem-style-game-that-captured-our-hearts-4-years-ago-is-back-with-a-sequel/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:51 UTC"
-    },
-    {
-      "headline": "Los artistas de Ninja Theory comparten numerosos artes conceptuales de los escenarios de Senua",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026328031/los-artistas-de-ninja-theory-comparten-numerosos-artes-conceptuales-de-los-escenarios-de-senua/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:50 UTC"
-    },
-    {
-      "headline": "The Cube - Official Archive File #1 Teaser Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=M69kuiyffsY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 16:50 UTC",
-      "views": 42129
     }
   ]
 }
