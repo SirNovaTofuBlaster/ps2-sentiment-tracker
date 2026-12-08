@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 22:15:03 UTC",
+  "last_updated": "2026-12-08 22:28:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -54,6 +54,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 22:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753378149",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 21:59 UTC"
     },
     {
       "headline": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
@@ -231,15 +250,19 @@
       "timestamp": "2026-12-08 21:24 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Need for Speed Underground 2 and Devil May Cry 3",
+      "headline": "Thread on /v/ naming MVP Baseball 2005, Resident Evil 4, Devil May Cry 3 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753375592",
-      "matched_game": "Need for Speed Underground 2",
+      "matched_game": "MVP Baseball 2005",
       "matched_games": [
+        "MVP Baseball 2005",
+        "Resident Evil 4",
+        "Devil May Cry 3",
         "Need for Speed Underground 2",
-        "Devil May Cry 3"
+        "Final Fantasy X",
+        "Shadow the Hedgehog"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -8557,20 +8580,21 @@
       "views": 1876
     },
     {
-      "headline": "Thread on /v/ naming The Arcade, Metal Gear Solid 2: Sons of Liberty, Dead or Alive 2 and 1 more",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Metal Gear Solid 2: Sons of Liberty, Dead or Alive 2 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753326668",
-      "matched_game": "The Arcade",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
-        "The Arcade",
+        "Grand Theft Auto: San Andreas",
         "Metal Gear Solid 2: Sons of Liberty",
         "Dead or Alive 2",
-        "Devil May Cry"
+        "Devil May Cry",
+        "The Arcade"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130401,94 +130425,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-24 22:30 UTC"
-    },
-    {
-      "headline": "How to flip your car in GTA 6",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-flip-car-how-to/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 22:27 UTC"
-    },
-    {
-      "headline": "Jocko Willink explica por qué Chris Pratt clava al tío Jake y cómo nació la película de 'El camino del pequeño guerrero'",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/way-of-the-warrior-kid/115469/entrevista-jocko-willink-camino-del-pequeno-guerrero-chris-pratt",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 22:27 UTC"
-    },
-    {
-      "headline": "Jason's Jump In GTA 6 Reminds Us Of Seinfeld",
-      "source": "YouTube: GameSpot",
-      "source_type": "youtube",
-      "feed": "youtube:UCbu2SsF-Or3Rsn3NxqODImw",
-      "link": "https://www.youtube.com/shorts/GKg4FmJhfhY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 22:27 UTC",
-      "views": 52123
-    },
-    {
-      "headline": "WoW Forever Sunken Temple class quests (and why Undead Paladins can’t do theirs)",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/wow-forever-sunken-temple-class-quests-and-why-undead-paladins-cant-do-theirs/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 22:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Splinter Cell",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752381532",
-      "matched_game": "Splinter Cell",
-      "matched_games": [
-        "Splinter Cell"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 22:23 UTC"
     }
   ]
 }
