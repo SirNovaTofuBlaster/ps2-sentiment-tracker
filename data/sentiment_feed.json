@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 11:28:55 UTC",
+  "last_updated": "2026-12-08 11:56:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -867,14 +867,15 @@
       "timestamp": "2026-12-08 08:23 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4",
+      "headline": "Thread on /vg/ naming Persona 4 and Persona 3",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/590388749",
       "matched_game": "Persona 4",
       "matched_games": [
-        "Persona 4"
+        "Persona 4",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1051,6 +1052,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 06:29 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex and Area 51",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753332247",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Area 51"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 06:12 UTC"
     },
     {
       "headline": "Thread on /v/ naming Iron Man",
@@ -1329,6 +1350,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 04:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753327805",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 04:18 UTC"
     },
     {
       "headline": "Thread on /v/ naming Deus Ex",
@@ -1744,15 +1784,16 @@
       "views": 9443
     },
     {
-      "headline": "Thread on /v/ naming Zone of the Enders and The Punisher",
+      "headline": "Thread on /v/ naming The Punisher, Zone of the Enders and Teenage Mutant Ninja Turtles",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753320848",
-      "matched_game": "Zone of the Enders",
+      "matched_game": "The Punisher",
       "matched_games": [
+        "The Punisher",
         "Zone of the Enders",
-        "The Punisher"
+        "Teenage Mutant Ninja Turtles"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1966,18 +2007,18 @@
       "views": 591080
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X and Unlimited SaGa",
+      "headline": "Thread on /v/ naming Unlimited SaGa and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753319289",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Unlimited SaGa",
       "matched_games": [
-        "Final Fantasy X",
-        "Unlimited SaGa"
+        "Unlimited SaGa",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4569,20 +4610,22 @@
       "timestamp": "2026-12-07 19:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims, True Crime: Streets of L.A., Red Faction and 1 more",
+      "headline": "Thread on /v/ naming Deus Ex, True Crime: Streets of L.A., Red Faction and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753296653",
-      "matched_game": "The Sims",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "The Sims",
+        "Deus Ex",
         "True Crime: Streets of L.A.",
         "Red Faction",
-        "Persona 3"
+        "Persona 3",
+        "The Sims",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -129529,163 +129572,6 @@
       "hype": 0,
       "timestamp": "2026-11-24 12:00 UTC",
       "views": 3901
-    },
-    {
-      "headline": "Tiny Bookshop, el relajante juego de gestión de una librería, confirma hito de ventas y anuncia expansión",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026328021/tiny-bookshop-el-relajante-juego-de-gestion-de-una-libreria-confirma-hito-de-ventas-y-anuncia-expansion/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:55 UTC"
-    },
-    {
-      "headline": "Rockstar is actively shopping Red Dead Redemption movie and TV rights around, just don't expect the same for Grand Theft Auto",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/red-dead-redemption-movie-tv-rights-100-million-usd-no-gta",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:54 UTC"
-    },
-    {
-      "headline": "Steam revamps its marketplace for the 2nd time this year",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/software/platforms/steam-revamps-its-marketplace-for-the-2nd-time-this-year/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:49 UTC"
-    },
-    {
-      "headline": "GTA 6 players are already starting to get very good at heists, despite all the new challenges Rockstar has added to the game",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/gta-6-players-getting-very-good-at-heists-despite-challenges",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:47 UTC"
-    },
-    {
-      "headline": "Pokémon Teams Up With Casetify On A New Line Of Phone Cases And Accessories",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752342969",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:39 UTC"
-    },
-    {
-      "headline": "\"The torch passes to the open source recomp and emulation projects\": GTA 6 leaker Cyberleek claims to have released crimsim's Xbox executable and denies crypto grifting",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/the-torch-passes-to-the-open-source-recomp-and-emulation-projects-gta-6-leaker-cyberleek-claims-to-have-released-crimsims-xbox-executable-and-denies-crypto-grifting",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-24 11:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Jak II",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752342914",
-      "matched_game": "Jak II",
-      "matched_games": [
-        "Jak II"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:37 UTC"
-    },
-    {
-      "headline": "Warhammer 40,000: Boltgun 2 captures the franchise's bloody absurdity like nothing else",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/warhammer-40000-boltgun-2-now-playing",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 11:31 UTC"
     }
   ]
 }
