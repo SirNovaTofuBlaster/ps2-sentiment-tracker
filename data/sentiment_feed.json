@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 18:43:52 UTC",
+  "last_updated": "2026-12-08 18:52:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1568,14 +1568,15 @@
       "timestamp": "2026-12-08 16:46 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3",
+      "headline": "Thread on /v/ naming Silent Hill 3 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753357925",
       "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Silent Hill 3"
+        "Silent Hill 3",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1922,6 +1923,25 @@
       "views": 2217
     },
     {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753356619",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 16:20 UTC"
+    },
+    {
       "headline": "Do Resellers Deserve to Get Ripped Off?",
       "source": "YouTube: Pixel Game Squad",
       "source_type": "youtube",
@@ -2044,6 +2064,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 16:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753356206",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 16:13 UTC"
     },
     {
       "headline": "Thread on /v/ naming Spider-Man 3 and Spider-Man",
@@ -6619,19 +6658,20 @@
       "views": 1642
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Dead or Alive 2 and Devil May Cry",
+      "headline": "Thread on /v/ naming The Arcade, Metal Gear Solid 2: Sons of Liberty, Dead or Alive 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753326668",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "The Arcade",
       "matched_games": [
+        "The Arcade",
         "Metal Gear Solid 2: Sons of Liberty",
         "Dead or Alive 2",
         "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130382,58 +130422,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-24 18:52 UTC"
-    },
-    {
-      "headline": "An Unexpected Arcade Classic Is Getting a Live-Action Movie From Controversial Studio",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/metal-slug-live-action-film-announced/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-24 18:48 UTC"
-    },
-    {
-      "headline": "Studio founded by former Apex Legends leaders is closing without releasing a game",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/gaming-industry/studio-founded-by-former-apex-legends-leaders-is-closing-without-releasing-a-game/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 18:46 UTC"
-    },
-    {
-      "headline": "The Blood of Dawnwalker — Accolades Trailer",
-      "source": "YouTube: Bandai Namco Entertainment America",
-      "source_type": "youtube",
-      "feed": "youtube:UC_ntXHv-XdKCD7CPynVvnQw",
-      "link": "https://www.youtube.com/watch?v=MJQV9rUnfEI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-24 18:44 UTC",
-      "views": 8615
     }
   ]
 }
