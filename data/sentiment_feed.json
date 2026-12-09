@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 22:44:46 UTC",
+  "last_updated": "2026-12-09 22:58:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 22:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753452241",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 22:25 UTC"
     },
     {
       "headline": "Thread on /v/ naming Half-Life",
@@ -3802,19 +3821,19 @@
       "views": 2061
     },
     {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy, Deus Ex and Half-Life",
+      "headline": "Thread on /v/ naming Deus Ex, Half-Life and Jak and Daxter: The Precursor Legacy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753430852",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Jak and Daxter: The Precursor Legacy",
         "Deus Ex",
-        "Half-Life"
+        "Half-Life",
+        "Jak and Daxter: The Precursor Legacy"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5434,6 +5453,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 15:08 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Silent Hill 2 and Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12976028",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 15:07 UTC"
     },
     {
       "headline": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
@@ -130939,76 +130978,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 22:58 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752461947",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:57 UTC"
-    },
-    {
-      "headline": "How to get adrenaline in GTA 6",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-adrenaline-how-to-get/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:57 UTC"
-    },
-    {
-      "headline": "Mike Tomlin Lives His Best Life In Minecraft While The Steelers Implode",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/mike-tomlin-lives-his-best-life-in-minecraft-while-the-steelers-implode-2001000512",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:55 UTC"
-    },
-    {
-      "headline": "With Grand Theft Auto 6, The Series Has Outgrown Some Of Its Joke Brand Names",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/with-grand-theft-auto-6-the-series-has-outgrown-some-of-its-joke-brand-names-2001000507",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:54 UTC"
     }
   ]
 }
