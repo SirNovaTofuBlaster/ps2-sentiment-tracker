@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 07:21:49 UTC",
+  "last_updated": "2026-12-09 07:35:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -71,6 +71,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 06:19 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753404683",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 06:13 UTC"
     },
     {
       "headline": "FC 27 maintenance (Dec. 9): When will the servers come back online",
@@ -11726,17 +11745,18 @@
       "views": 16985
     },
     {
-      "headline": "Thread on /v/ naming God Hand, The Punisher, Zone of the Enders and 1 more",
+      "headline": "Thread on /v/ naming Marvel vs. Capcom 2, The Punisher, Zone of the Enders and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753320848",
-      "matched_game": "God Hand",
+      "matched_game": "Marvel vs. Capcom 2",
       "matched_games": [
-        "God Hand",
+        "Marvel vs. Capcom 2",
         "The Punisher",
         "Zone of the Enders",
-        "Teenage Mutant Ninja Turtles"
+        "Teenage Mutant Ninja Turtles",
+        "God Hand"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -130759,25 +130779,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 07:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Zone of the Enders",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752410185",
-      "matched_game": "Zone of the Enders",
-      "matched_games": [
-        "Zone of the Enders"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 07:28 UTC"
     }
   ]
 }
