@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-09 05:25:45 UTC",
+  "last_updated": "2026-12-09 05:39:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Monster Hunter",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590493993",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 05:34 UTC"
+    },
     {
       "headline": "Marathon - Official Deathmatch Overview Trailer",
       "source": "YouTube: IGN",
@@ -4679,19 +4698,21 @@
       "views": 330
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Persona 3 and Final Fantasy X",
+      "headline": "Thread on /v/ naming Deus Ex, Persona 3, Final Fantasy X and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753362168",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Grand Theft Auto III",
+        "Deus Ex",
         "Persona 3",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Grand Theft Auto III",
+        "Castlevania: Lament of Innocence"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -10666,6 +10687,25 @@
       "matched_games": [
         "Crash Twinsanity",
         "Sonic Heroes"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-08 06:08 UTC"
+    },
+    {
+      "headline": "Thread on /vmg/ naming The Sims",
+      "source": "4chan /vmg/",
+      "source_type": "4chan",
+      "feed": "4chan:vmg",
+      "link": "https://boards.4chan.org/vmg/thread/2296798",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -130713,44 +130753,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-25 05:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming King Arthur",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752405984",
-      "matched_game": "King Arthur",
-      "matched_games": [
-        "King Arthur"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 05:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752405847",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 05:30 UTC"
     }
   ]
 }
