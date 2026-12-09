@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-09 22:03:40 UTC",
+  "last_updated": "2026-12-09 22:16:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753450787",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 22:02 UTC"
+    },
     {
       "headline": "All outfits and how to unlock them in Pokémon Pokopia",
       "source": "Polygon.com",
@@ -88,19 +107,19 @@
       "timestamp": "2026-12-09 21:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Resident Evil 4 and Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2, Resident Evil Code: Veronica X and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753449930",
-      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
+        "Silent Hill 2",
         "Resident Evil Code: Veronica X",
-        "Resident Evil 4",
-        "Silent Hill 2"
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -336,6 +355,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 20:59 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753446374",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 20:55 UTC"
     },
     {
       "headline": "Black Friday 2026 Console Sales: Which Platform Did The Best?",
@@ -130907,113 +130945,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 22:18 UTC"
-    },
-    {
-      "headline": "Here's what fans had to say about their experience with the Persona 4 Revival TwitchCon demo!",
-      "source": "YouTube: Official ATLUS West",
-      "source_type": "youtube",
-      "feed": "youtube:UC7hgDFSPvJVIUx_b8i1cILA",
-      "link": "https://www.youtube.com/shorts/sTNawhM8xk0",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-25 22:15 UTC",
-      "views": 8600
-    },
-    {
-      "headline": "Remember when we thought this woman might be Lucia 😂 #gta6 #bikini #npc #gaming #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/ltzR-ZqJ5Wc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:15 UTC",
-      "views": 31964
-    },
-    {
-      "headline": "Devolver Digital Has Invented an Entire Piece of Lost Gaming History",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54851188",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:13 UTC"
-    },
-    {
-      "headline": "Devolver Digital Has Invented an Entire Piece of Lost Gaming History",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/54851186",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:13 UTC"
-    },
-    {
-      "headline": "Can We Become Pool Sharks In GTA 6",
-      "source": "YouTube: Kinda Funny Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCT6QFE3peNry9PdO5uGj96g",
-      "link": "https://www.youtube.com/watch?v=y5uOOu46Dfs",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:11 UTC",
-      "views": 14570
-    },
-    {
-      "headline": "US Forest Service Releases Bigfoot Reports That Read Like Something Out Of Control",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/us-forest-service-releases-bigfoot-reports-that-read-like-something-out-of-control-2001000476",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:08 UTC"
     }
   ]
 }
