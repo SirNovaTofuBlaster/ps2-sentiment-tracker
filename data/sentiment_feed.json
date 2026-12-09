@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-09 22:16:46 UTC",
+  "last_updated": "2026-12-09 22:30:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753451984",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 22:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming FIFA Street",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753451459",
+      "matched_game": "FIFA Street",
+      "matched_games": [
+        "FIFA Street"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 22:13 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
       "source": "4chan /v/",
@@ -71,6 +109,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-09 22:00 UTC"
+    },
+    {
+      "headline": "Thread on /vst/ naming Blade 2",
+      "source": "4chan /vst/",
+      "source_type": "4chan",
+      "feed": "4chan:vst",
+      "link": "https://boards.4chan.org/vst/thread/2537383",
+      "matched_game": "Blade 2",
+      "matched_games": [
+        "Blade 2"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 21:57 UTC"
     },
     {
       "headline": "Avengers: Doomsday Directors Make Official Spoiler Plea to Fans Ahead of Release",
@@ -19505,7 +19562,7 @@
       "timestamp": "2026-12-08 08:23 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4 and Persona 3",
+      "headline": "Thread on /vg/ naming Persona 4, Persona 3 and Persona 3 FES",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -19513,7 +19570,8 @@
       "matched_game": "Persona 4",
       "matched_games": [
         "Persona 4",
-        "Persona 3"
+        "Persona 3",
+        "Persona 3 FES"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -130834,117 +130892,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 22:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Driver: Parallel Lines",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752459839",
-      "matched_game": "Driver: Parallel Lines",
-      "matched_games": [
-        "Driver: Parallel Lines"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:27 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex and Area 51",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752459649",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Area 51"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming ICO",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752459691",
-      "matched_game": "ICO",
-      "matched_games": [
-        "ICO"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:25 UTC"
-    },
-    {
-      "headline": "Capcom Is Officially Killing Its 'Jurassic World Meets Overwatch' Shooter",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/exoprimal-capcom-shutting-down-2027/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Just Cause",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752459416",
-      "matched_game": "Just Cause",
-      "matched_games": [
-        "Just Cause"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:21 UTC"
-    },
-    {
-      "headline": "All Peewees Billboard locations in GTA 6",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-peewees-billboard-location-challenge-waink/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:18 UTC"
     }
   ]
 }
