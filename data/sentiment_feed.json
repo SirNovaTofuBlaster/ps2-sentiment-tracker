@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 08:10:03 UTC",
+  "last_updated": "2026-12-09 08:19:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -106,6 +106,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 06:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Midnight Club",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753405876",
+      "matched_game": "Midnight Club",
+      "matched_games": [
+        "Midnight Club"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 06:46 UTC"
     },
     {
       "headline": "Path of Exile 2: Jonathan Rogers explica por qué el lanzamiento 1.0 es el momento ideal para entrar al juego | Entrevista",
@@ -3023,17 +3042,18 @@
       "timestamp": "2026-12-08 21:26 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming ICO",
+      "headline": "Thread on /vr/ naming Final Fantasy X and ICO",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12974912",
-      "matched_game": "ICO",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
         "ICO"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -10591,15 +10611,15 @@
       "timestamp": "2026-12-08 09:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tekken 4, Tekken 5, SSX 3 and 7 more",
+      "headline": "Thread on /v/ naming Tekken 5, Tekken 4, SSX 3 and 7 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753338063",
-      "matched_game": "Tekken 4",
+      "matched_game": "Tekken 5",
       "matched_games": [
-        "Tekken 4",
         "Tekken 5",
+        "Tekken 4",
         "SSX 3",
         "Avatar: The Last Airbender",
         "Guilty Gear XX: Accent Core plus",
