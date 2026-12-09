@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 02:23:43 UTC",
+  "last_updated": "2026-12-09 02:34:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -399,17 +399,19 @@
       "views": 2160
     },
     {
-      "headline": "Thread on /v/ naming Area 51",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Area 51 and Okami",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753392142",
-      "matched_game": "Area 51",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
-        "Area 51"
+        "Grand Theft Auto: San Andreas",
+        "Area 51",
+        "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -625,6 +627,26 @@
       "is_digital_only": false,
       "sentiment": 50,
       "hype": 1,
+      "timestamp": "2026-12-09 01:03 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4 and Shadow of the Colossus",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753389602",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "Shadow of the Colossus"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
       "timestamp": "2026-12-09 01:03 UTC"
     },
     {
@@ -9722,19 +9744,19 @@
       "timestamp": "2026-12-08 09:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Soul Calibur 2, Tekken 5, Tekken 4 and 6 more",
+      "headline": "Thread on /v/ naming Tekken 4, Tekken 5, SSX 3 and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753338063",
-      "matched_game": "Soul Calibur 2",
+      "matched_game": "Tekken 4",
       "matched_games": [
-        "Soul Calibur 2",
-        "Tekken 5",
         "Tekken 4",
+        "Tekken 5",
         "SSX 3",
         "Avatar: The Last Airbender",
         "Guilty Gear XX: Accent Core plus",
+        "Soul Calibur 2",
         "Soul Calibur 3",
         "SoulCalibur II",
         "Dead or Alive 2"
