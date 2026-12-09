@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 06:14:01 UTC",
+  "last_updated": "2026-12-09 06:23:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -54,6 +54,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-09 05:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753402951",
+      "matched_game": "Max Payne",
+      "matched_games": [
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 05:28 UTC"
     },
     {
       "headline": "Marathon - Official Deathmatch Overview Trailer",
@@ -4770,21 +4789,22 @@
       "views": 330
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Persona 3, Final Fantasy X and 2 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Persona 3, Final Fantasy X and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753362168",
-      "matched_game": "Deus Ex",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Deus Ex",
+        "Resident Evil 4",
         "Persona 3",
         "Final Fantasy X",
         "Grand Theft Auto III",
-        "Castlevania: Lament of Innocence"
+        "Castlevania: Lament of Innocence",
+        "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130708,47 +130728,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 06:41 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Half-Life and Katamari Damacy",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12953031",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life",
-        "Katamari Damacy"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 06:18 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Final Fantasy X and The Bouncer",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752407714",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "Final Fantasy X",
-        "The Bouncer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 06:16 UTC"
     }
   ]
 }
