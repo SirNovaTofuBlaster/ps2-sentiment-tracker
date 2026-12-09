@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 02:34:43 UTC",
+  "last_updated": "2026-12-09 02:48:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -19649,6 +19649,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-07 08:51 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Guitar Hero",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12972652",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -130907,60 +130926,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-25 02:53 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Tony Hawk's Underground",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752397943",
-      "matched_game": "Tony Hawk's Underground",
-      "matched_games": [
-        "Tony Hawk's Underground"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 02:47 UTC"
-    },
-    {
-      "headline": "Dinghai: The Ocean Pillar launches December 3",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/dinghai-the-ocean-pillar-launches-december-3",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 02:38 UTC"
-    },
-    {
-      "headline": "There is a haunted hotel in the middle of Vice City with a safe inside! #gta6 #haunted #hotel #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/jT1LwojE1eI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 02:34 UTC",
-      "views": 21620
     }
   ]
 }
