@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-09 15:51:25 UTC",
+  "last_updated": "2026-12-09 16:00:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753426401",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 15:47 UTC"
+    },
     {
       "headline": "Helldivers 2 - Official Wings of Annihilation Deep Dive",
       "source": "YouTube: IGN",
@@ -876,6 +895,28 @@
       "timestamp": "2026-12-09 14:11 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Sonic Heroes, Sonic Riders, Crazy Taxi and 1 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753421109",
+      "matched_game": "Sonic Heroes",
+      "matched_games": [
+        "Sonic Heroes",
+        "Sonic Riders",
+        "Crazy Taxi",
+        "Freedom Fighters"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 14:05 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Sonic Riders and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -1105,21 +1146,22 @@
       "views": 555
     },
     {
-      "headline": "Thread on /vr/ naming Grand Theft Auto III, Midnight Club, The Warriors and 2 more",
+      "headline": "Thread on /vr/ naming Max Payne, Grand Theft Auto III, State of Emergency and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12975893",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Max Payne",
       "matched_games": [
+        "Max Payne",
         "Grand Theft Auto III",
-        "Midnight Club",
-        "The Warriors",
         "State of Emergency",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Midnight Club",
+        "The Warriors"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2977,15 +3019,15 @@
       "timestamp": "2026-12-09 09:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Grand Theft Auto III",
+      "headline": "Thread on /v/ naming Grand Theft Auto III and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753410765",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
-        "Resident Evil 4",
-        "Grand Theft Auto III"
+        "Grand Theft Auto III",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -130159,44 +130201,6 @@
       "hype": 0,
       "timestamp": "2026-11-25 16:00 UTC",
       "views": 37395
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III and Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752432559",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III",
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 15:55 UTC"
-    },
-    {
-      "headline": "Daisenryaku SSB2 now available in the west",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/daisenryaku-ssb2-now-available-in-the-west",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 15:55 UTC"
     }
   ]
 }
