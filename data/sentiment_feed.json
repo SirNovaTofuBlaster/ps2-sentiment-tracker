@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 22:33:11 UTC",
+  "last_updated": "2026-12-09 22:44:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -345,19 +345,20 @@
       "timestamp": "2026-12-09 21:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2, Resident Evil Code: Veronica X and Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil 4, Silent Hill 2, Resident Evil Code: Veronica X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753449930",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
+        "Resident Evil 4",
         "Silent Hill 2",
         "Resident Evil Code: Veronica X",
-        "Resident Evil 4"
+        "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3799,6 +3800,27 @@
       "hype": 0,
       "timestamp": "2026-12-09 17:00 UTC",
       "views": 2061
+    },
+    {
+      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy, Deus Ex and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753430852",
+      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_games": [
+        "Jak and Daxter: The Precursor Legacy",
+        "Deus Ex",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 17:00 UTC"
     },
     {
       "headline": "Yani Neko é o novo anime mais popular de 2026",
@@ -130987,78 +131009,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-25 22:54 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry and Devil May Cry 3: Dante's Awakening",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752460787",
-      "matched_game": "Devil May Cry",
-      "matched_games": [
-        "Devil May Cry",
-        "Devil May Cry 3: Dante's Awakening"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:41 UTC"
-    },
-    {
-      "headline": "Did you know you can slide across your car hood in GTA 6? Here are more secret buttons #gta6 #secret",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/Bl-YbhiyAzA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:38 UTC",
-      "views": 12797
-    },
-    {
-      "headline": "GTA 6 has weird purple streetlights because actual Florida screwed up its streetlights",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-weird-purple-streetlights-because-actual-florida-screwed-up-its-streetlights/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:36 UTC"
-    },
-    {
-      "headline": "O preço das consolas pode voltar a subir em 2027",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/o-preco-das-consolas-pode-voltar-a-subir-em-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-25 22:36 UTC"
     }
   ]
 }
