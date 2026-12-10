@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 04:44:02 UTC",
+  "last_updated": "2026-12-10 05:14:01 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -74,6 +74,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 03:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753470738",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 03:15 UTC"
     },
     {
       "headline": "PSA: Switch Game Vouchers Expire At The End Of January 2027",
@@ -166,6 +185,25 @@
       "timestamp": "2026-12-10 02:48 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753468791",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 02:39 UTC"
+    },
+    {
       "headline": "Slayers Club Live | DOOM: The Dark Ages | Revelations w/ Hugo Martin - Ch. 41 Endgame: Xal'Goroth!",
       "source": "YouTube: Bethesda Softworks",
       "source_type": "youtube",
@@ -182,6 +220,25 @@
       "hype": 0,
       "timestamp": "2026-12-10 02:38 UTC",
       "views": 0
+    },
+    {
+      "headline": "Thread on /v/ naming The Hulk",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753467946",
+      "matched_game": "The Hulk",
+      "matched_games": [
+        "The Hulk"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 02:22 UTC"
     },
     {
       "headline": "Thread on /v/ naming Iron Man and Devil May Cry",
@@ -1138,6 +1195,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 00:17 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753458772",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 00:03 UTC"
     },
     {
       "headline": "Women Led Games Showcase",
@@ -2294,14 +2370,15 @@
       "timestamp": "2026-12-09 21:37 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Ace Combat Zero: The Belkan War",
+      "headline": "Thread on /vg/ naming Ace Combat Zero: The Belkan War and Resident Evil Code: Veronica X",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/590563198",
       "matched_game": "Ace Combat Zero: The Belkan War",
       "matched_games": [
-        "Ace Combat Zero: The Belkan War"
+        "Ace Combat Zero: The Belkan War",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -25172,17 +25249,18 @@
       "timestamp": "2026-12-07 20:35 UTC"
     },
     {
-      "headline": "Thread on /vst/ naming Top Gun",
+      "headline": "Thread on /vst/ naming The Godfather and Top Gun",
       "source": "4chan /vst/",
       "source_type": "4chan",
       "feed": "4chan:vst",
       "link": "https://boards.4chan.org/vst/thread/2535594",
-      "matched_game": "Top Gun",
+      "matched_game": "The Godfather",
       "matched_games": [
+        "The Godfather",
         "Top Gun"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -131296,175 +131374,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-26 05:24 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter and Silent Hill 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752483443",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter",
-        "Silent Hill 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:13 UTC"
-    },
-    {
-      "headline": "The latest adult game in the Muv-Luv series has some woeful AI translation and players aren't happy about it",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/visual-novel/the-latest-adult-game-in-the-muv-luv-series-has-some-woeful-ai-translation-and-players-arent-happy-about-it/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:03 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Grand Theft Auto: San Andreas and Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752482972",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "Grand Theft Auto: San Andreas",
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:02 UTC"
-    },
-    {
-      "headline": "10 Classic Books Worth Reading Over and Over",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/10-classic-books-worth-reading-over-and-over/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:00 UTC"
-    },
-    {
-      "headline": "「ブルーイのハッピースナップ」（パッケージ版）ローンチトレーラー",
-      "source": "YouTube: SEGA",
-      "source_type": "youtube",
-      "feed": "youtube:UCVkqs_Q88BDmyaWwjYJ8_Ig",
-      "link": "https://www.youtube.com/watch?v=ynV7a8eZrWY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:00 UTC",
-      "views": 7089
-    },
-    {
-      "headline": "Mazda MX-5 (NA8C) From Kaido Racer #ps2 #shorts",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/shorts/PZK5kMpW_rU",
-      "matched_game": "Kaido Racer",
-      "matched_games": [
-        "Kaido Racer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:00 UTC",
-      "views": 746
-    },
-    {
-      "headline": "Time Crisis II REVIEW VAULT",
-      "source": "Podcast: Press X to Continue",
-      "source_type": "podcast",
-      "feed": "https://audioboom.com/channels/5144387.rss",
-      "link": "https://audioboom.com/posts/8956620",
-      "matched_game": "Time Crisis 2",
-      "matched_games": [
-        "Time Crisis 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 05:00 UTC"
-    },
-    {
-      "headline": "6 Fantasy Books Better Than Harry Potter",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fantasy-books-better-than-harry-potter/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 04:57 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts II and Okami",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752482412",
-      "matched_game": "Kingdom Hearts II",
-      "matched_games": [
-        "Kingdom Hearts II",
-        "Okami"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 04:49 UTC"
     }
   ]
 }
