@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 10:06:23 UTC",
+  "last_updated": "2026-12-10 10:15:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -35,6 +35,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 10:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753486336",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 09:53 UTC"
     },
     {
       "headline": "GTA 6 Online is reportedly still months away",
@@ -131574,42 +131593,6 @@
       "hype": 0,
       "timestamp": "2026-11-26 10:15 UTC",
       "views": 83753
-    },
-    {
-      "headline": "Thread on /v/ naming Ar Tonelico",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752494926",
-      "matched_game": "Ar Tonelico",
-      "matched_games": [
-        "Ar Tonelico"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 10:11 UTC"
-    },
-    {
-      "headline": "El equipo del nuevo Fable confirma la influencia de los grandes RPG modernos: 'The Witcher 3 redefinió el género'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026330012/el-equipo-del-nuevo-fable-confirma-la-influencia-de-los-grandes-rpg-modernos-the-witcher-3-redefinio-el-genero/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 10:09 UTC"
     }
   ]
 }
