@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 03:22:21 UTC",
+  "last_updated": "2026-12-10 03:31:57 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -53,6 +53,25 @@
       "hype": 0,
       "timestamp": "2026-12-10 03:00 UTC",
       "views": 72
+    },
+    {
+      "headline": "Thread on /v/ naming Genji",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753469507",
+      "matched_game": "Genji",
+      "matched_games": [
+        "Genji"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 02:52 UTC"
     },
     {
       "headline": "Slayers Club Live | DOOM: The Dark Ages | Revelations w/ Hugo Martin - Ch. 41 Endgame: Xal'Goroth!",
@@ -469,15 +488,17 @@
       "views": 923
     },
     {
-      "headline": "Thread on /v/ naming Persona 3 and Silent Hill 2",
+      "headline": "Thread on /v/ naming Final Fantasy X, Silent Hill 2, Persona 3 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753464167",
-      "matched_game": "Persona 3",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
+        "Silent Hill 2",
         "Persona 3",
-        "Silent Hill 2"
+        "Second Sight"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -98150,6 +98171,25 @@
       "timestamp": "2026-11-30 14:16 UTC"
     },
     {
+      "headline": "Thread on /vr/ naming The Punisher",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12961875",
+      "matched_game": "The Punisher",
+      "matched_games": [
+        "The Punisher"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-11-30 14:16 UTC"
+    },
+    {
       "headline": "Pokemon releases special 30th anniversary music video",
       "source": "Nintendo Everything",
       "source_type": "news",
@@ -131472,61 +131512,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 03:31 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752478568",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 03:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Gift",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752478547",
-      "matched_game": "The Gift",
-      "matched_games": [
-        "The Gift"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 03:28 UTC"
-    },
-    {
-      "headline": "Funghi Days announced for console",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/funghi-days-announced-for-console",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-26 03:22 UTC"
     }
   ]
 }
