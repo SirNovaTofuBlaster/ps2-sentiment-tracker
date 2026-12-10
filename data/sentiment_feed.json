@@ -1,15 +1,16 @@
 {
-  "last_updated": "2026-12-10 01:28:03 UTC",
+  "last_updated": "2026-12-10 01:38:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Persona 3 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753464167",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Persona 3",
       "matched_games": [
+        "Persona 3",
         "Silent Hill 2"
       ],
       "match_score": 100,
@@ -20,6 +21,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 01:16 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753463932",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 01:13 UTC"
     },
     {
       "headline": "Nintendo Switch 2 and Switch update 23.6.0 out now, patch notes",
@@ -406,6 +426,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 00:22 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753459871",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 00:17 UTC"
     },
     {
       "headline": "Women Led Games Showcase",
@@ -1041,6 +1080,26 @@
       "hype": 0,
       "timestamp": "2026-12-09 22:39 UTC",
       "views": 4601
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753452986",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-09 22:37 UTC"
     },
     {
       "headline": "GTA 6 Has Taken Over This Retirement Home",
@@ -5109,7 +5168,7 @@
       "views": 83355
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Devil May Cry, Resident Evil Code: Veronica X and 1 more",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Devil May Cry, Final Fantasy X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -5118,8 +5177,8 @@
       "matched_games": [
         "Kingdom Hearts",
         "Devil May Cry",
-        "Resident Evil Code: Veronica X",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -131176,23 +131235,6 @@
       "hype": 0,
       "timestamp": "2026-11-26 01:42 UTC",
       "views": 47919
-    },
-    {
-      "headline": "The Witcher 4 Is Not a PS5 Exclusive, CDPR Clarifies After Sony Deal",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/the-witcher-4-is-not-a-ps5-exclusive-cdpr-clarifies-after-sony-deal",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 01:30 UTC"
     }
   ]
 }
