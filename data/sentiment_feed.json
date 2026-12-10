@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 22:22:08 UTC",
+  "last_updated": "2026-12-10 22:35:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -215,18 +215,19 @@
       "timestamp": "2026-12-10 21:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Total Overdose, Destroy All Humans!, Jak II and 2 more",
+      "headline": "Thread on /v/ naming The Godfather, Just Cause, Red Faction and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753524830",
-      "matched_game": "Total Overdose",
+      "matched_game": "The Godfather",
       "matched_games": [
+        "The Godfather",
+        "Just Cause",
+        "Red Faction",
         "Total Overdose",
         "Destroy All Humans!",
-        "Jak II",
-        "Just Cause",
-        "Red Faction"
+        "Jak II"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1025,6 +1026,26 @@
       "hype": 0,
       "timestamp": "2026-12-10 19:33 UTC",
       "views": 6484
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4 and Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753516612",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4",
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 19:32 UTC"
     },
     {
       "headline": "Who Was The Asshole On The Avengers: Doomsday Set? Fans Have Theories",
@@ -132669,80 +132690,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-26 22:35 UTC"
-    },
-    {
-      "headline": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/rts/dawn-of-war-4s-campaigns-differ-based-on-your-choices-which-character-you-choose-and-what-decisions-you-make-with-them-lead-down-different-experiences-of-an-overlapping-story/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:30 UTC"
-    },
-    {
-      "headline": "Microsoft's Github posts message celebrating efforts to port PlayStation 5 version of Grand Theft Auto 6 to PC, then quickly deletes it",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:29 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne, Miami Vice and Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752537685",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne",
-        "Miami Vice",
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:29 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Dark Cloud",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752537678",
-      "matched_game": "Dark Cloud",
-      "matched_games": [
-        "Dark Cloud"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:29 UTC"
     }
   ]
 }
