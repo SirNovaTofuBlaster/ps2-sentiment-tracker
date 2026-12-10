@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 02:34:49 UTC",
+  "last_updated": "2026-12-10 02:48:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -684,6 +684,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-10 00:41 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Incredibles",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753461434",
+      "matched_game": "The Incredibles",
+      "matched_games": [
+        "The Incredibles"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 00:37 UTC"
     },
     {
       "headline": "‘Playful colony builder’ Alien Architects announced for PC",
@@ -131414,61 +131433,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 02:56 UTC"
-    },
-    {
-      "headline": "Nintendo Switch Online adds Zelda: Ocarina of Time remake icons",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-online-adds-zelda-ocarina-of-time-remake-icons/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-26 02:44 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752475957",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 02:38 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Ace Combat Zero: The Belkan War",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589039619",
-      "matched_game": "Ace Combat Zero: The Belkan War",
-      "matched_games": [
-        "Ace Combat Zero: The Belkan War"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 02:36 UTC"
     }
   ]
 }
