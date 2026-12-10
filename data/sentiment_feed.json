@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-10 08:19:39 UTC",
+  "last_updated": "2026-12-10 08:22:13 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753482456",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 08:09 UTC"
+    },
     {
       "headline": "Schedule I XBOX Trailer",
       "source": "YouTube: XBOX",
@@ -601,6 +620,25 @@
       "timestamp": "2026-12-10 04:47 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Armored Core: Last Raven",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753474675",
+      "matched_game": "Armored Core: Last Raven",
+      "matched_games": [
+        "Armored Core: Last Raven"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 04:40 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Persona 4",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -894,17 +932,18 @@
       "views": 0
     },
     {
-      "headline": "Thread on /v/ naming The Hulk",
+      "headline": "Thread on /v/ naming Grand Theft Auto III and The Hulk",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753467946",
-      "matched_game": "The Hulk",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
+        "Grand Theft Auto III",
         "The Hulk"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -131663,29 +131702,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 08:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Blade 2, Spider-Man 2, Winx Club and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752490927",
-      "matched_game": "Blade 2",
-      "matched_games": [
-        "Blade 2",
-        "Spider-Man 2",
-        "Winx Club",
-        "Jak and Daxter: The Precursor Legacy",
-        "Kingdom Hearts II"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 08:19 UTC"
     }
   ]
 }
