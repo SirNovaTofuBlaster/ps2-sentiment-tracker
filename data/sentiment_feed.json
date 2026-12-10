@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 00:29:18 UTC",
+  "last_updated": "2026-12-10 00:40:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -984,7 +984,7 @@
       "views": 2698
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X and Devil May Cry",
+      "headline": "Thread on /v/ naming Final Fantasy X, Devil May Cry and Peter Pan",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -992,7 +992,8 @@
       "matched_game": "Final Fantasy X",
       "matched_games": [
         "Final Fantasy X",
-        "Devil May Cry"
+        "Devil May Cry",
+        "Peter Pan"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -2921,6 +2922,27 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-09 18:13 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts, Sonic Heroes and King Arthur",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753435242",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "Sonic Heroes",
+        "King Arthur"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-09 18:13 UTC"
     },
@@ -131002,84 +131024,6 @@
       "hype": 0,
       "timestamp": "2026-11-26 00:42 UTC",
       "views": 11308
-    },
-    {
-      "headline": "Lucia actually has a great Jason impression #gta6",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/3j7kjHB_UFA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-26 00:39 UTC",
-      "views": 28263
-    },
-    {
-      "headline": "Thread on /v/ naming X-Men Origins: Wolverine, Spider-Man 2 and The Warriors",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752468657",
-      "matched_game": "X-Men Origins: Wolverine",
-      "matched_games": [
-        "X-Men Origins: Wolverine",
-        "Spider-Man 2",
-        "The Warriors"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 00:38 UTC"
-    },
-    {
-      "headline": "Tip: Go BACK to Jason's house in Chapter 2 in GTA 6",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/6lzpMHg2qgU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 00:35 UTC",
-      "views": 18553
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III and Driver: Parallel Lines",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752468426",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III",
-        "Driver: Parallel Lines"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 00:34 UTC"
     }
   ]
 }
