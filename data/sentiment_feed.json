@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 12:11:44 UTC",
+  "last_updated": "2026-12-10 12:25:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -316,17 +316,18 @@
       "timestamp": "2026-12-10 11:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Manhunt and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753488757",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Manhunt",
       "matched_games": [
+        "Manhunt",
         "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1155,6 +1156,25 @@
       "timestamp": "2026-12-10 09:20 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753484980",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 09:20 UTC"
+    },
+    {
       "headline": "Los 26 del 26: Los mejores videojuegos de 2026 según Vandal",
       "source": "Vandal",
       "source_type": "news",
@@ -1645,6 +1665,27 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-10 07:11 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4, Deus Ex and Ar Tonelico",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753480380",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "Deus Ex",
+        "Ar Tonelico"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 07:11 UTC"
     },
@@ -131721,129 +131762,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-26 12:30 UTC"
-    },
-    {
-      "headline": "The Fantastic Four: First Steps deu 37 milhões de prejuízo à Disney",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/the-fantastic-four-first-steps-deu-37-milhoes-de-prejuizo-a-disney",
-      "matched_game": "Fantastic Four",
-      "matched_games": [
-        "Fantastic Four"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Guitar Hero",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752499681",
-      "matched_game": "Guitar Hero",
-      "matched_games": [
-        "Guitar Hero"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:23 UTC"
-    },
-    {
-      "headline": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/games-without-ai-steam-event",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:22 UTC"
-    },
-    {
-      "headline": "You Can Find Lucia’s Discarded Gun From The GTA 6 Prologue",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/you-can-find-lucias-discarded-gun-from-the-gta-6-prologue/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:18 UTC"
-    },
-    {
-      "headline": "Ubisoft reportedly goes all in on company-wide generative-AI use, and if developers don't want to use it, they have to explain why in detail",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:15 UTC"
-    },
-    {
-      "headline": "The Further Mis-Adventures of Cliff Booth Director Explains His Use of AI",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/the-further-misadventures-of-cliff-booth-david-fincher-ai/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:14 UTC"
-    },
-    {
-      "headline": "Best ship upgrade path in No Asteroids",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/best-ship-upgrade-path-in-no-asteroids/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-26 12:14 UTC"
     }
   ]
 }
