@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 17:01:52 UTC",
+  "last_updated": "2026-12-10 17:15:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 19:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Simpsons: Hit & Run",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753506906",
+      "matched_game": "The Simpsons: Hit & Run",
+      "matched_games": [
+        "The Simpsons: Hit & Run"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 17:08 UTC"
     },
     {
       "headline": "Path of Exile 2 1.0 release countdown: Exact date and time",
@@ -349,7 +368,7 @@
       "timestamp": "2026-12-10 16:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Crash Twinsanity, Beverly Hills Cop and 1 more",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Resident Evil 4, Silent Hill 2 and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -357,6 +376,9 @@
       "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
         "Resident Evil Code: Veronica X",
+        "Resident Evil 4",
+        "Silent Hill 2",
+        "The Thing",
         "Crash Twinsanity",
         "Beverly Hills Cop",
         "Persona 3"
@@ -2617,14 +2639,15 @@
       "timestamp": "2026-12-10 12:40 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Space Channel 5",
+      "headline": "Thread on /v/ naming Space Channel 5 and Crazy Taxi",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753492314",
       "matched_game": "Space Channel 5",
       "matched_games": [
-        "Space Channel 5"
+        "Space Channel 5",
+        "Crazy Taxi"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -132158,78 +132181,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-11-26 17:15 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Soul Calibur 2",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12955556",
-      "matched_game": "Soul Calibur 2",
-      "matched_games": [
-        "Soul Calibur 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:14 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming King Arthur",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752516367",
-      "matched_game": "King Arthur",
-      "matched_games": [
-        "King Arthur"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:11 UTC"
-    },
-    {
-      "headline": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:07 UTC"
-    },
-    {
-      "headline": "Rockstar Games Has A GTA 6 Hit On Its Hands, But Its Union Vote Is A Loss",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:05 UTC"
     }
   ]
 }
