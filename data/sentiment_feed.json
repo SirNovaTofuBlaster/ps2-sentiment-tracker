@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 17:31:37 UTC",
+  "last_updated": "2026-12-10 17:45:53 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -317,6 +317,26 @@
       "views": 17
     },
     {
+      "headline": "Thread on /v/ naming Deus Ex and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753505082",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 16:38 UTC"
+    },
+    {
       "headline": "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
       "source": "Polygon.com",
       "source_type": "news",
@@ -591,20 +611,20 @@
       "timestamp": "2026-12-10 16:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Resident Evil 4, Silent Hill 2 and 4 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Silent Hill 2, The Thing and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753503281",
-      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Resident Evil Code: Veronica X",
         "Resident Evil 4",
         "Silent Hill 2",
         "The Thing",
         "Crash Twinsanity",
         "Beverly Hills Cop",
-        "Persona 3"
+        "Persona 3",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1812,7 +1832,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3543,6 +3563,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 11:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753488961",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 11:10 UTC"
     },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto III",
@@ -132029,111 +132068,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 17:54 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts II",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752518312",
-      "matched_game": "Kingdom Hearts II",
-      "matched_games": [
-        "Kingdom Hearts II"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:41 UTC"
-    },
-    {
-      "headline": "Watch Out For Fireballs Dispatch November 2026",
-      "source": "Podcast: Watch Out for Fireballs!",
-      "source_type": "podcast",
-      "feed": "https://www.patreon.com/public-rss/80117?show=800722",
-      "link": "https://www.patreon.com/duckfeedtv/posts/watch-out-for-176463989",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:38 UTC"
-    },
-    {
-      "headline": "GTA 6: 20 Things We NEVER Expected to Do",
-      "source": "YouTube: gameranx",
-      "source_type": "youtube",
-      "feed": "youtube:UCNvzD7Z-g64bPXxGzaQaa4g",
-      "link": "https://www.youtube.com/watch?v=2TX-P0OVzV4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:37 UTC",
-      "views": 982792
-    },
-    {
-      "headline": "Black Friday SSD deals 2026",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/black-friday-ssd-deals/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:33 UTC"
-    },
-    {
-      "headline": "Github da Microsoft celebra emulação PS5 de GTA 6",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/github-da-microsoft-celebra-emulacao-ps5-de-gta-6",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:33 UTC"
-    },
-    {
-      "headline": "EDGE #431 review scores – Zelda: Ocarina of Time and more",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/edge-431-review-scores-zelda-ocarina-of-time-and-more/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 17:33 UTC"
     }
   ]
 }
