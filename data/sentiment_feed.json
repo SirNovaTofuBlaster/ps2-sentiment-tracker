@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 02:48:50 UTC",
+  "last_updated": "2026-12-10 03:04:15 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1096,18 +1096,19 @@
       "timestamp": "2026-12-09 23:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater and Silent Hill 2",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Silent Hill 2 and Metal Gear Solid 3: Snake Eater",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753456890",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Metal Gear Solid 3: Snake Eater",
-        "Silent Hill 2"
+        "Kingdom Hearts",
+        "Silent Hill 2",
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -131396,43 +131397,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-26 03:07 UTC"
-    },
-    {
-      "headline": "Easter eggs at the top of GTA 6's tallest tower 🗼",
-      "source": "YouTube: PC Gamer",
-      "source_type": "youtube",
-      "feed": "youtube:UCgaPRP68bbyHnfkPhWWBrNw",
-      "link": "https://www.youtube.com/shorts/-OJIjo_2Eko",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 03:00 UTC",
-      "views": 4206
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752476950",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 02:56 UTC"
     }
   ]
 }
