@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 20:12:56 UTC",
+  "last_updated": "2026-12-10 20:40:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -136,6 +136,25 @@
       "is_digital_only": false,
       "sentiment": 50,
       "hype": 1,
+      "timestamp": "2026-12-10 19:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753518113",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
       "timestamp": "2026-12-10 19:55 UTC"
     },
     {
@@ -2740,7 +2759,7 @@
       "timestamp": "2026-12-10 15:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter and Final Fantasy XII",
+      "headline": "Thread on /v/ naming Monster Hunter, Final Fantasy XII and God Hand",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -2748,7 +2767,8 @@
       "matched_game": "Monster Hunter",
       "matched_games": [
         "Monster Hunter",
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "God Hand"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -43325,18 +43345,18 @@
       "timestamp": "2026-12-06 15:40 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Bully and Canis Canem Edit",
+      "headline": "Thread on /vr/ naming Canis Canem Edit and Bully",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12971495",
-      "matched_game": "Bully",
+      "matched_game": "Canis Canem Edit",
       "matched_games": [
-        "Bully",
-        "Canis Canem Edit"
+        "Canis Canem Edit",
+        "Bully"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -132348,80 +132368,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 20:40 UTC"
-    },
-    {
-      "headline": "EA removes some live service fluff from Skate and ends seasonal structure \"in favour of regular, agile content updates\"",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 20:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752530254",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 20:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Okami, Hitman: Blood Money and Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752529474",
-      "matched_game": "Okami",
-      "matched_games": [
-        "Okami",
-        "Hitman: Blood Money",
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-26 20:22 UTC"
-    },
-    {
-      "headline": "Steam isn't doing 'an official Black Friday fest,' but it does have a page with hundreds of discounts and 'Black Friday' splashed across the top so you might want to check it out anyway",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/steam-isnt-doing-an-official-black-friday-fest-but-it-does-have-a-page-with-hundreds-of-discounts-and-black-friday-splashed-across-the-top-so-you-might-want-to-check-it-out-anyway/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 20:20 UTC"
     }
   ]
 }
