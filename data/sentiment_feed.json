@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-10 12:52:49 UTC",
+  "last_updated": "2026-12-10 12:55:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753492823",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 12:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Space Channel 5",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753492314",
+      "matched_game": "Space Channel 5",
+      "matched_games": [
+        "Space Channel 5"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 12:38 UTC"
+    },
     {
       "headline": "Jensen Huang, CEO da NVIDIA, vai receber apenas 1 dólar de salário até 2028",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -2773,7 +2811,7 @@
       "timestamp": "2026-12-10 02:22 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man, Devil May Cry and Spider-Man 2",
+      "headline": "Thread on /v/ naming Iron Man, Spider-Man, Devil May Cry and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -2781,6 +2819,7 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man",
+        "Spider-Man",
         "Devil May Cry",
         "Spider-Man 2"
       ],
@@ -3227,19 +3266,20 @@
       "views": 15206
     },
     {
-      "headline": "Thread on /v/ naming Gradius V, Silent Hill 2, Persona 3 and 3 more",
+      "headline": "Thread on /v/ naming Half-Life, Silent Hill 2, Persona 3 and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753464167",
-      "matched_game": "Gradius V",
+      "matched_game": "Half-Life",
       "matched_games": [
-        "Gradius V",
+        "Half-Life",
         "Silent Hill 2",
         "Persona 3",
         "Second Sight",
         "Final Fantasy X",
-        "Rule of Rose"
+        "Rule of Rose",
+        "Gradius V"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
