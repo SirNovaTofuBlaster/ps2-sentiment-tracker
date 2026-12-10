@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-10 22:09:02 UTC",
+  "last_updated": "2026-12-10 22:22:08 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Kingdom Hearts",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590684523",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 22:18 UTC"
+    },
     {
       "headline": "Level-5’s Harsh Professor Layton Content Rules Are Causing Consternation For Fans",
       "source": "GameSpot - All Content",
@@ -54,6 +73,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 22:01 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753527319",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 21:59 UTC"
     },
     {
       "headline": "Dónde ver The Game Awards 2026 hoy en directo: hora exacta de la gala del GOTY 2026 en España y el resto del mundo",
@@ -177,16 +215,18 @@
       "timestamp": "2026-12-10 21:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Just Cause, Red Faction and Total Overdose",
+      "headline": "Thread on /v/ naming Total Overdose, Destroy All Humans!, Jak II and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753524830",
-      "matched_game": "Just Cause",
+      "matched_game": "Total Overdose",
       "matched_games": [
+        "Total Overdose",
+        "Destroy All Humans!",
+        "Jak II",
         "Just Cause",
-        "Red Faction",
-        "Total Overdose"
+        "Red Faction"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -628,6 +668,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 20:22 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Tekken 5",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753519795",
+      "matched_game": "Tekken 5",
+      "matched_games": [
+        "Tekken 5"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 20:19 UTC"
     },
     {
       "headline": "Thread on /v/ naming Blade 2",
@@ -132684,40 +132743,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-26 22:29 UTC"
-    },
-    {
-      "headline": "Conker 64 archive by Rare Co-Founder Tim Stamper",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/54890043",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:11 UTC"
-    },
-    {
-      "headline": "Confirman película live-action de Metal Slug con el guionista de I Love My Dad al frente",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/metal-slug-xx-ps4/115493/confirman-pelicula-live-action-de-metal-slug-con-el-guionista-de-i-love-my-dad-al-frente",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-26 22:10 UTC"
     }
   ]
 }
