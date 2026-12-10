@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 13:09:50 UTC",
+  "last_updated": "2026-12-10 13:23:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -733,18 +733,19 @@
       "timestamp": "2026-12-10 11:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Manhunt and Silent Hill 2",
+      "headline": "Thread on /v/ naming Manhunt 2, Silent Hill 2 and Manhunt",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753488757",
-      "matched_game": "Manhunt",
+      "matched_game": "Manhunt 2",
       "matched_games": [
-        "Manhunt",
-        "Silent Hill 2"
+        "Manhunt 2",
+        "Silent Hill 2",
+        "Manhunt"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2209,6 +2210,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 07:03 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Warriors",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753480067",
+      "matched_game": "The Warriors",
+      "matched_games": [
+        "The Warriors"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 07:02 UTC"
     },
     {
       "headline": "Anunciado Salt and Sacrilege, la tercera entrega de una de las sagas pioneras de los soulslike en 2D",
@@ -23661,17 +23681,17 @@
       "timestamp": "2026-12-08 11:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter, Okami, Marvel vs. Capcom 2 and 1 more",
+      "headline": "Thread on /v/ naming God Hand, Okami, Marvel vs. Capcom 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753342350",
-      "matched_game": "Monster Hunter",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Monster Hunter",
+        "God Hand",
         "Okami",
         "Marvel vs. Capcom 2",
-        "God Hand"
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -131866,74 +131886,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-26 13:27 UTC"
-    },
-    {
-      "headline": "GTA 6 PC Port Already Runs at 24 FPS, Uses 10 GB of RAM",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54872418",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 13:19 UTC"
-    },
-    {
-      "headline": "Fans report Umamusume: Pretty Derby AI clone brimming with ads, Cygames gets it taken offline",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/umamusame-pretty-derby-ai-clone-taken-off-mobile-after-reports",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 13:15 UTC"
-    },
-    {
-      "headline": "The Witcher 3 Remastered 5.02 update out now, patch notes",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/the-witcher-3-remastered-5-02-update-out-now-patch-notes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-26 13:11 UTC"
-    },
-    {
-      "headline": "Ken Kutaragi, el 'padre de Playstation', asegura que parte del mérito de que Microsoft creara XBOX es suyo",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026330022/ken-kutaragi-el-padre-de-playstation-asegura-que-parte-del-merito-de-que-microsoft-creara-xbox-es-suyo/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-26 13:10 UTC"
     }
   ]
 }
