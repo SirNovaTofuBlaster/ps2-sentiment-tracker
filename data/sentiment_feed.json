@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-11 00:04:00 UTC",
+  "last_updated": "2026-12-11 00:32:31 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "The Game Awards Pre-Show! - Kinda Funny Games Daily 12.10.26",
+      "source": "Podcast: Kinda Funny Games Daily: Video Games News Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/ROOSTER8838278962",
+      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA6243817492.mp3",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 00:18 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Deus Ex and Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12978774",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 00:13 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753538050",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 00:12 UTC"
+    },
     {
       "headline": "Live: Watch The Game Awards 2026 Livestream Here",
       "source": "Push Square",
@@ -52,6 +108,25 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-11 00:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753535043",
+      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_games": [
+        "Resident Evil Code: Veronica X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 23:47 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -268,6 +343,25 @@
       "timestamp": "2026-12-10 22:59 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753531251",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 22:58 UTC"
+    },
+    {
       "headline": "Blackmaw Hold route in WoW Forever (and how not to miss a boss)",
       "source": "Destructoid",
       "source_type": "news",
@@ -340,7 +434,7 @@
       "timestamp": "2026-12-10 22:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, The Sims: Bustin' Out and SSX Tricky",
+      "headline": "Thread on /v/ naming Resident Evil 4, SSX 3, Tony Hawk Pro Skater 3 and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -348,11 +442,16 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "SSX 3",
+        "Tony Hawk Pro Skater 3",
+        "NFL Blitz 2003",
         "The Sims: Bustin' Out",
-        "SSX Tricky"
+        "SSX Tricky",
+        "SoulCalibur II",
+        "Sonic Heroes"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -848,7 +947,7 @@
       "timestamp": "2026-12-10 21:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Godfather, Just Cause, Red Faction and 3 more",
+      "headline": "Thread on /v/ naming The Godfather, Driver: Parallel Lines, Just Cause and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -856,6 +955,7 @@
       "matched_game": "The Godfather",
       "matched_games": [
         "The Godfather",
+        "Driver: Parallel Lines",
         "Just Cause",
         "Red Faction",
         "Total Overdose",
@@ -3870,6 +3970,25 @@
       "views": 4223
     },
     {
+      "headline": "RTG Minisode #3 - Home Alone",
+      "source": "Podcast: Remember The Game? Retro Gaming Podcast",
+      "source_type": "podcast",
+      "feed": "https://rss.art19.com/remember-the-game",
+      "link": "https://mgln.ai/e/211/tracking.swap.fm/track/DDpKyBoLcUzWnd6SSG7L/pscrb.fm/rss/p/rss.art19.com/episodes/72d2b5cb-3017-4639-abc2-793ea3030418.mp3?rss_browser=BAhJIiVweXRob246cHMyLXNlbnRpbWVudC10cmFja2VyOjEuMQY6BkVU--b46a56ef68b377a2b4e24e9de961ef09a17517fe",
+      "matched_game": "Home Alone",
+      "matched_games": [
+        "Home Alone"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-10 16:00 UTC"
+    },
+    {
       "headline": "All large lost stylish relics list in Pokémon Pokopia",
       "source": "Polygon.com",
       "source_type": "news",
@@ -5420,6 +5539,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 13:41 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Alone in the Dark",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753495286",
+      "matched_game": "Alone in the Dark",
+      "matched_games": [
+        "Alone in the Dark"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 13:40 UTC"
     },
     {
       "headline": "Why CeX Betting A Whole Store On Retro Games Makes Perfect Sense Right Now",
@@ -132864,135 +133002,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-27 00:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752544973",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:19 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kung Fu Panda",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752544894",
-      "matched_game": "Kung Fu Panda",
-      "matched_games": [
-        "Kung Fu Panda"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:18 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752544790",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:17 UTC"
-    },
-    {
-      "headline": "Family can wait",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/zVD6ANPydxY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:12 UTC",
-      "views": 7669
-    },
-    {
-      "headline": "Splatoon 3 12.0.1 update out today, patch notes",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/splatoon-3-12-0-1-update-out-today-patch-notes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:11 UTC"
-    },
-    {
-      "headline": "WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-world-trailer-closed-alpha-test-set-for-december-16-to-22",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:05 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752543947",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:04 UTC"
     }
   ]
 }
