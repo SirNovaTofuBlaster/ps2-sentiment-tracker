@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-11 14:06:26 UTC",
+  "last_updated": "2026-12-11 14:17:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753640717",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 14:13 UTC"
+    },
     {
       "headline": "SNES Racer 'Full Throttle', Gremlin's Answer to Road Rash, Arrives On Consoles Today",
       "source": "Time Extension",
@@ -74,14 +93,15 @@
       "timestamp": "2026-12-11 13:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming God Hand and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753638250",
       "matched_game": "God Hand",
       "matched_games": [
-        "God Hand"
+        "God Hand",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2511,14 +2531,15 @@
       "timestamp": "2026-12-11 07:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Simpsons: Hit & Run",
+      "headline": "Thread on /v/ naming The Simpsons: Hit & Run and The Simpsons Game",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753620521",
       "matched_game": "The Simpsons: Hit & Run",
       "matched_games": [
-        "The Simpsons: Hit & Run"
+        "The Simpsons: Hit & Run",
+        "The Simpsons Game"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -143731,23 +143752,6 @@
       "hype": 0,
       "timestamp": "2026-11-27 14:20 UTC",
       "views": 6481
-    },
-    {
-      "headline": "H-Dope y K-Top ganan la Fatal Fury: City of the Wolves Regional League",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/swc-2026/115497/hdope-ktop-gemelos-campeones-fatal-fury-regional-league",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 14:12 UTC"
     }
   ]
 }
