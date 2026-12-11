@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 23:47:31 UTC",
+  "last_updated": "2026-12-11 23:57:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1245,7 +1245,7 @@
       "views": 3662
     },
     {
-      "headline": "Thread on /v/ naming God of War and Spider-Man",
+      "headline": "Thread on /v/ naming God of War, Spider-Man and Spider-Man 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1253,7 +1253,8 @@
       "matched_game": "God of War",
       "matched_games": [
         "God of War",
-        "Spider-Man"
+        "Spider-Man",
+        "Spider-Man 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2550,20 +2551,21 @@
       "timestamp": "2026-12-11 18:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Jak II, Deus Ex and 1 more",
+      "headline": "Thread on /v/ naming Soul Calibur 2, Grand Theft Auto III, Jak II and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753663103",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Soul Calibur 2",
       "matched_games": [
+        "Soul Calibur 2",
         "Grand Theft Auto III",
         "Jak II",
         "Deus Ex",
         "SoulCalibur II"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
