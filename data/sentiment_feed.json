@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-11 08:18:08 UTC",
+  "last_updated": "2026-12-11 08:29:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Monster Hunter",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590741298",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 08:23 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753621836",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 08:22 UTC"
+    },
     {
       "headline": "Armored Core: Prisoner’s Vigil anunciado",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -18,6 +56,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-11 08:11 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753620890",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 08:03 UTC"
     },
     {
       "headline": "Beating EVERY PS2 Game #148: Bravo Music Christmas Edition (part 1)",
@@ -143326,71 +143383,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-27 08:30 UTC"
-    },
-    {
-      "headline": "FREE FIRE MAX | Códigos de hoy viernes 27 de noviembre de 2026 - Recompensas gratis",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026331006/free-fire-max-codigos-de-hoy-viernes-27-de-noviembre-de-2026-recompensas-gratis/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 08:21 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X, Harvey Birdman: Attorney at Law, Silent Hill 2 and 7 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752567337",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Harvey Birdman: Attorney at Law",
-        "Silent Hill 2",
-        "Grand Theft Auto: San Andreas",
-        "Silent Hill 3",
-        "Splinter Cell",
-        "The Thing",
-        "Grand Theft Auto III",
-        "Special Forces",
-        "Teen Titans"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 08:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752567264",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 08:18 UTC"
     }
   ]
 }
