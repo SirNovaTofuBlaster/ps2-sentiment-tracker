@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-11 05:26:07 UTC",
+  "last_updated": "2026-12-11 05:35:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Persona 4",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590730309",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 05:23 UTC"
+    },
     {
       "headline": "Ace Attorney: Next Chapter - Teaser Trailer | PS5 Games",
       "source": "YouTube: PlayStation",
@@ -491,14 +510,15 @@
       "views": 8058
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "headline": "Thread on /v/ naming Tales of the Abyss and Ar Tonelico",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753605649",
       "matched_game": "Tales of the Abyss",
       "matched_games": [
-        "Tales of the Abyss"
+        "Tales of the Abyss",
+        "Ar Tonelico"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -11020,6 +11040,25 @@
       ],
       "match_score": 100,
       "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-10 22:39 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753529876",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142512,43 +142551,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-27 05:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752560976",
-      "matched_game": "Devil May Cry 3",
-      "matched_games": [
-        "Devil May Cry 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 05:28 UTC"
-    },
-    {
-      "headline": "gta 6 or family time?",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/gtY0glun7OU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 05:27 UTC",
-      "views": 26920
     }
   ]
 }
