@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 17:29:05 UTC",
+  "last_updated": "2026-12-11 17:42:13 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -124,13 +124,14 @@
       "timestamp": "2026-12-11 17:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Dark Cloud",
+      "headline": "Thread on /v/ naming Dark Cloud 2 and Dark Cloud",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753655213",
-      "matched_game": "Dark Cloud",
+      "matched_game": "Dark Cloud 2",
       "matched_games": [
+        "Dark Cloud 2",
         "Dark Cloud"
       ],
       "match_score": 100,
@@ -1644,16 +1645,16 @@
       "views": 50
     },
     {
-      "headline": "Thread on /v/ naming God of War, Half-Life and Shadow the Hedgehog",
+      "headline": "Thread on /v/ naming Shadow the Hedgehog, Half-Life and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753647760",
-      "matched_game": "God of War",
+      "matched_game": "Shadow the Hedgehog",
       "matched_games": [
-        "God of War",
+        "Shadow the Hedgehog",
         "Half-Life",
-        "Shadow the Hedgehog"
+        "God of War"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2973,18 +2974,19 @@
       "timestamp": "2026-12-11 13:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts II and Area 51",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Area 51 and Kingdom Hearts II",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753638405",
-      "matched_game": "Kingdom Hearts II",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Kingdom Hearts II",
-        "Area 51"
+        "Kingdom Hearts",
+        "Area 51",
+        "Kingdom Hearts II"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -144417,114 +144419,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-27 17:44 UTC"
-    },
-    {
-      "headline": "Rockstar diz que um GTA fora dos Estados Unidos é pouco provável",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/rockstar-diz-que-um-gta-fora-dos-estados-unidos-e-pouco-provavel",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 17:41 UTC"
-    },
-    {
-      "headline": "How Nintendo RUINED Thanksgiving....",
-      "source": "YouTube: RGT 85",
-      "source_type": "youtube",
-      "feed": "youtube:UCA5RGaQc-a8tIX_AqTTmWdw",
-      "link": "https://www.youtube.com/watch?v=zcSv6cu9UL4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 17:35 UTC",
-      "views": 79664
-    },
-    {
-      "headline": "Thread on /vr/ naming The Arcade",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12957606",
-      "matched_game": "The Arcade",
-      "matched_games": [
-        "The Arcade"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 17:35 UTC"
-    },
-    {
-      "headline": "The Much-Rumoured Simpsons Hit & Run Remake May Have Been Cancelled",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/the-much-rumoured-simpsons-hit-and-run-remake-may-have-been-cancelled",
-      "matched_game": "The Simpsons: Hit & Run",
-      "matched_games": [
-        "The Simpsons: Hit & Run"
-      ],
-      "match_score": 89,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-27 17:30 UTC"
-    },
-    {
-      "headline": "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 17:30 UTC"
-    },
-    {
-      "headline": "Why PC gamers will wait for GTA 6 on PC",
-      "source": "YouTube: PC Gamer",
-      "source_type": "youtube",
-      "feed": "youtube:UCgaPRP68bbyHnfkPhWWBrNw",
-      "link": "https://www.youtube.com/watch?v=pQ9GWUMGTJk",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 17:30 UTC",
-      "views": 15544
     }
   ]
 }
