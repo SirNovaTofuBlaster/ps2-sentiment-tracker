@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 23:16:07 UTC",
+  "last_updated": "2026-12-11 23:44:54 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -37,6 +37,61 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-11 23:09 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753680805",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 23:07 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753680404",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 23:01 UTC"
+    },
+    {
+      "headline": "566: Commodore Phone Reviews Are In, CeX Retro Store & Nintendo Buying Rare? - The Retro Hour EP566",
+      "source": "Podcast: The Retro Hour (Retro Gaming Podcast)",
+      "source_type": "podcast",
+      "feed": "https://audioboom.com/channels/4970769.rss",
+      "link": "https://audioboom.com/posts/8991795",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 22:52 UTC"
     },
     {
       "headline": "Thread on /v/ naming Devil May Cry",
@@ -224,6 +279,23 @@
       "source_type": "news",
       "feed": "https://www.destructoid.com/feed/",
       "link": "https://www.destructoid.com/how-to-solve-the-scandal-at-the-lastbloom-mystery-in-warframe-and-all-clue-locations/",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 22:12 UTC"
+    },
+    {
+      "headline": "Dropout's Vic Michaelis Talks Games And Improv",
+      "source": "Podcast: The Game Informer Show",
+      "source_type": "podcast",
+      "feed": "https://www.spreaker.com/show/6639255/episodes/feed",
+      "link": "https://www.spreaker.com/episode/dropout-s-vic-michaelis-talks-games-and-improv--76994926",
       "matched_game": null,
       "matched_games": [],
       "match_score": 0,
@@ -512,18 +584,18 @@
       "timestamp": "2026-12-11 21:43 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Okami and Devil May Cry",
+      "headline": "Thread on /v/ naming Devil May Cry and Okami",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753675115",
-      "matched_game": "Okami",
+      "matched_game": "Devil May Cry",
       "matched_games": [
-        "Okami",
-        "Devil May Cry"
+        "Devil May Cry",
+        "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -995,14 +1067,15 @@
       "views": 1681
     },
     {
-      "headline": "Thread on /v/ naming God of War",
+      "headline": "Thread on /v/ naming God of War and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753671390",
       "matched_game": "God of War",
       "matched_games": [
-        "God of War"
+        "God of War",
+        "Spider-Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1029,6 +1102,23 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-11 20:49 UTC"
+    },
+    {
+      "headline": "YOUR Game Awards Hot Takes - Kinda Funny Gamescast",
+      "source": "Podcast: Kinda Funny Gamescast: Video Game Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/ROOSTER3727935380",
+      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA4502932012.mp3",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 20:47 UTC"
     },
     {
       "headline": "Silksong Sea of Sorrow SECRET Island Saltbreak Manor",
@@ -1685,6 +1775,23 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-11 19:42 UTC"
+    },
+    {
+      "headline": "GTA 6 Dominates The Game Awards 2026 - Kinda Funny Games Daily 12.11.26",
+      "source": "Podcast: Kinda Funny Games Daily: Video Games News Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/ROOSTER8838278962",
+      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA3044012022.mp3",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 19:41 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
@@ -6602,6 +6709,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-11 14:05 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753640183",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-11 14:05 UTC"
     },
@@ -145906,139 +146032,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-27 23:57 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Okami",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752618181",
-      "matched_game": "Okami",
-      "matched_games": [
-        "Okami"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:32 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Persona 4, Top Gun and Resident Evil 4",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589234138",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4",
-        "Top Gun",
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:31 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Silent Hill 2 and Burnout Revenge",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752618004",
-      "matched_game": "Silent Hill 2",
-      "matched_games": [
-        "Silent Hill 2",
-        "Burnout Revenge"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:29 UTC"
-    },
-    {
-      "headline": "Games you bought off the box art alone ?",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54934260",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Rule of Rose",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752617713",
-      "matched_game": "Rule of Rose",
-      "matched_games": [
-        "Rule of Rose"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Rock Band",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752617648",
-      "matched_game": "Rock Band",
-      "matched_games": [
-        "Rock Band"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:24 UTC"
-    },
-    {
-      "headline": "FIRST PRINT Pokemon Red💰",
-      "source": "YouTube: GetTheGreg",
-      "source_type": "youtube",
-      "feed": "youtube:https://www.youtube.com/@getthegreg",
-      "link": "https://www.youtube.com/shorts/LvLmCFQZcaI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:20 UTC",
-      "views": 6107
     }
   ]
 }
