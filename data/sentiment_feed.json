@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-11 12:51:43 UTC",
+  "last_updated": "2026-12-11 13:05:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Deus Ex",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590758037",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 13:04 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Half-Life",
       "source": "4chan /v/",
@@ -408,17 +427,18 @@
       "timestamp": "2026-12-11 11:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter",
+      "headline": "Thread on /v/ naming Resident Evil 4 and Monster Hunter",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753632373",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
+        "Resident Evil 4",
         "Monster Hunter"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1644,6 +1664,28 @@
       "timestamp": "2026-12-11 09:00 UTC"
     },
     {
+      "headline": "Thread on /v/ naming The Hobbit, God of War, Final Fantasy X and 1 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753623459",
+      "matched_game": "The Hobbit",
+      "matched_games": [
+        "The Hobbit",
+        "God of War",
+        "Final Fantasy X",
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 08:52 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Persona 3",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -2349,6 +2391,26 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-11 06:37 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Okami and Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753615690",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami",
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 06:34 UTC"
     },
     {
       "headline": "Thread on /v/ naming Unreal Tournament",
@@ -143548,149 +143610,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-27 13:15 UTC"
-    },
-    {
-      "headline": "Pokemon Winds and Waves reveal first plushies for Browt, Pombon, and Gecqua",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/pokemon-winds-and-waves-reveal-first-plushies-for-browt-pombon-and-gecqua/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 13:04 UTC"
-    },
-    {
-      "headline": "This Game Inspired Valve, David Lynch, & Guillermo Del Toro, & Now, Thanks To Fans, Its PS1 Release Is Available In English",
-      "source": "Time Extension",
-      "source_type": "news",
-      "feed": "https://www.timeextension.com/feed",
-      "link": "https://www.timeextension.com/news/2026/11/this-game-inspired-valve-david-lynch-and-guillermo-del-toro-and-now-thanks-to-fans-its-ps1-release-is-available-in-english",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 13:00 UTC"
-    },
-    {
-      "headline": "I Was Wrong About GTA 6",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/i-was-wrong-about-gta-6/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 13:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Warriors, Resident Evil 4, Deus Ex and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752578275",
-      "matched_game": "The Warriors",
-      "matched_games": [
-        "The Warriors",
-        "Resident Evil 4",
-        "Deus Ex",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 12:58 UTC"
-    },
-    {
-      "headline": "Possível remake de The Simpsons: Hit & Run pode estar em risco",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/possivel-remake-de-the-simpsons-hit-run-pode-estar-em-risco",
-      "matched_game": "The Simpsons: Hit & Run",
-      "matched_games": [
-        "The Simpsons: Hit & Run"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-27 12:57 UTC"
-    },
-    {
-      "headline": "Open Hardware crowdfunded projects for games on https://www.crowdsupply.com",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/54913844",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 12:57 UTC"
-    },
-    {
-      "headline": "Physical media is cool again, baby, so drop the needle on some videogame vinyls this Black Friday",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/physical-media-is-cool-again-baby-so-drop-the-needle-on-some-videogame-vinyls-this-black-friday/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": true,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 12:56 UTC"
-    },
-    {
-      "headline": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 12:52 UTC"
     }
   ]
 }
