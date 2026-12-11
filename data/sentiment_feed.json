@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 00:45:45 UTC",
+  "last_updated": "2026-12-11 00:59:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -537,13 +537,15 @@
       "timestamp": "2026-12-10 22:59 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City, Grand Theft Auto III and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753531251",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Grand Theft Auto: Vice City",
       "matched_games": [
+        "Grand Theft Auto: Vice City",
+        "Grand Theft Auto III",
         "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
@@ -591,7 +593,7 @@
       "views": 3568
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4 and Half-Life",
+      "headline": "Thread on /vg/ naming Persona 4, Half-Life and Resident Evil Code: Veronica X",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -599,7 +601,8 @@
       "matched_game": "Persona 4",
       "matched_games": [
         "Persona 4",
-        "Half-Life"
+        "Half-Life",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -133080,62 +133083,6 @@
       "hype": 0,
       "timestamp": "2026-11-27 01:00 UTC",
       "views": 187
-    },
-    {
-      "headline": "Gameboy Color Case Pickup",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/ATYfxGJ482E",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:51 UTC",
-      "views": 30558
-    },
-    {
-      "headline": "Thread on /vr/ naming Half-Life",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12956238",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:51 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752546705",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 00:45 UTC"
     }
   ]
 }
