@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 17:48:37 UTC",
+  "last_updated": "2026-12-12 17:51:19 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1218,6 +1218,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 14:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Soul Calibur 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753723157",
+      "matched_game": "Soul Calibur 2",
+      "matched_games": [
+        "Soul Calibur 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 14:48 UTC"
     },
     {
       "headline": "iPhone Duo resiste a 1 milhão de dobras",
@@ -28420,16 +28439,17 @@
       "views": 66192
     },
     {
-      "headline": "Thread on /vrpg/ naming Tales of the Abyss, Disgaea: Hour of Darkness and Deus Ex",
+      "headline": "Thread on /vrpg/ naming Phantom Brave, Deus Ex, Disgaea: Hour of Darkness and 1 more",
       "source": "4chan /vrpg/",
       "source_type": "4chan",
       "feed": "4chan:vrpg",
       "link": "https://boards.4chan.org/vrpg/thread/4187369",
-      "matched_game": "Tales of the Abyss",
+      "matched_game": "Phantom Brave",
       "matched_games": [
-        "Tales of the Abyss",
+        "Phantom Brave",
+        "Deus Ex",
         "Disgaea: Hour of Darkness",
-        "Deus Ex"
+        "Tales of the Abyss"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146890,24 +146910,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-28 17:56 UTC"
-    },
-    {
-      "headline": "Full Restoration of the $1,000 FORD Game Boy",
-      "source": "YouTube: The Retro Future",
-      "source_type": "youtube",
-      "feed": "youtube:UCefAbzsWZE4uXU-mqQMrr4Q",
-      "link": "https://www.youtube.com/watch?v=w6c7J0sIEpI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 17:49 UTC",
-      "views": 158482
     }
   ]
 }
