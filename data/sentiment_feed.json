@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 02:51:47 UTC",
+  "last_updated": "2026-12-12 03:05:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -380,6 +380,28 @@
       "hype": 0,
       "timestamp": "2026-12-12 01:17 UTC",
       "views": 988
+    },
+    {
+      "headline": "Thread on /v/ naming God Hand, Shadow the Hedgehog, The Grim Adventures of Billy & Mandy and 1 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753688921",
+      "matched_game": "God Hand",
+      "matched_games": [
+        "God Hand",
+        "Shadow the Hedgehog",
+        "The Grim Adventures of Billy & Mandy",
+        "Aeon Flux"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 01:12 UTC"
     },
     {
       "headline": "Amazon Luna’s Latest Releases Discussed",
@@ -11283,21 +11305,22 @@
       "timestamp": "2026-12-11 06:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Jak II, Devil May Cry, Okami and 2 more",
+      "headline": "Thread on /v/ naming Steambot Chronicles, Devil May Cry, Okami and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753615690",
-      "matched_game": "Jak II",
+      "matched_game": "Steambot Chronicles",
       "matched_games": [
-        "Jak II",
+        "Steambot Chronicles",
         "Devil May Cry",
         "Okami",
         "Jak and Daxter: The Precursor Legacy",
-        "The Legend of Spyro: The Eternal Night"
+        "The Legend of Spyro: The Eternal Night",
+        "Jak II"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146510,25 +146533,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-28 03:14 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752630801",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 03:01 UTC"
     }
   ]
 }
