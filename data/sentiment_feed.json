@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 04:35:49 UTC",
+  "last_updated": "2026-12-12 04:47:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1256,6 +1256,25 @@
       "hype": 0,
       "timestamp": "2026-12-11 23:26 UTC",
       "views": 1182
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753681420",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 23:16 UTC"
     },
     {
       "headline": "Good Super Nintendo Games",
@@ -11338,17 +11357,19 @@
       "timestamp": "2026-12-11 07:09 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Okami",
+      "headline": "Thread on /v/ naming God Hand, Okami and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753617776",
-      "matched_game": "Okami",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Okami"
+        "God Hand",
+        "Okami",
+        "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146355,24 +146376,6 @@
       "hype": 0,
       "timestamp": "2026-11-28 04:49 UTC",
       "views": 180
-    },
-    {
-      "headline": "This New GoldenEye World Record Is Impossible To Believe",
-      "source": "YouTube: Karl Jobst",
-      "source_type": "youtube",
-      "feed": "youtube:UC3ltptWa0xfrDweghW94Acg",
-      "link": "https://www.youtube.com/watch?v=hQ3Z34PFmE8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 04:35 UTC",
-      "views": 596740
     }
   ]
 }
