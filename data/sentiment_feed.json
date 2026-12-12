@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 23:57:49 UTC",
+  "last_updated": "2026-12-12 00:11:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -670,6 +670,44 @@
       "hype": 0,
       "timestamp": "2026-12-11 22:00 UTC",
       "views": 12
+    },
+    {
+      "headline": "Thread on /v/ naming Guitar Hero",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753676247",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 22:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Okami",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753675425",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-11 21:48 UTC"
     },
     {
       "headline": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
@@ -2531,18 +2569,19 @@
       "timestamp": "2026-12-11 18:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII and Persona 3",
+      "headline": "Thread on /v/ naming Cowboy Bebop, Persona 3 and Final Fantasy XII",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753663060",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Cowboy Bebop",
       "matched_games": [
-        "Final Fantasy XII",
-        "Persona 3"
+        "Cowboy Bebop",
+        "Persona 3",
+        "Final Fantasy XII"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -6893,13 +6932,14 @@
       "timestamp": "2026-12-11 14:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753640183",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
+        "Resident Evil Code: Veronica X",
         "Resident Evil 4"
       ],
       "match_score": 100,
@@ -146085,133 +146125,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-28 00:12 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752620374",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 00:07 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752620248",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 00:05 UTC"
-    },
-    {
-      "headline": "The better version of the wireless headset I love is $40 off right now",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-28 00:01 UTC"
-    },
-    {
-      "headline": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 00:00 UTC"
-    },
-    {
-      "headline": "Doki Doki Literature Club arrives in Fortnite | PS5 & PS4 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=uY-6-pMJwLw",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 00:00 UTC",
-      "views": 915102
-    },
-    {
-      "headline": "They're F-king Terrified",
-      "source": "YouTube: Bellular News",
-      "source_type": "youtube",
-      "feed": "youtube:UC3nPaf5MeeDTHA2JN7clidg",
-      "link": "https://www.youtube.com/watch?v=4wXVYDtvH1w",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:58 UTC",
-      "views": 1006246
-    },
-    {
-      "headline": "Thread on /v/ naming King's Field IV",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752619691",
-      "matched_game": "King's Field IV",
-      "matched_games": [
-        "King's Field IV"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-27 23:57 UTC"
     }
   ]
 }
