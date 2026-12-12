@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 11:23:18 UTC",
+  "last_updated": "2026-12-12 11:33:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -492,6 +492,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 08:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753708256",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 08:23 UTC"
     },
     {
       "headline": "Thread on /v/ naming Monster Hunter and King's Field IV",
@@ -1190,13 +1209,34 @@
       "views": 6784
     },
     {
-      "headline": "Thread on /v/ naming Persona 3 FES",
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753698027",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 04:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3, Persona 4 and Persona 3 FES",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753697785",
-      "matched_game": "Persona 3 FES",
+      "matched_game": "Persona 3",
       "matched_games": [
+        "Persona 3",
+        "Persona 4",
         "Persona 3 FES"
       ],
       "match_score": 100,
