@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 10:24:11 UTC",
+  "last_updated": "2026-12-12 10:35:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -164,6 +164,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 10:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Hobbit",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753711552",
+      "matched_game": "The Hobbit",
+      "matched_games": [
+        "The Hobbit"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 09:55 UTC"
     },
     {
       "headline": "El jefe de Rockstar estaba harto de que al cine le permitieran mucho más que a los videojuegos, según un ex-GTA",
@@ -2510,14 +2529,15 @@
       "views": 2020
     },
     {
-      "headline": "Thread on /v/ naming Persona 3",
+      "headline": "Thread on /v/ naming Persona 3 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753681340",
       "matched_game": "Persona 3",
       "matched_games": [
-        "Persona 3"
+        "Persona 3",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146487,134 +146507,6 @@
       "hype": 1,
       "timestamp": "2026-11-28 10:37 UTC",
       "views": 1304
-    },
-    {
-      "headline": "The Witcher 3 Remastered Major Patch 5.02 Released",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/shorts/Ikb1RIr1zQQ",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-11-28 10:33 UTC",
-      "views": 764
-    },
-    {
-      "headline": "SEGA GAME",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/PcZ95gf7Rss",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:32 UTC",
-      "views": 1576
-    },
-    {
-      "headline": "PS2 GAMES 💿💿",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/BsqIY262Z98",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:31 UTC",
-      "views": 3475
-    },
-    {
-      "headline": "GTA MOD",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/0DeJJDxjBSA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:31 UTC",
-      "views": 505
-    },
-    {
-      "headline": "Thread on /v/ naming God Hand",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752648002",
-      "matched_game": "God Hand",
-      "matched_games": [
-        "God Hand"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:31 UTC"
-    },
-    {
-      "headline": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:30 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Devil May Cry and Need for Speed Underground 2",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12958665",
-      "matched_game": "Devil May Cry",
-      "matched_games": [
-        "Devil May Cry",
-        "Need for Speed Underground 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 10:28 UTC"
     }
   ]
 }
