@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 15:14:05 UTC",
+  "last_updated": "2026-12-12 15:25:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -282,6 +282,25 @@
       "hype": 0,
       "timestamp": "2026-12-12 14:40 UTC",
       "views": 2736
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753722580",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 14:37 UTC"
     },
     {
       "headline": "Beelink GTR9 Pro Hands-On First Look!  Ryzen AI Max+ 495 & 192GB RAM",
@@ -3363,16 +3382,17 @@
       "views": 279
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man 2, Silent Hill 2 and Resident Evil 4",
+      "headline": "Thread on /v/ naming The Sims, Silent Hill 2, Resident Evil 4 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753688000",
-      "matched_game": "Spider-Man 2",
+      "matched_game": "The Sims",
       "matched_games": [
-        "Spider-Man 2",
+        "The Sims",
         "Silent Hill 2",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Spider-Man 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146920,25 +146940,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-28 15:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Madden NFL 2003",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752658992",
-      "matched_game": "Madden NFL 2003",
-      "matched_games": [
-        "Madden NFL 2003"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 15:14 UTC"
     }
   ]
 }
