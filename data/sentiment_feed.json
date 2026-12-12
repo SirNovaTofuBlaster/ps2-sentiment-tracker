@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 02:10:41 UTC",
+  "last_updated": "2026-12-12 02:38:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -91,6 +91,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 01:41 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753690384",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 01:38 UTC"
     },
     {
       "headline": "Predator Director Is Officially Rebooting Another Cinematic Classic",
@@ -345,7 +364,7 @@
       "timestamp": "2026-12-12 00:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Tales of the Abyss, Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -353,7 +372,8 @@
       "matched_game": "Tales of the Abyss",
       "matched_games": [
         "Tales of the Abyss",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -505,6 +525,25 @@
       "hype": 0,
       "timestamp": "2026-12-12 00:18 UTC",
       "views": 908
+    },
+    {
+      "headline": "Thread on /vr/ naming Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12980536",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 00:17 UTC"
     },
     {
       "headline": "Thread on /v/ naming Viewtiful Joe and Okami",
@@ -6857,17 +6896,19 @@
       "timestamp": "2026-12-11 15:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Haunting Ground",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X, Resident Evil 4 and Haunting Ground",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753645114",
-      "matched_game": "Haunting Ground",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4",
         "Haunting Ground"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146217,66 +146258,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-28 02:40 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Deus Ex and Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752629383",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Deus Ex",
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 02:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752628897",
-      "matched_game": "Tales of the Abyss",
-      "matched_games": [
-        "Tales of the Abyss"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 02:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Silent Hill 2 and Metal Gear Solid 2: Sons of Liberty",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752627909",
-      "matched_game": "Silent Hill 2",
-      "matched_games": [
-        "Silent Hill 2",
-        "Metal Gear Solid 2: Sons of Liberty"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-28 02:10 UTC"
     }
   ]
 }
