@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 14:19:10 UTC",
+  "last_updated": "2026-12-13 14:28:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -146,6 +146,25 @@
       "views": 111
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753790281",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 13:34 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -201,7 +220,7 @@
       "timestamp": "2026-12-13 13:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 4: The Room, Forbidden Siren and Fatal Frame",
+      "headline": "Thread on /v/ naming Silent Hill 4: The Room, Forbidden Siren, Fatal Frame and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -210,7 +229,8 @@
       "matched_games": [
         "Silent Hill 4: The Room",
         "Forbidden Siren",
-        "Fatal Frame"
+        "Fatal Frame",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -2757,14 +2777,15 @@
       "timestamp": "2026-12-12 22:53 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Final Fantasy XI",
+      "headline": "Thread on /vg/ naming Final Fantasy XI and Tales of the Abyss",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/590911797",
       "matched_game": "Final Fantasy XI",
       "matched_games": [
-        "Final Fantasy XI"
+        "Final Fantasy XI",
+        "Tales of the Abyss"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -5101,6 +5122,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 17:24 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753732262",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 17:20 UTC"
     },
     {
       "headline": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
@@ -147170,64 +147210,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-29 14:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Winx Club",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752729030",
-      "matched_game": "Winx Club",
-      "matched_games": [
-        "Winx Club"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:21 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII and Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752728968",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII",
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752728948",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
-      "matched_games": [
-        "Jak and Daxter: The Precursor Legacy"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:20 UTC"
     }
   ]
 }
