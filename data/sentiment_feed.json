@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 02:14:51 UTC",
+  "last_updated": "2026-12-13 02:45:24 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -240,15 +240,15 @@
       "timestamp": "2026-12-13 00:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Shadow of the Colossus",
+      "headline": "Thread on /v/ naming Shadow of the Colossus and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753759627",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Shadow of the Colossus"
+        "Shadow of the Colossus",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -2190,17 +2190,19 @@
       "timestamp": "2026-12-12 18:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Resident Evil 4 and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753737451",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
-        "Resident Evil 4"
+        "Grand Theft Auto III",
+        "Resident Evil 4",
+        "God of War"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -14386,19 +14388,20 @@
       "timestamp": "2026-12-11 15:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Haunting Ground and Resident Evil Code: Veronica X",
+      "headline": "Thread on /v/ naming Devil May Cry, Haunting Ground, Resident Evil Code: Veronica X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753645114",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Devil May Cry",
       "matched_games": [
-        "Resident Evil 4",
+        "Devil May Cry",
         "Haunting Ground",
-        "Resident Evil Code: Veronica X"
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147335,62 +147338,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-29 02:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752701462",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming True Crime: Streets of LA and Jak II",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752701007",
-      "matched_game": "True Crime: Streets of LA",
-      "matched_games": [
-        "True Crime: Streets of LA",
-        "Jak II"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:21 UTC"
-    },
-    {
-      "headline": "The Real Game Awards Is Shutting Down",
-      "source": "Podcast: Completely Unnecessary Podcast",
-      "source_type": "podcast",
-      "feed": "https://anchor.fm/s/37360560/podcast/rss",
-      "link": "https://podcasters.spotify.com/pod/show/thecupodcast/episodes/The-Real-Game-Awards-Is-Shutting-Down-e3t6js2",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:17 UTC"
     }
   ]
 }
