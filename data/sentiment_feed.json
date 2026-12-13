@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 16:24:50 UTC",
+  "last_updated": "2026-12-13 16:38:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -144,17 +144,18 @@
       "timestamp": "2026-12-13 15:46 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753796160",
-      "matched_game": "Spider-Man",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
+        "Silent Hill 2",
         "Spider-Man"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4961,21 +4962,21 @@
       "timestamp": "2026-12-12 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII, Midnight Club 2, The Arcade and 2 more",
+      "headline": "Thread on /v/ naming The Arcade, Midnight Club 2, Devil May Cry 3 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753738195",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "The Arcade",
       "matched_games": [
-        "Final Fantasy XII",
-        "Midnight Club 2",
         "The Arcade",
+        "Midnight Club 2",
         "Devil May Cry 3",
-        "Final Fantasy XI"
+        "Final Fantasy XI",
+        "Final Fantasy XII"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147078,85 +147079,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 16:39 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Final Fantasy XI, Kingdom Hearts, Final Fantasy X and 2 more",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589410629",
-      "matched_game": "Final Fantasy XI",
-      "matched_games": [
-        "Final Fantasy XI",
-        "Kingdom Hearts",
-        "Final Fantasy X",
-        "Kingdom Hearts II",
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 16:36 UTC"
-    },
-    {
-      "headline": "10 New 2026 Games We’re NEVER Uninstalling",
-      "source": "YouTube: gameranx",
-      "source_type": "youtube",
-      "feed": "youtube:UCNvzD7Z-g64bPXxGzaQaa4g",
-      "link": "https://www.youtube.com/watch?v=n80WackVF0A",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 16:30 UTC",
-      "views": 809584
-    },
-    {
-      "headline": "Thread on /v/ naming The Godfather",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752735090",
-      "matched_game": "The Godfather",
-      "matched_games": [
-        "The Godfather"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 16:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Second Sight",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752735108",
-      "matched_game": "Second Sight",
-      "matched_games": [
-        "Second Sight"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 16:28 UTC"
     }
   ]
 }
