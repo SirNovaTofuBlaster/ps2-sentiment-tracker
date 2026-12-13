@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 20:07:07 UTC",
+  "last_updated": "2026-12-13 20:16:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -35,6 +35,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 19:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753811034",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 19:47 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
@@ -2893,6 +2912,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 09:37 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Jak II",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12982751",
+      "matched_game": "Jak II",
+      "matched_games": [
+        "Jak II"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 09:36 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -6232,18 +6270,20 @@
       "timestamp": "2026-12-12 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Arcade, Midnight Club 2, Devil May Cry 3 and 2 more",
+      "headline": "Thread on /v/ naming Ar Tonelico, Midnight Club 2, The Arcade and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753738195",
-      "matched_game": "The Arcade",
+      "matched_game": "Ar Tonelico",
       "matched_games": [
-        "The Arcade",
+        "Ar Tonelico",
         "Midnight Club 2",
+        "The Arcade",
         "Devil May Cry 3",
         "Final Fantasy XI",
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Deus Ex"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -147019,45 +147059,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 20:22 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752748948",
-      "matched_game": "Resident Evil Code: Veronica X",
-      "matched_games": [
-        "Resident Evil Code: Veronica X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 20:09 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Killer 7",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752748920",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4",
-        "Killer 7"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 20:09 UTC"
     }
   ]
 }
