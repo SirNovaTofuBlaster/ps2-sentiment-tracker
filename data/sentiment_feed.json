@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 08:33:59 UTC",
+  "last_updated": "2026-12-13 08:57:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -639,6 +639,25 @@
       ],
       "match_score": 100,
       "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 02:01 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753764576",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147116,93 +147135,6 @@
       "sentiment": 70,
       "hype": 0,
       "timestamp": "2026-11-29 09:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Suikoden V",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752717660",
-      "matched_game": "Suikoden V",
-      "matched_games": [
-        "Suikoden V"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 08:56 UTC"
-    },
-    {
-      "headline": "Dead or Alive cumple 30 años: la lucha 3D más frenética y provocativa volverá con un nuevo juego",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026333005/dead-or-alive-cumple-30-anos-la-lucha-3d-mas-frenetica-y-provocativa-volvera-con-un-nuevo-juego/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 08:50 UTC"
-    },
-    {
-      "headline": "Es un nuevo 'auto battler' en Steam que está encantando a los fans del género y puedes jugarlo gratis con su demo",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026333004/es-un-nuevo-auto-battler-en-steam-que-esta-encantando-a-los-fans-del-genero-y-puedes-jugarlo-gratis-con-su-demo/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 08:49 UTC"
-    },
-    {
-      "headline": "Reparte leche en bicicleta y revive un pueblo en esta bella aventura de Steam con un 99 % de críticas positivas",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026333003/reparte-leche-en-bicicleta-y-revive-un-pueblo-en-esta-bella-aventura-de-steam-con-un-99-de-criticas-positivas/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 08:48 UTC"
-    },
-    {
-      "headline": "El primer Dark Souls luce irreconocible gracias a este espectacular mod de Path Tracing con RTX Remix",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026333002/el-primer-dark-souls-luce-irreconocible-gracias-a-este-espectacular-mod-de-path-tracing-con-rtx-remix/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 08:45 UTC"
     }
   ]
 }
