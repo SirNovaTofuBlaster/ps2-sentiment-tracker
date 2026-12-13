@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13 12:49:59 UTC",
+  "last_updated": "2026-12-13 13:02:58 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Kingdom Hearts",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/590969327",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 12:55 UTC"
+    },
     {
       "headline": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
       "source": "PCGamer latest",
@@ -77,6 +96,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 12:12 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Godfather",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753786858",
+      "matched_game": "The Godfather",
+      "matched_games": [
+        "The Godfather"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 12:02 UTC"
     },
     {
       "headline": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
@@ -1866,7 +1904,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2612,20 +2650,20 @@
       "timestamp": "2026-12-12 21:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Kingdom Hearts II, Final Fantasy X and 1 more",
+      "headline": "Thread on /v/ naming Kingdom Hearts II, Kingdom Hearts, Final Fantasy X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753747692",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "Kingdom Hearts",
         "Kingdom Hearts II",
+        "Kingdom Hearts",
         "Final Fantasy X",
         "Sonic Heroes"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146914,150 +146952,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 13:05 UTC"
-    },
-    {
-      "headline": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:00 UTC"
-    },
-    {
-      "headline": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:00 UTC"
-    },
-    {
-      "headline": "ESCAPE MISS ANI TRON EXE! JUMPSCARE #roblox #jumpscare #scaryobby",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/shorts/Qk4pOv5NhnY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:00 UTC",
-      "views": 4521
-    },
-    {
-      "headline": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-first-timer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 1,
-      "timestamp": "2026-11-29 13:00 UTC"
-    },
-    {
-      "headline": "PowerWash Simulator 2 getting Barbie Pack DLC [update: delayed on Nintendo Switch 2]",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/powerwash-simulator-2-getting-barbie-pack-dlc/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:00 UTC"
-    },
-    {
-      "headline": "VICE CTY",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/0ikbr09siAo",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 12:58 UTC",
-      "views": 10696
-    },
-    {
-      "headline": "Thread on /vr/ naming Grandia II, Hitman: Contracts and Jak 3",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12960039",
-      "matched_game": "Grandia II",
-      "matched_games": [
-        "Grandia II",
-        "Hitman: Contracts",
-        "Jak 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 12:58 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752725692",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 12:57 UTC"
     }
   ]
 }
