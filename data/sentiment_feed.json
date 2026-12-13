@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 14:28:47 UTC",
+  "last_updated": "2026-12-13 14:42:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -220,20 +220,20 @@
       "timestamp": "2026-12-13 13:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 4: The Room, Forbidden Siren, Fatal Frame and 1 more",
+      "headline": "Thread on /v/ naming Forbidden Siren, Fatal Frame, Silent Hill 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753789829",
-      "matched_game": "Silent Hill 4: The Room",
+      "matched_game": "Forbidden Siren",
       "matched_games": [
-        "Silent Hill 4: The Room",
         "Forbidden Siren",
         "Fatal Frame",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Silent Hill 4: The Room"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2870,14 +2870,15 @@
       "timestamp": "2026-12-12 22:24 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4",
+      "headline": "Thread on /vg/ naming Persona 4 and Persona 3",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/590909786",
       "matched_game": "Persona 4",
       "matched_games": [
-        "Persona 4"
+        "Persona 4",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4355,20 +4356,21 @@
       "timestamp": "2026-12-12 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XI, Midnight Club 2, The Arcade and 1 more",
+      "headline": "Thread on /v/ naming Final Fantasy XII, Midnight Club 2, The Arcade and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753738195",
-      "matched_game": "Final Fantasy XI",
+      "matched_game": "Final Fantasy XII",
       "matched_games": [
-        "Final Fantasy XI",
+        "Final Fantasy XII",
         "Midnight Club 2",
         "The Arcade",
-        "Devil May Cry 3"
+        "Devil May Cry 3",
+        "Final Fantasy XI"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147113,103 +147115,6 @@
       "hype": 0,
       "timestamp": "2026-11-29 14:45 UTC",
       "views": 178704
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752729842",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:41 UTC"
-    },
-    {
-      "headline": "GTA 6’s 30 FPS Cap Just Got Exposed",
-      "source": "YouTube: Spawn Wave",
-      "source_type": "youtube",
-      "feed": "youtube:UCoIXnB865l9Ex9zs4OIXTdQ",
-      "link": "https://www.youtube.com/watch?v=mXqBYGh5DZA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:32 UTC",
-      "views": 144647
-    },
-    {
-      "headline": "Thread on /vr/ naming Crazy Taxi, Grand Theft Auto III, Final Fantasy X and 1 more",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12960120",
-      "matched_game": "Crazy Taxi",
-      "matched_games": [
-        "Crazy Taxi",
-        "Grand Theft Auto III",
-        "Final Fantasy X",
-        "Resident Evil Code: Veronica X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:32 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Silent Hill 2 and Rock Band 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752729382",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Silent Hill 2",
-        "Rock Band 2"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:30 UTC"
-    },
-    {
-      "headline": "Question: Looking for Open World RPG Recommendations on PC",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/54994769",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 14:28 UTC"
     }
   ]
 }
