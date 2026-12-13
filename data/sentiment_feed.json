@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 02:58:45 UTC",
+  "last_updated": "2026-12-13 03:12:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -331,7 +331,7 @@
       "timestamp": "2026-12-13 00:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow of the Colossus, ICO and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Shadow of the Colossus, Grand Theft Auto: San Andreas and ICO",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -339,8 +339,8 @@
       "matched_game": "Shadow of the Colossus",
       "matched_games": [
         "Shadow of the Colossus",
-        "ICO",
-        "Grand Theft Auto: San Andreas"
+        "Grand Theft Auto: San Andreas",
+        "ICO"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -426,14 +426,15 @@
       "timestamp": "2026-12-13 00:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "headline": "Thread on /v/ naming Tales of the Abyss and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753757498",
       "matched_game": "Tales of the Abyss",
       "matched_games": [
-        "Tales of the Abyss"
+        "Tales of the Abyss",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -443,6 +444,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 00:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753757452",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-12 23:59 UTC"
     },
     {
       "headline": "The Game Awards Reactions, Sony's Physical Games Update, Nintendo Wins Black Friday | Spawncast #492",
@@ -147376,25 +147396,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 03:18 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Crazy Taxi",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752703294",
-      "matched_game": "Crazy Taxi",
-      "matched_games": [
-        "Crazy Taxi"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 03:06 UTC"
     }
   ]
 }
