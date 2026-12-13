@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13 13:02:58 UTC",
+  "last_updated": "2026-12-13 13:16:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753789016",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 13:02 UTC"
+    },
     {
       "headline": "Thread on /vg/ naming Kingdom Hearts",
       "source": "4chan /vg/",
@@ -79,14 +98,15 @@
       "views": 0
     },
     {
-      "headline": "Thread on /v/ naming Hitman 2: Silent Assassin",
+      "headline": "Thread on /v/ naming Hitman 2: Silent Assassin and Splinter Cell",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753787145",
       "matched_game": "Hitman 2: Silent Assassin",
       "matched_games": [
-        "Hitman 2: Silent Assassin"
+        "Hitman 2: Silent Assassin",
+        "Splinter Cell"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -213,13 +233,32 @@
         "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 11:37 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753785980",
+      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_games": [
+        "Resident Evil Code: Veronica X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 11:35 UTC"
     },
     {
       "headline": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
@@ -146881,77 +146920,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 13:22 UTC"
-    },
-    {
-      "headline": "El creador de Path of Exile 2 da las claves para que los fans de Diablo acudan a su juego",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026333014/el-creador-de-path-of-exile-2-da-las-claves-para-que-los-fans-de-diablo-acudan-a-su-juego/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:15 UTC"
-    },
-    {
-      "headline": "شيفشينكو 💙",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/1jA8jwPScyY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:14 UTC",
-      "views": 5410
-    },
-    {
-      "headline": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:05 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Home Alone",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589395471",
-      "matched_game": "Home Alone",
-      "matched_games": [
-        "Home Alone"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 13:05 UTC"
     }
   ]
 }
