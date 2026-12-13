@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13 07:02:44 UTC",
+  "last_updated": "2026-12-13 07:32:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Sniper Elite",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753777537",
+      "matched_game": "Sniper Elite",
+      "matched_games": [
+        "Sniper Elite"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 07:03 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Grandia II",
       "source": "4chan /v/",
@@ -226,6 +245,26 @@
       "hype": 0,
       "timestamp": "2026-12-13 04:29 UTC",
       "views": 40
+    },
+    {
+      "headline": "Thread on /vr/ naming Wild ARMs 5 and God of War",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12982474",
+      "matched_game": "Wild ARMs 5",
+      "matched_games": [
+        "Wild ARMs 5",
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 04:12 UTC"
     },
     {
       "headline": "Thread on /v/ naming God of War",
@@ -4103,22 +4142,22 @@
       "timestamp": "2026-12-12 16:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tomb Raider: Legend, Okami, ICO and 3 more",
+      "headline": "Thread on /v/ naming Okami, ICO, Half-Life and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753727630",
-      "matched_game": "Tomb Raider: Legend",
+      "matched_game": "Okami",
       "matched_games": [
-        "Tomb Raider: Legend",
         "Okami",
         "ICO",
         "Half-Life",
         "Shadow of the Colossus",
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Tomb Raider: Legend"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147091,83 +147130,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 07:42 UTC"
-    },
-    {
-      "headline": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 07:30 UTC"
-    },
-    {
-      "headline": "Thread on /vrpg/ naming Final Fantasy X, Persona 3, Persona 4 and 2 more",
-      "source": "4chan /vrpg/",
-      "source_type": "4chan",
-      "feed": "4chan:vrpg",
-      "link": "https://boards.4chan.org/vrpg/thread/4175835",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Persona 3",
-        "Persona 4",
-        "Dragon Quest VIII: Journey of the Cursed King",
-        "Magna Carta"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 07:22 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Vexx and Beyond Good & Evil",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752714135",
-      "matched_game": "Vexx",
-      "matched_games": [
-        "Vexx",
-        "Beyond Good & Evil"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 07:16 UTC"
-    },
-    {
-      "headline": "No Asteroids Trade guide: Ore Prices, Market Mechanics, and more",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/no-asteroids-trade-guide-ore-prices-market-mechanics-and-more/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 07:07 UTC"
     }
   ]
 }
