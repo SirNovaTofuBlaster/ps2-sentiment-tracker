@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 06:38:52 UTC",
+  "last_updated": "2026-12-13 06:48:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -4027,20 +4027,22 @@
       "timestamp": "2026-12-12 16:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII, ICO, Half-Life and 1 more",
+      "headline": "Thread on /v/ naming Tomb Raider: Legend, Okami, ICO and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753727630",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Tomb Raider: Legend",
       "matched_games": [
-        "Final Fantasy XII",
+        "Tomb Raider: Legend",
+        "Okami",
         "ICO",
         "Half-Life",
-        "Shadow of the Colossus"
+        "Shadow of the Colossus",
+        "Final Fantasy XII"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4459,17 +4461,18 @@
       "timestamp": "2026-12-12 15:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Sonic Unleashed and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753724608",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Sonic Unleashed",
       "matched_games": [
+        "Sonic Unleashed",
         "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
