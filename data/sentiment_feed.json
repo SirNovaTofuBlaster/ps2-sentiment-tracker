@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 21:59:18 UTC",
+  "last_updated": "2026-12-13 22:01:30 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -197,6 +197,25 @@
       "match_score": 0,
       "match_method": null,
       "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-13 20:00 UTC"
+    },
+    {
+      "headline": "Nintendo pre-order updates – December 13, 2026 – Duskbloods, Injustice 3, Spyro, Tales of the Abyss: Reprise, more",
+      "source": "Nintendo Everything",
+      "source_type": "news",
+      "feed": "https://nintendoeverything.com/feed",
+      "link": "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/",
+      "matched_game": "Tales of the Abyss",
+      "matched_games": [
+        "Tales of the Abyss"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
@@ -146835,81 +146854,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-29 22:02 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752756429",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4",
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 22:00 UTC"
-    },
-    {
-      "headline": "7 Must-Play BioWare Games for People With Real-Life Schedules",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 22:00 UTC"
-    },
-    {
-      "headline": "Vindictus: Defying Fate - Official Fiona Character Story Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=hmvyi48WAZA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 22:00 UTC",
-      "views": 59968
-    },
-    {
-      "headline": "Yakuza Kenzan Recomp Out Now! Finally in English AND a PS3 Recomp",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=oxBejCfrJgY",
-      "matched_game": "Yakuza",
-      "matched_games": [
-        "Yakuza"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 22:00 UTC",
-      "views": 14992
     }
   ]
 }
