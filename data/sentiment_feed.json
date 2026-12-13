@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13 07:46:41 UTC",
+  "last_updated": "2026-12-13 08:00:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Tekken Tag Tournament",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753778508",
+      "matched_game": "Tekken Tag Tournament",
+      "matched_games": [
+        "Tekken Tag Tournament"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 07:33 UTC"
+    },
     {
       "headline": "How the BioShock Remake Aims To Improve a Classic – ‘If We Weren’t Cataloging the Biggest Criticisms and Trying To Address Them, We Would Be Making a Mistake’",
       "source": "Forum: Lemmy games",
@@ -849,6 +868,26 @@
       "hype": 0,
       "timestamp": "2026-12-13 01:00 UTC",
       "views": 444
+    },
+    {
+      "headline": "Thread on /v/ naming Okami and Tales of the Abyss",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753761112",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami",
+        "Tales of the Abyss"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 01:00 UTC"
     },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto III",
@@ -1719,15 +1758,15 @@
       "timestamp": "2026-12-12 21:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Kingdom Hearts II and Final Fantasy X",
+      "headline": "Thread on /v/ naming Kingdom Hearts II, Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753747692",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "Kingdom Hearts",
         "Kingdom Hearts II",
+        "Kingdom Hearts",
         "Final Fantasy X"
       ],
       "match_score": 100,
@@ -2836,15 +2875,16 @@
       "timestamp": "2026-12-12 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Arcade and Midnight Club 2",
+      "headline": "Thread on /v/ naming Devil May Cry 3, Midnight Club 2 and The Arcade",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753738195",
-      "matched_game": "The Arcade",
+      "matched_game": "Devil May Cry 3",
       "matched_games": [
-        "The Arcade",
-        "Midnight Club 2"
+        "Devil May Cry 3",
+        "Midnight Club 2",
+        "The Arcade"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -147146,25 +147186,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-11-29 08:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752715768",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 07:58 UTC"
     }
   ]
 }
