@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13 02:00:46 UTC",
+  "last_updated": "2026-12-13 02:14:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753764581",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 02:01 UTC"
+    },
     {
       "headline": "Super Virtua Fighter with Super FX 2",
       "source": "Forum: Lemmy retrogaming",
@@ -147372,59 +147391,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-29 02:17 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Monster Hunter",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589354656",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:06 UTC"
-    },
-    {
-      "headline": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fight-club-free-to-stream/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:00 UTC"
-    },
-    {
-      "headline": "[Let’s Talk] What’s on your holiday 2026 wishlist?",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/lets-talk-whats-on-your-holiday-2026-wishlist/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 02:00 UTC"
     }
   ]
 }
