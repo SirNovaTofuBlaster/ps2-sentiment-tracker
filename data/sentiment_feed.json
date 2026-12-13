@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 20:16:47 UTC",
+  "last_updated": "2026-12-13 20:30:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -125,6 +125,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 19:31 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dark Cloud",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753809668",
+      "matched_game": "Dark Cloud",
+      "matched_games": [
+        "Dark Cloud"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 19:25 UTC"
     },
     {
       "headline": "All Barrow Deeps entrances in WoW Forever",
@@ -1312,14 +1331,16 @@
       "timestamp": "2026-12-13 15:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming God Hand, Shinobi and Devil May Cry",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753796363",
       "matched_game": "God Hand",
       "matched_games": [
-        "God Hand"
+        "God Hand",
+        "Shinobi",
+        "Devil May Cry"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -147002,63 +147023,6 @@
       "hype": 0,
       "timestamp": "2026-11-29 20:37 UTC",
       "views": 28272
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752750314",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 20:28 UTC"
-    },
-    {
-      "headline": "YouTuber Says Build A Rocket Boy Lawsuit Will Likely Cost Him His Home: ‘It Raises More Questions Than It Answers’",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-29 20:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Sonic Unleashed, Burnout 3 and Splinter Cell",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752749928",
-      "matched_game": "Sonic Unleashed",
-      "matched_games": [
-        "Sonic Unleashed",
-        "Burnout 3",
-        "Splinter Cell"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-29 20:22 UTC"
     }
   ]
 }
