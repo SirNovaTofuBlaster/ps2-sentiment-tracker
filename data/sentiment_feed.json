@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 00:05:52 UTC",
+  "last_updated": "2026-12-14 00:19:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -14,6 +14,25 @@
       ],
       "match_score": 100,
       "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 23:35 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753825487",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -206,7 +225,7 @@
       "timestamp": "2026-12-13 22:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand and Killer 7",
+      "headline": "Thread on /v/ naming God Hand, Killer 7, Silent Hill 2 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -214,7 +233,10 @@
       "matched_game": "God Hand",
       "matched_games": [
         "God Hand",
-        "Killer 7"
+        "Killer 7",
+        "Silent Hill 2",
+        "Kingdom Hearts",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1991,6 +2013,25 @@
       "hype": 0,
       "timestamp": "2026-12-13 16:12 UTC",
       "views": 21242
+    },
+    {
+      "headline": "Thread on /v/ naming Fire Warrior",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753797496",
+      "matched_game": "Fire Warrior",
+      "matched_games": [
+        "Fire Warrior"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 16:08 UTC"
     },
     {
       "headline": "Thread on /v/ naming Final Fantasy X",
@@ -146785,40 +146826,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-30 00:19 UTC"
-    },
-    {
-      "headline": "GTA 6 is the first video game to hit #1 on the Billboard 200 chart",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/gta-6-first-game-to-top-billboard-200/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 00:08 UTC"
-    },
-    {
-      "headline": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55014609",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 00:06 UTC"
     }
   ]
 }
