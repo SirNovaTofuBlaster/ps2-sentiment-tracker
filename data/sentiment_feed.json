@@ -1,7 +1,46 @@
 {
-  "last_updated": "2026-12-14 13:36:41 UTC",
+  "last_updated": "2026-12-14 13:50:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming ICO and King's Field IV",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753860117",
+      "matched_game": "ICO",
+      "matched_games": [
+        "ICO",
+        "King's Field IV"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 13:32 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Soul Calibur 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753859693",
+      "matched_game": "Soul Calibur 2",
+      "matched_games": [
+        "Soul Calibur 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 13:20 UTC"
+    },
     {
       "headline": "TEKKEN 3",
       "source": "YouTube: ANGEL PS2",
@@ -302,6 +341,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 12:47 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753858314",
+      "matched_game": "Kingdom Hearts II",
+      "matched_games": [
+        "Kingdom Hearts II"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 12:46 UTC"
     },
     {
       "headline": "How Long Can I keep Doing this? (End of Year Video)",
@@ -1670,13 +1728,14 @@
       "timestamp": "2026-12-14 08:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Persona 3 and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753850045",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Persona 3",
       "matched_games": [
+        "Persona 3",
         "Final Fantasy X"
       ],
       "match_score": 100,
@@ -146865,43 +146924,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-30 13:51 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Deus Ex and The Sims",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589508029",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 13:49 UTC"
-    },
-    {
-      "headline": "Should you call Valentina or wait in GTA 6?",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 13:42 UTC"
     }
   ]
 }
