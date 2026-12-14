@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 11:31:51 UTC",
+  "last_updated": "2026-12-14 11:40:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -3485,18 +3485,19 @@
       "views": 1441
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming The Sims, Grand Theft Auto III and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753808131",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "The Sims",
       "matched_games": [
+        "The Sims",
         "Grand Theft Auto III",
         "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146835,40 +146836,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-30 11:41 UTC"
-    },
-    {
-      "headline": "Ultimate Anime Crossover Defense RE Tier List [RELEASE]",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/anime-crossover-defense-re-tier-list/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 11:34 UTC"
-    },
-    {
-      "headline": "El estudio de MindsEye comienza a demandar y un youtuber teme perder su casa por acusaciones falsas",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026334016/el-estudio-de-mindseye-comienza-a-demandar-y-un-youtuber-teme-perder-su-casa-por-acusaciones-falsas/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 11:33 UTC"
     }
   ]
 }
