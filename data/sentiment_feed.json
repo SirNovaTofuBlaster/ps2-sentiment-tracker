@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 20:13:59 UTC",
+  "last_updated": "2026-12-14 20:22:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753882793",
+      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_games": [
+        "Resident Evil Code: Veronica X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 20:14 UTC"
     },
     {
       "headline": "Every Lord of the Rings: Hunt for Gollum Cast Member Officially Announced So Far",
@@ -3190,19 +3209,21 @@
       "timestamp": "2026-12-14 15:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Just Cause, Half-Life, Zone of the Enders and 3 more",
+      "headline": "Thread on /v/ naming Heroes of Might and Magic, Just Cause, Half-Life and 5 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753865158",
-      "matched_game": "Just Cause",
+      "matched_game": "Heroes of Might and Magic",
       "matched_games": [
+        "Heroes of Might and Magic",
         "Just Cause",
         "Half-Life",
         "Zone of the Enders",
         "Kingdom Hearts",
         "Rock Band",
-        "Monster Hunter"
+        "Monster Hunter",
+        "Max Payne"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -147248,57 +147269,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-30 20:24 UTC"
-    },
-    {
-      "headline": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-30 20:20 UTC"
-    },
-    {
-      "headline": "Phantom Blade Zero Already Has ‘New Gameplay Content’ In Development: ‘The Stories Of Phantom Blade Will Continue To Unfold’",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 20:18 UTC"
-    },
-    {
-      "headline": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 20:14 UTC"
     }
   ]
 }
