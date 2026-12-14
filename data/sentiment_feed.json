@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-14 06:51:44 UTC",
+  "last_updated": "2026-12-14 07:05:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Ratchet & Clank",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753847038",
+      "matched_game": "Ratchet & Clank",
+      "matched_games": [
+        "Ratchet & Clank"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 06:53 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Just Cause",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753845649",
+      "matched_game": "Just Cause",
+      "matched_games": [
+        "Just Cause"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 06:14 UTC"
+    },
     {
       "headline": "Thread on /v/ naming God Hand",
       "source": "4chan /v/",
@@ -980,13 +1018,14 @@
       "timestamp": "2026-12-14 00:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Silent Hill 2 and Persona 3",
+      "headline": "Thread on /v/ naming Resident Evil 4, Metal Gear Solid 3: Snake Eater, Silent Hill 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753830231",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
+        "Resident Evil 4",
         "Metal Gear Solid 3: Snake Eater",
         "Silent Hill 2",
         "Persona 3"
@@ -1020,15 +1059,16 @@
       "timestamp": "2026-12-14 00:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Bouncer and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Starcraft: Ghost, Kingdom Hearts and The Bouncer",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753829370",
-      "matched_game": "The Bouncer",
+      "matched_game": "Starcraft: Ghost",
       "matched_games": [
-        "The Bouncer",
-        "Kingdom Hearts"
+        "Starcraft: Ghost",
+        "Kingdom Hearts",
+        "The Bouncer"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -110858,18 +110898,18 @@
       "timestamp": "2026-12-03 16:17 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Burnout 3 and Final Fantasy XII",
+      "headline": "Thread on /vr/ naming Final Fantasy XII and Burnout 3",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12967050",
-      "matched_game": "Burnout 3",
+      "matched_game": "Final Fantasy XII",
       "matched_games": [
-        "Burnout 3",
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Burnout 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146721,43 +146761,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-30 07:11 UTC"
-    },
-    {
-      "headline": "Why Snowboard Kids is the best N64 game you forgot #n64 #retrogaming #snowboardkids",
-      "source": "YouTube: JRPGLife",
-      "source_type": "youtube",
-      "feed": "youtube:UCXbE-Ljd1C9RFe-yEdjTgkQ",
-      "link": "https://www.youtube.com/shorts/5IzyVfk3MMk",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-11-30 07:00 UTC",
-      "views": 5101
-    },
-    {
-      "headline": "Thread on /v/ naming NBA Live 2003",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752783435",
-      "matched_game": "NBA Live 2003",
-      "matched_games": [
-        "NBA Live 2003"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 06:52 UTC"
     }
   ]
 }
