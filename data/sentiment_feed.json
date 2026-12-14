@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 08:37:09 UTC",
+  "last_updated": "2026-12-14 09:00:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -92,17 +92,18 @@
       "timestamp": "2026-12-14 07:09 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Ratchet & Clank",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Ratchet & Clank",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753847038",
-      "matched_game": "Ratchet & Clank",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "Ratchet & Clank"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2085,16 +2086,16 @@
       "timestamp": "2026-12-13 20:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monsters Inc., Kingdom Hearts II and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Monsters Inc. and Kingdom Hearts II",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753814360",
-      "matched_game": "Monsters Inc.",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Monsters Inc.",
-        "Kingdom Hearts II",
-        "Kingdom Hearts"
+        "Kingdom Hearts II"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2399,6 +2400,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 19:27 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753809762",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-13 19:26 UTC"
     },
     {
       "headline": "Thread on /v/ naming Dark Cloud",
@@ -5483,17 +5503,18 @@
       "timestamp": "2026-12-13 09:37 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Jak II",
+      "headline": "Thread on /vr/ naming Pac-Man World 2 and Jak II",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12982751",
-      "matched_game": "Jak II",
+      "matched_game": "Pac-Man World 2",
       "matched_games": [
+        "Pac-Man World 2",
         "Jak II"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146754,79 +146775,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-30 09:00 UTC"
-    },
-    {
-      "headline": "NVIDIA GeForce NOW, el juego en la nube para todo tipo de jugadores, al mejor precio en el Cyber Monday",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026334005/nvidia-geforce-now-el-juego-en-la-nube-para-todo-tipo-de-jugadores-al-mejor-precio-en-el-cyber-monday/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 08:52 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City and 18 Wheeler",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752787484",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City",
-        "18 Wheeler"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 08:50 UTC"
-    },
-    {
-      "headline": "Todos los GOTY de la historia de The Game Awards: Los ganadores del Juego del Año desde 2014",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/1350776379/cuales-son-los-videojuegos-que-han-ganado-el-goty-hasta-la-fecha-en-los-premios-the-game-awards/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-11-30 08:43 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752786987",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 08:37 UTC"
     }
   ]
 }
