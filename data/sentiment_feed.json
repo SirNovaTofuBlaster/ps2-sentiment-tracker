@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 03:16:39 UTC",
+  "last_updated": "2026-12-14 03:29:34 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -92,6 +92,26 @@
       "timestamp": "2026-12-14 02:05 UTC"
     },
     {
+      "headline": "Thread on /v/ naming The Simpsons Game and The Simpsons: Hit & Run",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753834310",
+      "matched_game": "The Simpsons Game",
+      "matched_games": [
+        "The Simpsons Game",
+        "The Simpsons: Hit & Run"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 01:57 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -111,15 +131,15 @@
       "timestamp": "2026-12-14 01:51 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow the Hedgehog, Sonic Unleashed and Sonic Heroes",
+      "headline": "Thread on /v/ naming Sonic Unleashed, Shadow the Hedgehog and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753834017",
-      "matched_game": "Shadow the Hedgehog",
+      "matched_game": "Sonic Unleashed",
       "matched_games": [
-        "Shadow the Hedgehog",
         "Sonic Unleashed",
+        "Shadow the Hedgehog",
         "Sonic Heroes"
       ],
       "match_score": 100,
@@ -146827,65 +146847,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-11-30 03:32 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752775170",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 03:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752775150",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 03:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and Peter Pan",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752774904",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "Peter Pan"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 03:21 UTC"
     }
   ]
 }
