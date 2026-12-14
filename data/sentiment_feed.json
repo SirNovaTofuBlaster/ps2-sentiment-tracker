@@ -1,7 +1,46 @@
 {
-  "last_updated": "2026-12-14 04:13:54 UTC",
+  "last_updated": "2026-12-14 04:41:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vr/ naming Silent Hill 2 and Silent Hill 3",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12983967",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2",
+        "Silent Hill 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 04:22 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753840496",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 04:03 UTC"
+    },
     {
       "headline": "‘It’s important that the game does not judge you’: Brutal post-apocalyptic grand strategy Afterworld won’t punish you if you play like a monster",
       "source": "Destructoid",
@@ -168,7 +207,7 @@
       "timestamp": "2026-12-14 03:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand and Shadow the Hedgehog",
+      "headline": "Thread on /v/ naming God Hand, Shadow the Hedgehog and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -176,7 +215,8 @@
       "matched_game": "God Hand",
       "matched_games": [
         "God Hand",
-        "Shadow the Hedgehog"
+        "Shadow the Hedgehog",
+        "Spider-Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146841,32 +146881,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-11-30 04:50 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming TimeSplitters 2, Resident Evil Outbreak, Odin Sphere and 5 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752778380",
-      "matched_game": "TimeSplitters 2",
-      "matched_games": [
-        "TimeSplitters 2",
-        "Resident Evil Outbreak",
-        "Odin Sphere",
-        "Sonic Unleashed",
-        "Burnout 3",
-        "ICO",
-        "God of War",
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-11-30 04:40 UTC"
     }
   ]
 }
