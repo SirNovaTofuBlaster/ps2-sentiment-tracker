@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-15 05:46:57 UTC",
+  "last_updated": "2026-12-15 05:58:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753914430",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 05:49 UTC"
+    },
     {
       "headline": "Everything new in Palworld Side by Side update",
       "source": "Destructoid",
@@ -147540,44 +147559,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-01 06:00 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming The Warriors",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589592632",
-      "matched_game": "The Warriors",
-      "matched_games": [
-        "The Warriors"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 05:53 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Half-Life",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12963007",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 05:48 UTC"
     }
   ]
 }
