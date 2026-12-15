@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 01:10:49 UTC",
+  "last_updated": "2026-12-15 01:24:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -55,6 +55,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 00:58 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753899601",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 00:50 UTC"
     },
     {
       "headline": "Anbernic RG DDS Hands-On LIVE: Better Than AYN Thor or RP Duo?",
@@ -291,7 +310,7 @@
       "timestamp": "2026-12-14 23:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand, Half-Life and Beyond Good and Evil",
+      "headline": "Thread on /v/ naming God Hand, Beyond Good and Evil and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -299,8 +318,8 @@
       "matched_game": "God Hand",
       "matched_games": [
         "God Hand",
-        "Half-Life",
-        "Beyond Good and Evil"
+        "Beyond Good and Evil",
+        "Half-Life"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1034,6 +1053,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-14 21:48 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII and Fatal Frame",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753888465",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII",
+        "Fatal Frame"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-14 21:47 UTC"
     },
     {
       "headline": "Halo: Campaign Evolved recibe gratis su actualización Firefight Winter Update este 15 de diciembre",
@@ -8846,15 +8885,16 @@
       "views": 1112
     },
     {
-      "headline": "Thread on /v/ naming Arcana Heart and Blade 2",
+      "headline": "Thread on /v/ naming Spider-Man, Blade 2 and Arcana Heart",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753844730",
-      "matched_game": "Arcana Heart",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Arcana Heart",
-        "Blade 2"
+        "Spider-Man",
+        "Blade 2",
+        "Arcana Heart"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -147343,64 +147383,6 @@
       "hype": 0,
       "timestamp": "2026-12-01 01:26 UTC",
       "views": 549
-    },
-    {
-      "headline": "Thread on /v/ naming State of Emergency and Iron Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752838642",
-      "matched_game": "State of Emergency",
-      "matched_games": [
-        "State of Emergency",
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:16 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Home Alone",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589571035",
-      "matched_game": "Home Alone",
-      "matched_games": [
-        "Home Alone"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:15 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Home Alone",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589571002",
-      "matched_game": "Home Alone",
-      "matched_games": [
-        "Home Alone"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:14 UTC"
     }
   ]
 }
