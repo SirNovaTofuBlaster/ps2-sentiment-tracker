@@ -385,8 +385,10 @@
     "ok": true
   },
   "https://blast-processing.com/feeds/posts/default": {
+    "error": "HTTP 429",
+    "failing_since": "2026-12-15 09:37 UTC",
     "latest": "2024-02-07 05:48 UTC",
-    "ok": true
+    "ok": false
   },
   "https://blog.playstation.com/feed/": {
     "latest": "2026-12-14 15:00 UTC",
@@ -639,7 +641,7 @@
     "ok": true
   },
   "https://vandal.elespanol.com/xml.cgi": {
-    "latest": "2026-12-15 08:45 UTC",
+    "latest": "2026-12-15 09:02 UTC",
     "ok": true
   },
   "https://www.destructoid.com/feed/": {
@@ -647,11 +649,11 @@
     "ok": true
   },
   "https://www.eurogamer.net/feed": {
-    "latest": "2026-12-14 20:45 UTC",
+    "latest": "2026-12-15 09:28 UTC",
     "ok": true
   },
   "https://www.eurogamer.pt/feed": {
-    "latest": "2026-12-15 00:58 UTC",
+    "latest": "2026-12-15 09:26 UTC",
     "ok": true
   },
   "https://www.gamespot.com/feeds/mashup/": {
