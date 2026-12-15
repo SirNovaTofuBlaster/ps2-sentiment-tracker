@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 22:21:50 UTC",
+  "last_updated": "2026-12-15 22:35:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,44 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753960460",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 22:23 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753960375",
+      "matched_game": "Devil May Cry",
+      "matched_games": [
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 22:22 UTC"
     },
     {
       "headline": "Tras triunfar en The Game Awards, fans descubren los papeles ocultos de Manni L. Perez antes de GTA 6",
@@ -8217,16 +8255,17 @@
       "views": 8383
     },
     {
-      "headline": "Thread on /v/ naming Arcana Heart, Devil May Cry 3: Dante's Awakening and Tekken 5",
+      "headline": "Thread on /v/ naming Dead or Alive 2, Devil May Cry 3: Dante's Awakening, Tekken 5 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753910720",
-      "matched_game": "Arcana Heart",
+      "matched_game": "Dead or Alive 2",
       "matched_games": [
-        "Arcana Heart",
+        "Dead or Alive 2",
         "Devil May Cry 3: Dante's Awakening",
-        "Tekken 5"
+        "Tekken 5",
+        "Arcana Heart"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146208,78 +146247,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 22:37 UTC"
-    },
-    {
-      "headline": "4 gift ideas to upgrade storage capacity on different platforms. Presented by @SandiskCorp",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/ouqTY19fk94",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:33 UTC",
-      "views": 6359
-    },
-    {
-      "headline": "Eating mushrooms in GTA 6 will permanently increase your stamina! #gta6 #gameplay #mushroom #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/7PeTC1dludQ",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:32 UTC",
-      "views": 12384
-    },
-    {
-      "headline": "Red Dead Online recebe evento de Natal com prémios semanais e vários descontos",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/red-dead-online-recebe-evento-de-natal-com-premios-semanais-e-varios-descontos",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:31 UTC"
-    },
-    {
-      "headline": "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175",
-      "matched_game": "Star Wars: StarFighter",
-      "matched_games": [
-        "Star Wars: StarFighter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:30 UTC"
     }
   ]
 }
