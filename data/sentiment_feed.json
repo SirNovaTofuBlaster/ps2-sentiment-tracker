@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 05:16:57 UTC",
+  "last_updated": "2026-12-15 05:44:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -56,6 +56,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 04:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming TimeSplitters 2 and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753910827",
+      "matched_game": "TimeSplitters 2",
+      "matched_games": [
+        "TimeSplitters 2",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 04:21 UTC"
     },
     {
       "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening",
@@ -236,6 +256,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 02:56 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Xenosaga Episode III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753906676",
+      "matched_game": "Xenosaga Episode III",
+      "matched_games": [
+        "Xenosaga Episode III"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -628,18 +667,19 @@
       "views": 321
     },
     {
-      "headline": "Thread on /v/ naming Shadow the Hedgehog and Sonic Heroes",
+      "headline": "Thread on /v/ naming Jak II, Shadow the Hedgehog and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753901428",
-      "matched_game": "Shadow the Hedgehog",
+      "matched_game": "Jak II",
       "matched_games": [
+        "Jak II",
         "Shadow the Hedgehog",
         "Sonic Heroes"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147521,63 +147561,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 05:48 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752850045",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 05:35 UTC"
-    },
-    {
-      "headline": "All Fortnite: Infinite season teasers puzzle codes",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-fortnite-infinite-season-teasers-puzzle-codes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 05:30 UTC"
-    },
-    {
-      "headline": "Let's Play GTA San Andreas DE (PS4) - Part 3",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/watch?v=EGy6fPfVQCM",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 05:26 UTC",
-      "views": 403
     }
   ]
 }
