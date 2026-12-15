@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 02:08:46 UTC",
+  "last_updated": "2026-12-15 02:22:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -33,6 +33,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 01:25 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Robots",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753901658",
+      "matched_game": "Robots",
+      "matched_games": [
+        "Robots"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -370,7 +389,7 @@
         "Midnight Club 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147318,26 +147337,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 02:24 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X and Silent Hill 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752841514",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Silent Hill 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 02:13 UTC"
     }
   ]
 }
