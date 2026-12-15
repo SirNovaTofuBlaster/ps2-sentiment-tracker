@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 21:40:08 UTC",
+  "last_updated": "2026-12-15 22:08:02 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -740,6 +740,26 @@
       "hype": 0,
       "timestamp": "2026-12-15 19:40 UTC",
       "views": 2912
+    },
+    {
+      "headline": "Thread on /v/ naming God of War and Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753950575",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War",
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 19:34 UTC"
     },
     {
       "headline": "Avengers: Doomsday - Imágenes",
@@ -1780,15 +1800,13 @@
       "timestamp": "2026-12-15 17:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Okami, Shadow of the Colossus, Silent Hill 3 and 17 more",
+      "headline": "Thread on /v/ naming Silent Hill 3, Deus Ex, Final Fantasy X and 17 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753942727",
-      "matched_game": "Okami",
+      "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Okami",
-        "Shadow of the Colossus",
         "Silent Hill 3",
         "Deus Ex",
         "Final Fantasy X",
@@ -1806,10 +1824,12 @@
         "SoulCalibur II",
         "Splinter Cell",
         "Resident Evil Code: Veronica X",
-        "Tekken Tag Tournament"
+        "Tekken Tag Tournament",
+        "Okami",
+        "Shadow of the Colossus"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146189,138 +146209,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-01 22:10 UTC"
-    },
-    {
-      "headline": "Dawn Of War 4 Has Finally Given Me The Figure Painter Mode I’ve Craved In A Warhammer Game",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/dawn-of-war-iv-has-finally-given-me-the-figure-painter-mode-ive-craved-in-a-warhammer-game-2001002181",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:05 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Splinter Cell",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752897630",
-      "matched_game": "Splinter Cell",
-      "matched_games": [
-        "Splinter Cell"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:04 UTC"
-    },
-    {
-      "headline": "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:00 UTC"
-    },
-    {
-      "headline": "Second Stone - Official Console Announcement Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=A8x9jLl0RjE",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-01 22:00 UTC",
-      "views": 82831
-    },
-    {
-      "headline": "GTA 6 PC Port Works...Kind of! What's Real and What's Not...Tested!",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=gpQfQPsCtM8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:00 UTC",
-      "views": 21824
-    },
-    {
-      "headline": "Thread on /v/ naming Silent Hill 2, Harry Potter and The Philosopher's Stone, Samurai Warriors and 3 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752896604",
-      "matched_game": "Silent Hill 2",
-      "matched_games": [
-        "Silent Hill 2",
-        "Harry Potter and The Philosopher's Stone",
-        "Samurai Warriors",
-        "The Hobbit",
-        "FIFA Street",
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 21:49 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Batman Begins",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752896238",
-      "matched_game": "Batman Begins",
-      "matched_games": [
-        "Batman Begins"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 21:43 UTC"
     }
   ]
 }
