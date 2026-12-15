@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 22:10:23 UTC",
+  "last_updated": "2026-12-15 22:21:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -245,6 +245,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 21:16 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753956092",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 21:07 UTC"
     },
     {
       "headline": "11 Years Later, Matt Damon’s Sci-Fi Survival Masterpiece Is Free to Watch on Tubi",
@@ -1976,13 +1995,14 @@
       "timestamp": "2026-12-15 17:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3, Deus Ex, Final Fantasy X and 17 more",
+      "headline": "Thread on /v/ naming Max Payne, Silent Hill 3, Deus Ex and 18 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753942727",
-      "matched_game": "Silent Hill 3",
+      "matched_game": "Max Payne",
       "matched_games": [
+        "Max Payne",
         "Silent Hill 3",
         "Deus Ex",
         "Final Fantasy X",
@@ -2005,7 +2025,7 @@
         "Shadow of the Colossus"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2958,6 +2978,27 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-15 16:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts, The Sims 2 and Tekken 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753938161",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "The Sims 2",
+        "Tekken 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 16:16 UTC"
     },
     {
       "headline": "Iron Man (2008 Game) [PS3/X360 Version] - Full Game Longplay Walkthrough",
@@ -146239,134 +146280,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-01 22:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4 and Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752898587",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4",
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:20 UTC"
-    },
-    {
-      "headline": "Greg's Dog Almost Died - Kinda Funny Podcast",
-      "source": "YouTube: Kinda Funny Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCT6QFE3peNry9PdO5uGj96g",
-      "link": "https://www.youtube.com/watch?v=AnB_-dhJir4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:20 UTC",
-      "views": 23800
-    },
-    {
-      "headline": "Rockstar fixed GTA 6’s first person glitch yesterday, but players have already figured out a new method",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/rockstar-fixed-gta-6-first-person-glitch-players-already-new-method/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:17 UTC"
-    },
-    {
-      "headline": "Pokémon: 24-Movie Collection is a GIANT Pokéball with 16 Blu-ray discs inside! #pokemon #movie #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/InjrYT-OmpY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:16 UTC",
-      "views": 10858
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752898153",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:13 UTC"
-    },
-    {
-      "headline": "Giant Bombcast 969: Family Trauma Biome",
-      "source": "Podcast: Giant Bombcast",
-      "source_type": "podcast",
-      "feed": "https://www.spreaker.com/show/5928697/episodes/feed",
-      "link": "https://www.spreaker.com/episode/giant-bombcast-969-family-trauma-biome--76736000",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:12 UTC"
-    },
-    {
-      "headline": "World of Warcraft estrena hoy el modo roguelite Talebound con el parche 12.1.7 Echoes of the Worldcore",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/world-of-warcraft/115541/world-of-warcraft-parche-12-1-7-modo-roguelite-talebound-novedades",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 22:10 UTC"
     }
   ]
 }
