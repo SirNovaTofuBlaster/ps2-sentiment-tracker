@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 01:01:43 UTC",
+  "last_updated": "2026-12-15 01:10:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -110,6 +110,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-15 00:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Midnight Club 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753897232",
+      "matched_game": "Midnight Club 2",
+      "matched_games": [
+        "Midnight Club 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 00:13 UTC"
     },
     {
       "headline": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
@@ -272,14 +291,16 @@
       "timestamp": "2026-12-14 23:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming God Hand, Half-Life and Beyond Good and Evil",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753895054",
       "matched_game": "God Hand",
       "matched_games": [
-        "God Hand"
+        "God Hand",
+        "Half-Life",
+        "Beyond Good and Evil"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -5274,15 +5295,16 @@
       "timestamp": "2026-12-14 15:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life, Just Cause, Zone of the Enders and 5 more",
+      "headline": "Thread on /v/ naming Jak II, Just Cause, Half-Life and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753865158",
-      "matched_game": "Half-Life",
+      "matched_game": "Jak II",
       "matched_games": [
-        "Half-Life",
+        "Jak II",
         "Just Cause",
+        "Half-Life",
         "Zone of the Enders",
         "Kingdom Hearts",
         "Rock Band",
@@ -5291,7 +5313,7 @@
         "Heroes of Might and Magic"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147379,80 +147401,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-01 01:14 UTC"
-    },
-    {
-      "headline": "Nintendo Switch Online adds Super Mario All-Stars, Mario Party 2 icons",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-online-adds-super-mario-all-stars-mario-party-2-icons/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:06 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752837878",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:02 UTC"
-    },
-    {
-      "headline": "Dawn of War 4 WIN Ctan Shgard of the Void Dragon EASY",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/watch?v=1I_nZbwdG2Y",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:02 UTC",
-      "views": 1958
-    },
-    {
-      "headline": "Thread on /vr/ naming Deus Ex and Half-Life",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12962603",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-01 01:01 UTC"
     }
   ]
 }
