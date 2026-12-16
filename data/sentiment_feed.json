@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 08:25:50 UTC",
+  "last_updated": "2026-12-16 08:28:24 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -660,6 +660,25 @@
       "hype": 0,
       "timestamp": "2026-12-16 03:00 UTC",
       "views": 789
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753974830",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 02:47 UTC"
     },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto: Liberty City Stories, God of War and Dynasty Warriors 3",
@@ -146341,43 +146360,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 08:30 UTC"
-    },
-    {
-      "headline": "How many Dragon and Thunder cards can I farm tonight? | Yu-Gi-Oh Forbidden Memories",
-      "source": "YouTube: PeteDorr",
-      "source_type": "youtube",
-      "feed": "youtube:UCeTvRtfRFyWXdO_ZbyArPjA",
-      "link": "https://www.youtube.com/watch?v=Mp7Zjf2pjCM",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:26 UTC",
-      "views": 4056
-    },
-    {
-      "headline": "» Deus Ex The Digital Antiquarian",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55110001",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:25 UTC"
     }
   ]
 }
