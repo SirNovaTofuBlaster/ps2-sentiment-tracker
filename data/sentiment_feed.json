@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 04:22:54 UTC",
+  "last_updated": "2026-12-16 04:50:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -963,18 +963,18 @@
       "timestamp": "2026-12-15 23:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life and Deus Ex",
+      "headline": "Thread on /v/ naming Deus Ex and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753964601",
-      "matched_game": "Half-Life",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Half-Life",
-        "Deus Ex"
+        "Deus Ex",
+        "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3600,6 +3600,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 17:53 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming PaRappa the Rapper 2",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12986898",
+      "matched_game": "PaRappa the Rapper 2",
+      "matched_games": [
+        "PaRappa the Rapper 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 17:51 UTC"
     },
     {
       "headline": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
@@ -146206,76 +146225,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 04:51 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752917995",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 04:42 UTC"
-    },
-    {
-      "headline": "Day 867 of posting a Daily Screenshots from the games I've been playing",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55103517",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 04:40 UTC"
-    },
-    {
-      "headline": "CSB400: Quintuple A Studio's Billion Dollar Dunk Obliterates Solo Indie Dev, Everybody Claps",
-      "source": "Podcast: Castle Super Beast",
-      "source_type": "podcast",
-      "feed": "https://rss.libsyn.com/shows/46822/destinations/156361.xml",
-      "link": "https://superbestfriendcast.libsyn.com/csb400-quintuple-a-studios-billion-dollar-dunk-obliterates-solo-indie-dev-everybody-claps",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 04:35 UTC"
-    },
-    {
-      "headline": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 04:30 UTC"
     }
   ]
 }
