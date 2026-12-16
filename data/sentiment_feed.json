@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 07:00:38 UTC",
+  "last_updated": "2026-12-16 07:45:31 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -135,6 +135,23 @@
       "timestamp": "2026-12-16 05:05 UTC"
     },
     {
+      "headline": "532: Game of the Year Draft 2026",
+      "source": "Podcast: The Computer Game Show",
+      "source_type": "podcast",
+      "feed": "https://feed.podbean.com/thecomputergameshow/feed.xml",
+      "link": "https://thecomputergameshow.podbean.com/e/532-game-of-the-year-draft-2026/",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 05:05 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Spider-Man and Spider-Man 3",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -225,6 +242,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 04:53 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Midnight Club 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753979541",
+      "matched_game": "Midnight Club 2",
+      "matched_games": [
+        "Midnight Club 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 04:41 UTC"
     },
     {
       "headline": "Thread on /v/ naming Monster Hunter",
@@ -4099,17 +4135,18 @@
       "timestamp": "2026-12-15 17:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Okami",
+      "headline": "Thread on /v/ naming God of War and Okami",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753943106",
-      "matched_game": "Okami",
+      "matched_game": "God of War",
       "matched_games": [
+        "God of War",
         "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146301,80 +146338,6 @@
       "hype": 0,
       "timestamp": "2026-12-02 07:57 UTC",
       "views": 630
-    },
-    {
-      "headline": "Microsoft encuentra un comprador para Arkane Lyon y salvaría Marvel's Blade, que se retrasaría hasta 2028",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026336002/microsoft-encuentra-un-comprador-para-arkane-lyon-y-salvaria-marvels-blade-que-se-retrasaria-hasta-2028/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 07:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752923315",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 07:17 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Grand Theft Auto III and Silent Hill 4: The Room",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752923129",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III",
-        "Silent Hill 4: The Room"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 07:11 UTC"
-    },
-    {
-      "headline": "Red Dead Online celebra la Navidad con regalos, el triple de recompensas y descuentos durante todo diciembre",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026336001/red-dead-online-celebra-la-navidad-con-regalos-el-triple-de-recompensas-y-descuentos-durante-todo-diciembre/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 07:07 UTC"
     }
   ]
 }
