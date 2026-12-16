@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 07:47:46 UTC",
+  "last_updated": "2026-12-16 07:58:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -278,14 +278,15 @@
       "timestamp": "2026-12-16 04:53 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Midnight Club 2",
+      "headline": "Thread on /v/ naming Midnight Club 2 and The Warriors",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753979541",
       "matched_game": "Midnight Club 2",
       "matched_games": [
-        "Midnight Club 2"
+        "Midnight Club 2",
+        "The Warriors"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -5273,19 +5274,20 @@
       "timestamp": "2026-12-15 16:21 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims 2, Tekken 4 and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Final Fantasy X, Tekken 4, Kingdom Hearts and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753938161",
-      "matched_game": "The Sims 2",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "The Sims 2",
+        "Final Fantasy X",
         "Tekken 4",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "The Sims 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146352,26 +146354,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 08:01 UTC"
-    },
-    {
-      "headline": "Beating EVERY PS2 Game #12: Shadow of the Colossus (part 1)",
-      "source": "YouTube: PS2 or Die",
-      "source_type": "youtube",
-      "feed": "youtube:UC81naFdSS2bKzj51XDVltBQ",
-      "link": "https://www.youtube.com/watch?v=-u47YgIo9cA",
-      "matched_game": "Shadow of the Colossus",
-      "matched_games": [
-        "Shadow of the Colossus"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 07:57 UTC",
-      "views": 630
     }
   ]
 }
