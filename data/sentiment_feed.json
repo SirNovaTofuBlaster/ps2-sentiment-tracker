@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 21:25:48 UTC",
+  "last_updated": "2026-12-16 21:39:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -7746,7 +7746,7 @@
       "timestamp": "2026-12-16 03:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss, Resident Evil 4 and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Tales of the Abyss, Resident Evil 4, Kingdom Hearts and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -7755,7 +7755,10 @@
       "matched_games": [
         "Tales of the Abyss",
         "Resident Evil 4",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Persona 3 FES",
+        "Persona 3",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -8481,14 +8484,17 @@
       "timestamp": "2026-12-16 00:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Spider-Man, Ghost Rider, Spider-Man 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753967873",
       "matched_game": "Spider-Man",
       "matched_games": [
-        "Spider-Man"
+        "Spider-Man",
+        "Ghost Rider",
+        "Spider-Man 2",
+        "The Hulk"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -8894,20 +8900,21 @@
       "views": 94162
     },
     {
-      "headline": "Thread on /v/ naming God Hand, Metal Gear Solid 3: Snake Eater, Kingdom Hearts and 1 more",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, God Hand, Metal Gear Solid 3: Snake Eater and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753963490",
-      "matched_game": "God Hand",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "God Hand",
         "Metal Gear Solid 3: Snake Eater",
         "Kingdom Hearts",
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146205,81 +146212,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 21:40 UTC"
-    },
-    {
-      "headline": "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/the-new-one-piece-anime-has-cast-steven-universe-as-luffy-informing-me-theres-a-new-one-pieceanime-2001002720",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:37 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming State of Emergency",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752962454",
-      "matched_game": "State of Emergency",
-      "matched_games": [
-        "State of Emergency"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:35 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Duel Masters and The Shield",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752962357",
-      "matched_game": "Duel Masters",
-      "matched_games": [
-        "Duel Masters",
-        "The Shield"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752962086",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:29 UTC"
     }
   ]
 }
