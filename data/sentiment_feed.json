@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-16 03:23:44 UTC",
+  "last_updated": "2026-12-16 03:39:03 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753976518",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 03:25 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Katamari Damacy",
       "source": "4chan /v/",
@@ -22,18 +41,19 @@
       "timestamp": "2026-12-16 03:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Dynasty Warriors 3 and God of War",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Liberty City Stories, God of War and Dynasty Warriors 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753974385",
-      "matched_game": "Dynasty Warriors 3",
+      "matched_game": "Grand Theft Auto: Liberty City Stories",
       "matched_games": [
-        "Dynasty Warriors 3",
-        "God of War"
+        "Grand Theft Auto: Liberty City Stories",
+        "God of War",
+        "Dynasty Warriors 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -854,17 +874,18 @@
       "timestamp": "2026-12-15 23:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex",
+      "headline": "Thread on /v/ naming Half-Life and Deus Ex",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753964601",
-      "matched_game": "Deus Ex",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1015,18 +1036,18 @@
       "views": 6795
     },
     {
-      "headline": "Thread on /v/ naming Clock Tower 3 and Okami",
+      "headline": "Thread on /v/ naming Okami and Clock Tower 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753962945",
-      "matched_game": "Clock Tower 3",
+      "matched_game": "Okami",
       "matched_games": [
-        "Clock Tower 3",
-        "Okami"
+        "Okami",
+        "Clock Tower 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -9882,14 +9903,15 @@
       "views": 658
     },
     {
-      "headline": "Thread on /vr/ naming Unlimited SaGa",
+      "headline": "Thread on /vr/ naming Unlimited SaGa and Final Fantasy X",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12986078",
       "matched_game": "Unlimited SaGa",
       "matched_games": [
-        "Unlimited SaGa"
+        "Unlimited SaGa",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146293,111 +146315,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 03:39 UTC"
-    },
-    {
-      "headline": "'Blade Runner 2099' Ending Explained: Will There Be a Season 2?",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/blade-runner-2099-ending-explained-season-2/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:34 UTC"
-    },
-    {
-      "headline": "Dawn of War 4 FULL NECRON CAMPAIGNS",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/watch?v=M-PWDa0ed4U",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:34 UTC",
-      "views": 7366
-    },
-    {
-      "headline": "Pokémon SoulSilver Big Box Price",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/al5_zsYwXAU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:32 UTC",
-      "views": 1939
-    },
-    {
-      "headline": "Have you met the creepy GTA 6 cops in Capri? The plot thickens if you get arrested! #gta6 #police",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/jBBRKHH7Ass",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:26 UTC",
-      "views": 26892
-    },
-    {
-      "headline": "December is a surprisingly good month for updates and expansions to PC games you already own",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:23 UTC"
-    },
-    {
-      "headline": "Gal Gun Triple Collection revealed for Nintendo Switch",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/gal-gun-triple-collection-revealed-for-nintendo-switch/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:23 UTC"
     }
   ]
 }
