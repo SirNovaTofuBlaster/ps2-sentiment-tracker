@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-16 03:09:42 UTC",
+  "last_updated": "2026-12-16 03:23:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Katamari Damacy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753975813",
+      "matched_game": "Katamari Damacy",
+      "matched_games": [
+        "Katamari Damacy"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 03:08 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Dynasty Warriors 3 and God of War",
       "source": "4chan /v/",
@@ -146379,25 +146398,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 03:23 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming The Sims",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589697004",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 03:12 UTC"
     }
   ]
 }
