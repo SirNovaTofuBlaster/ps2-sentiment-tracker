@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-16 15:39:40 UTC",
+  "last_updated": "2026-12-16 15:53:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754001902",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 15:43 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
@@ -747,6 +766,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 14:24 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753998026",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 14:21 UTC"
     },
     {
       "headline": "Curse of the Crimson Stag launches January 18, 2027",
@@ -145590,59 +145628,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 15:55 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752942003",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 15:51 UTC"
-    },
-    {
-      "headline": "De GTA a Absurdaverse: Dan Houser prepara un videojuego AAA de mundo abierto descrito como una sitcom viviente",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/absurdaverse/115549/dan-houser-rockstar-nuevo-juego-aaa-mundo-abierto-absurdaverse-smilegate",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 15:51 UTC"
-    },
-    {
-      "headline": "State of Decay 3 Debuts First in Early Access on PC, with a Full PS5 Version Later",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 15:45 UTC"
     }
   ]
 }
