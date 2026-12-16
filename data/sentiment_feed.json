@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 18:23:08 UTC",
+  "last_updated": "2026-12-16 18:32:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -56,17 +56,37 @@
       "timestamp": "2026-12-16 18:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Jak X",
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754009863",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 18:12 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Burnout Revenge and Jak X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754009602",
-      "matched_game": "Jak X",
+      "matched_game": "Burnout Revenge",
       "matched_games": [
+        "Burnout Revenge",
         "Jak X"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1112,15 +1132,15 @@
       "timestamp": "2026-12-16 16:53 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754005417",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Resident Evil 4",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -145670,92 +145690,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 18:32 UTC"
-    },
-    {
-      "headline": "New ‘Machine Resistant’ Font Can’t Be Read By AI",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/new-machine-resistant-font-cant-be-read-by-ai-2001002698",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 18:30 UTC"
-    },
-    {
-      "headline": "Diogo Jota em FC 27",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/diogo-jota-em-fc-27",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 18:30 UTC"
-    },
-    {
-      "headline": "No one owns this sealed game😳",
-      "source": "YouTube: GetTheGreg",
-      "source_type": "youtube",
-      "feed": "youtube:https://www.youtube.com/@getthegreg",
-      "link": "https://www.youtube.com/shorts/0LZwt8hA2M0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 18:30 UTC",
-      "views": 19875
-    },
-    {
-      "headline": "Fallout 76 goes free-to-play on all platforms, but only for a limited time",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/fallout-76-free-week/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 18:27 UTC"
-    },
-    {
-      "headline": "GTA 6 já é o jogo \"físico\" mais vendido de 2026",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/gta-6-ja-e-o-jogo-fisico-mais-vendido-de-2026",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 18:23 UTC"
     }
   ]
 }
