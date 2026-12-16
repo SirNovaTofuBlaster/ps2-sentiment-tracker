@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 08:28:24 UTC",
+  "last_updated": "2026-12-16 08:41:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -700,6 +700,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 02:37 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753974106",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 02:31 UTC"
     },
     {
       "headline": "PRAGMATA sales top three million",
@@ -146290,76 +146309,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-02 08:45 UTC"
-    },
-    {
-      "headline": "Las mejores ofertas de PS4 y PS5 en la PS Store de esta semana (2/12/2026)",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026336008/las-mejores-ofertas-de-ps4-y-ps5-en-la-ps-store-de-esta-semana-2122026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752925483",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:32 UTC"
-    },
-    {
-      "headline": "Call of Duty: Modern Warfare 4 y Warzone reciben hoy nuevos mapas, modos de juego y un evento navideño",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026336007/call-of-duty-modern-warfare-4-y-warzone-reciben-hoy-nuevos-mapas-modos-de-juego-y-un-evento-navideno/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:30 UTC"
-    },
-    {
-      "headline": "Pokémon Pokopia adelanta la llegada de un misterioso Pokémon en una curiosa retransmisión especial en directo",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026336006/pokemon-pokopia-adelanta-la-llegada-de-un-misterioso-pokemon-en-una-curiosa-retransmision-especial-en-directo/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 08:30 UTC"
     }
   ]
 }
