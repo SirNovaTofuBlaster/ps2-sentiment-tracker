@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-16 20:44:03 UTC",
+  "last_updated": "2026-12-16 21:11:54 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Dark Cloud 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754018579",
+      "matched_game": "Dark Cloud 2",
+      "matched_games": [
+        "Dark Cloud 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 20:49 UTC"
+    },
     {
       "headline": "Electronic Arts to merge with Saudi Arabia's Savvy Games Group as Savvy Entertainment",
       "source": "Forum: Lemmy games",
@@ -277,7 +296,7 @@
         "Alter Echo"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -597,7 +616,7 @@
       "timestamp": "2026-12-16 19:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and The Sims 2",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Unreal Tournament, Half-Life and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -605,6 +624,8 @@
       "matched_game": "Grand Theft Auto III",
       "matched_games": [
         "Grand Theft Auto III",
+        "Unreal Tournament",
+        "Half-Life",
         "The Sims 2"
       ],
       "match_score": 100,
@@ -1796,6 +1817,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 17:33 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Duel Masters",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754007658",
+      "matched_game": "Duel Masters",
+      "matched_games": [
+        "Duel Masters"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 17:33 UTC"
     },
@@ -4688,6 +4728,26 @@
       "timestamp": "2026-12-16 13:24 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Kingdom Hearts and Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753995762",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 13:24 UTC"
+    },
+    {
       "headline": "Rideshare “Stimulator” launches February 9, 2027",
       "source": "Gematsu",
       "source_type": "news",
@@ -7455,18 +7515,19 @@
       "timestamp": "2026-12-16 03:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Tales of the Abyss",
+      "headline": "Thread on /v/ naming Tales of the Abyss, Resident Evil 4 and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753976768",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Tales of the Abyss",
       "matched_games": [
+        "Tales of the Abyss",
         "Resident Evil 4",
-        "Tales of the Abyss"
+        "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -10222,6 +10283,25 @@
       "timestamp": "2026-12-15 19:34 UTC"
     },
     {
+      "headline": "Thread on /vr/ naming Kingdom Hearts",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12986995",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 19:34 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Astro Boy",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -10412,6 +10492,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 19:18 UTC"
+    },
+    {
+      "headline": "Thread on /vrpg/ naming Deus Ex",
+      "source": "4chan /vrpg/",
+      "source_type": "4chan",
+      "feed": "4chan:vrpg",
+      "link": "https://boards.4chan.org/vrpg/thread/4191817",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-15 19:17 UTC"
     },
     {
       "headline": "Nintendo Direct Announced, Metroid Ravenous Details Coming! - Kinda Funny Games Daily 12.15.26",
@@ -146075,116 +146174,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 21:13 UTC"
-    },
-    {
-      "headline": "Ace Combat 8 AND MORE | Delight Club Study Hall",
-      "source": "YouTube: Giant Bomb",
-      "source_type": "youtube",
-      "feed": "youtube:UCmeds0MLhjfkjD_5acPnFlQ",
-      "link": "https://www.youtube.com/watch?v=mb-y1L8M8r0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:10 UTC",
-      "views": 18751
-    },
-    {
-      "headline": "Warhammer 40,000: Dawn of War 4 review — A ridiculous, epic, and gory return to form",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/reviews/dawn-of-war-4-review/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:05 UTC"
-    },
-    {
-      "headline": "Crítica de 'La Psicópata': Maika Monroe brilla en este slasher gótico con humor negro",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/victorian-psycho/115562/critica-la-psicopata-victorian-psycho-maika-monroe",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:04 UTC"
-    },
-    {
-      "headline": "Why Isn't Iron Man at Game Awards?",
-      "source": "YouTube: Kinda Funny Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCT6QFE3peNry9PdO5uGj96g",
-      "link": "https://www.youtube.com/shorts/6qSmt60RFPU",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 21:02 UTC",
-      "views": 7250
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752960098",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 20:59 UTC"
-    },
-    {
-      "headline": "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-02 20:47 UTC"
     }
   ]
 }
