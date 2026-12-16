@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 02:03:17 UTC",
+  "last_updated": "2026-12-16 02:13:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -7209,18 +7209,19 @@
       "timestamp": "2026-12-15 11:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Devil May Cry",
+      "headline": "Thread on /v/ naming Iron Man, Devil May Cry 3: Dante's Awakening and Devil May Cry",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753926248",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "Iron Man",
       "matched_games": [
+        "Iron Man",
         "Devil May Cry 3: Dante's Awakening",
         "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
