@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-16 23:11:34 UTC",
+  "last_updated": "2026-12-16 23:20:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754026757",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 23:17 UTC"
+    },
     {
       "headline": "The Critical Drinker diz que Avengers: Doomsday é pior do que The Marvels",
       "source": "Eurogamer.pt Latest Articles Feed",
@@ -1512,7 +1531,7 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming RTX Red Rock, State of Emergency and Alter Echo",
+      "headline": "Thread on /vr/ naming RTX Red Rock, Sub Rebellion, Sky Odyssey and 2 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -1520,6 +1539,8 @@
       "matched_game": "RTX Red Rock",
       "matched_games": [
         "RTX Red Rock",
+        "Sub Rebellion",
+        "Sky Odyssey",
         "State of Emergency",
         "Alter Echo"
       ],
@@ -9469,18 +9490,19 @@
       "timestamp": "2026-12-16 00:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man 3, Spider-Man, Ghost Rider and 2 more",
+      "headline": "Thread on /v/ naming Spider-Man, Ghost Rider, Spider-Man 2 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753967873",
-      "matched_game": "Spider-Man 3",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Spider-Man 3",
         "Spider-Man",
         "Ghost Rider",
         "Spider-Man 2",
-        "The Hulk"
+        "The Hulk",
+        "Spider-Man 3",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -9868,21 +9890,21 @@
       "views": 97501
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, God Hand, Metal Gear Solid 3: Snake Eater and 2 more",
+      "headline": "Thread on /v/ naming God Hand, Metal Gear Solid 3: Snake Eater, Kingdom Hearts and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/753963490",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
         "God Hand",
         "Metal Gear Solid 3: Snake Eater",
         "Kingdom Hearts",
+        "Metal Gear Solid 2: Sons of Liberty",
         "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146464,58 +146486,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-02 23:22 UTC"
-    },
-    {
-      "headline": "Thirty Years Ago, Lucasfilm Made a Star Wars Movie Without Making a Movie",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55139578",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 23:13 UTC"
-    },
-    {
-      "headline": "Thirty Years Ago, Lucasfilm Made a Star Wars Movie Without Making a Movie",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55139577",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 23:13 UTC"
-    },
-    {
-      "headline": "Valve Can't Handle Steam Anymore",
-      "source": "YouTube: Bellular News",
-      "source_type": "youtube",
-      "feed": "youtube:UC3nPaf5MeeDTHA2JN7clidg",
-      "link": "https://www.youtube.com/watch?v=Ga9ywHIvdV4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 23:12 UTC",
-      "views": 426916
     }
   ]
 }
