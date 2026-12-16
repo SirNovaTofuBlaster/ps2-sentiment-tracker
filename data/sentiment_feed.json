@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 22:23:46 UTC",
+  "last_updated": "2026-12-16 22:37:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -619,6 +619,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 20:25 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754017198",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 20:23 UTC"
     },
     {
       "headline": "The truth behind The Odyssey's stunts",
@@ -1931,15 +1950,15 @@
       "timestamp": "2026-12-16 18:12 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City and Grand Theft Auto III",
+      "headline": "Thread on /v/ naming Grand Theft Auto III and Grand Theft Auto: Vice City",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754009863",
-      "matched_game": "Grand Theft Auto: Vice City",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
-        "Grand Theft Auto: Vice City",
-        "Grand Theft Auto III"
+        "Grand Theft Auto III",
+        "Grand Theft Auto: Vice City"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -35453,7 +35472,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146253,95 +146272,6 @@
       "hype": 0,
       "timestamp": "2026-12-02 22:41 UTC",
       "views": 8369
-    },
-    {
-      "headline": "Gamestop’s Pokemon Colosseum Price",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/fP0gc-49lMY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 22:32 UTC",
-      "views": 2777
-    },
-    {
-      "headline": "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/aew-is-taking-its-biggest-shot-yet-at-the-saudi-backed-wwe-2001002746",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 22:30 UTC"
-    },
-    {
-      "headline": "Subnautica 2's upgraded Collector Leviathan is terrifying 🦑",
-      "source": "YouTube: PC Gamer",
-      "source_type": "youtube",
-      "feed": "youtube:UCgaPRP68bbyHnfkPhWWBrNw",
-      "link": "https://www.youtube.com/shorts/JL6fn9uGd48",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 22:30 UTC",
-      "views": 2861
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752965568",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-02 22:27 UTC"
-    },
-    {
-      "headline": "Take-Two fala pela primeira vez de GTA 6 no PC e elimina quase 8 mil projetos não autorizados",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/take-two-fala-pela-primeira-vez-de-gta-6-no-pc-e-elimina-quase-8-mil-projetos-nao-autorizados",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-02 22:27 UTC"
     }
   ]
 }
