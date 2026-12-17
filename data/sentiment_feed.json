@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-17 00:18:53 UTC",
+  "last_updated": "2026-12-17 00:32:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Sonic Heroes",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754029968",
+      "matched_game": "Sonic Heroes",
+      "matched_games": [
+        "Sonic Heroes"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 00:19 UTC"
+    },
     {
       "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
       "source": "Push Square",
@@ -434,14 +453,15 @@
       "timestamp": "2026-12-16 22:49 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex",
+      "headline": "Thread on /v/ naming Deus Ex and Shadow of the Colossus",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754025221",
       "matched_game": "Deus Ex",
       "matched_games": [
-        "Deus Ex"
+        "Deus Ex",
+        "Shadow of the Colossus"
       ],
       "match_score": 100,
       "match_method": "exact",
@@ -1806,7 +1826,7 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming RTX Red Rock, Sub Rebellion, Sky Odyssey and 2 more",
+      "headline": "Thread on /vr/ naming RTX Red Rock, Sub Rebellion, Sky Odyssey and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -1816,6 +1836,7 @@
         "RTX Red Rock",
         "Sub Rebellion",
         "Sky Odyssey",
+        "Grand Theft Auto: Vice City",
         "State of Emergency",
         "Alter Echo"
       ],
@@ -2433,13 +2454,14 @@
       "timestamp": "2026-12-16 18:55 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Wild ARMs 3",
+      "headline": "Thread on /v/ naming Grandia II and Wild ARMs 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754011917",
-      "matched_game": "Wild ARMs 3",
+      "matched_game": "Grandia II",
       "matched_games": [
+        "Grandia II",
         "Wild ARMs 3"
       ],
       "match_score": 100,
@@ -146481,24 +146503,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-03 00:32 UTC"
-    },
-    {
-      "headline": "You can find an IT reference in GTA 6 🎈",
-      "source": "YouTube: PC Gamer",
-      "source_type": "youtube",
-      "feed": "youtube:UCgaPRP68bbyHnfkPhWWBrNw",
-      "link": "https://www.youtube.com/shorts/DYta0ayL3Pw",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:30 UTC",
-      "views": 3476
     }
   ]
 }
