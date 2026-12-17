@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-17 00:32:48 UTC",
+  "last_updated": "2026-12-17 01:04:02 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754030974",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 00:38 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Sonic Heroes",
       "source": "4chan /v/",
@@ -22,11 +41,47 @@
       "timestamp": "2026-12-17 00:19 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Space Channel 5",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754029671",
+      "matched_game": "Space Channel 5",
+      "matched_games": [
+        "Space Channel 5"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 00:12 UTC"
+    },
+    {
       "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
       "source": "Push Square",
       "source_type": "news",
       "feed": "https://www.pushsquare.com/feeds/latest",
       "link": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-17 00:00 UTC"
+    },
+    {
+      "headline": "Christmas with the Button Boys",
+      "source": "Podcast: Button Boys",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/buttonboys",
+      "link": "https://traffic.megaphone.fm/NSR4834337094.mp3",
       "matched_game": null,
       "matched_games": [],
       "match_score": 0,
@@ -111,6 +166,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 23:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dark Cloud 2 and Dark Cloud",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754027978",
+      "matched_game": "Dark Cloud 2",
+      "matched_games": [
+        "Dark Cloud 2",
+        "Dark Cloud"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 23:40 UTC"
     },
     {
       "headline": "Dune 3 is pretty Disappointing",
@@ -616,17 +691,19 @@
       "timestamp": "2026-12-16 22:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2, Fatal Frame and Silent Hill 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754024262",
       "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Fatal Frame",
+        "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1074,6 +1151,23 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 21:44 UTC"
+    },
+    {
+      "headline": "384 - Christmas Advent Special",
+      "source": "Podcast: Retro Gaming Discussion Show",
+      "source_type": "podcast",
+      "feed": "https://rss.libsyn.com/shows/61467/destinations/238917.xml",
+      "link": "https://retrogamingdailyshow.libsyn.com/384-christmas-advent-special",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 21:37 UTC"
     },
     {
       "headline": "PAC-MAN WORLD 2 Re-PAC | Part 3",
@@ -1649,6 +1743,23 @@
       "timestamp": "2026-12-16 20:17 UTC"
     },
     {
+      "headline": "What Excited at The Game Awards 2026? | Triangle Squared Ep. 419",
+      "source": "Podcast: Triangle Squared: A Playstation Podcast",
+      "source_type": "podcast",
+      "feed": "https://www.podserve.fm/series/rss/826/triangle-squared-a-playstation-podcast.rss",
+      "link": "https://www.podserve.fm/listen/triangle-squared-a-playstation-podcast-Ous2NbJc/what-excited-at-the-game-awards-2026-triangle-squared-ep-419-xMnfDsyh/",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 20:17 UTC"
+    },
+    {
       "headline": "Kit Harington asegura que el spin-off de Jon Snow sigue con vida y aún tiene oportunidad de hacerse realidad",
       "source": "IGN Latinoamérica",
       "source_type": "news",
@@ -1792,6 +1903,23 @@
       "views": 10834
     },
     {
+      "headline": "Remember The Game? #390 - Little Big Planet",
+      "source": "Podcast: Remember The Game? Retro Gaming Podcast",
+      "source_type": "podcast",
+      "feed": "https://rss.art19.com/remember-the-game",
+      "link": "https://mgln.ai/e/211/tracking.swap.fm/track/DDpKyBoLcUzWnd6SSG7L/pscrb.fm/rss/p/rss.art19.com/episodes/938a5143-9a96-434d-90df-1387026d6ce7.mp3?rss_browser=BAhJIiVweXRob246cHMyLXNlbnRpbWVudC10cmFja2VyOjEuMQY6BkVU--b46a56ef68b377a2b4e24e9de961ef09a17517fe",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 20:00 UTC"
+    },
+    {
       "headline": "How to use the Golden Emblem in Path of Exile 2",
       "source": "Polygon.com",
       "source_type": "news",
@@ -1826,19 +1954,19 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming RTX Red Rock, Sub Rebellion, Sky Odyssey and 3 more",
+      "headline": "Thread on /vr/ naming Sub Rebellion, Sky Odyssey, Grand Theft Auto: Vice City and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "RTX Red Rock",
+      "matched_game": "Sub Rebellion",
       "matched_games": [
-        "RTX Red Rock",
         "Sub Rebellion",
         "Sky Odyssey",
         "Grand Theft Auto: Vice City",
         "State of Emergency",
-        "Alter Echo"
+        "Alter Echo",
+        "RTX Red Rock"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2107,6 +2235,23 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-16 19:28 UTC"
+    },
+    {
+      "headline": "The Game Awards Almost Canceled Star Wars KOTOR Reveal - Kinda Funny Games Daily 12.16.26",
+      "source": "Podcast: Kinda Funny Games Daily: Video Games News Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.megaphone.fm/ROOSTER8838278962",
+      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA7793174010.mp3",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-16 19:24 UTC"
     },
     {
       "headline": "World of Warcraft: Forever detalla las reglas de su modo Extremo",
@@ -4869,6 +5014,25 @@
       "views": 3601
     },
     {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754001649",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 15:38 UTC"
+    },
+    {
       "headline": "Let's Play GTA San Andreas DE (PS4) - Part 19",
       "source": "YouTube: Jimbo Gaming PlayStation 2 ",
       "source_type": "youtube",
@@ -6878,6 +7042,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 12:03 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/753992842",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 12:02 UTC"
     },
     {
       "headline": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
@@ -146343,166 +146526,6 @@
       "sentiment": 35,
       "hype": 0,
       "timestamp": "2026-12-03 01:06 UTC"
-    },
-    {
-      "headline": "Mitsubishi Lancer Evo VI GSR (CP9A) From Kaido Racer #ps2 #shorts",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/shorts/2phonKnGvsg",
-      "matched_game": "Kaido Racer",
-      "matched_games": [
-        "Kaido Racer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:00 UTC",
-      "views": 1667
-    },
-    {
-      "headline": "She tryna ignore it 😭",
-      "source": "YouTube: Smosh Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCJ2ZDzMRgSrxmwphstrm8Ww",
-      "link": "https://www.youtube.com/shorts/_D8NxL1kBg0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:00 UTC",
-      "views": 372136
-    },
-    {
-      "headline": "GTA 6 Had a Profound Impact on Other AAA PS5 Games",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:00 UTC"
-    },
-    {
-      "headline": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:59 UTC"
-    },
-    {
-      "headline": "Hela: of Mice & Magic Review",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=xAn911X-X-0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:55 UTC",
-      "views": 72500
-    },
-    {
-      "headline": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:55 UTC"
-    },
-    {
-      "headline": "MINECRAFT DUNGEONS II | The Humblers Awaken – Launch Trailer",
-      "source": "YouTube: XBOX",
-      "source_type": "youtube",
-      "feed": "youtube:UCjBp_7RuDBUYbd1LegWEJ8g",
-      "link": "https://www.youtube.com/watch?v=608NQ0hHv4I",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:50 UTC",
-      "views": 23592
-    },
-    {
-      "headline": "Dogs in GTA 6 will be very sad (and even howl) if you take out their owners. #gta6 #dogs #dog #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/T8yEbQddZ_w",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:43 UTC",
-      "views": 19769
-    },
-    {
-      "headline": "Rayman Legends Retold - Review",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/rayman-legends-retold/115557/rayman-legends-retold-review",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 00:32 UTC"
     }
   ]
 }
