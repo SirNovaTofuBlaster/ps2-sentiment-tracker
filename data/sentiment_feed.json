@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 23:12:57 UTC",
+  "last_updated": "2026-12-17 23:24:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -158,6 +158,25 @@
       "match_score": 100,
       "match_method": "fuzzy",
       "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 22:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754089858",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": null,
@@ -409,6 +428,25 @@
       "hype": 0,
       "timestamp": "2026-12-17 22:05 UTC",
       "views": 2954
+    },
+    {
+      "headline": "Thread on /v/ naming Tomb Raider: Legend",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754086727",
+      "matched_game": "Tomb Raider: Legend",
+      "matched_games": [
+        "Tomb Raider: Legend"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 22:02 UTC"
     },
     {
       "headline": "Dispatch dev announces Switch 2 and Switch versions going fully uncensored after Nintendo reaches out",
@@ -1077,16 +1115,17 @@
       "timestamp": "2026-12-17 20:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Resident Evil 4 and Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Metal Gear Solid 3: Snake Eater, Resident Evil 4 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754080358",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "Metal Gear Solid 3: Snake Eater",
         "Resident Evil 4",
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Zone of the Enders"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -3786,17 +3825,18 @@
       "views": 13488
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Half-Life and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754067838",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -144060,77 +144100,6 @@
       "hype": 0,
       "timestamp": "2026-12-03 23:25 UTC",
       "views": 447942
-    },
-    {
-      "headline": "Kirby and the World Beyond - Official Nintendo Switch 2 Pre-Order Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=80uUTcqJNak",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 23:23 UTC",
-      "views": 35141
-    },
-    {
-      "headline": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-03 23:18 UTC"
-    },
-    {
-      "headline": "Guns of Eschaton - Pre-Launch Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=G-bGLHo3BGE",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 23:15 UTC",
-      "views": 59498
-    },
-    {
-      "headline": "Holstin - Official Gameplay Release Window Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=uDrEzP0W4uM",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 23:15 UTC",
-      "views": 33331
     }
   ]
 }
