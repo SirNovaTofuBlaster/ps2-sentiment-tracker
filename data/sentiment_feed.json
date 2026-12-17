@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 07:58:43 UTC",
+  "last_updated": "2026-12-17 08:12:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -607,18 +607,19 @@
       "views": 272
     },
     {
-      "headline": "Thread on /v/ naming Shadow of the Colossus and Half-Life",
+      "headline": "Thread on /v/ naming ICO, Shadow of the Colossus and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754036521",
-      "matched_game": "Shadow of the Colossus",
+      "matched_game": "ICO",
       "matched_games": [
+        "ICO",
         "Shadow of the Colossus",
         "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146472,63 +146473,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-03 08:17 UTC"
-    },
-    {
-      "headline": "Las mejores ofertas de Nintendo Switch y Switch 2 en la eShop de esta semana (03/12/2026)",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026337007/las-mejores-ofertas-de-nintendo-switch-y-switch-2-en-la-eshop-de-esta-semana-03122026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 08:05 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4, Grand Theft Auto: San Andreas, Final Fantasy X and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752991361",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4",
-        "Grand Theft Auto: San Andreas",
-        "Final Fantasy X",
-        "Okami",
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 08:05 UTC"
-    },
-    {
-      "headline": "¿Qué opina la prensa de Dawn of War IV? Esta es la nota en Metacritic del nuevo Warhammer 40K comparada con la saga",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026337006/que-opina-la-prensa-de-dawn-of-war-iv-esta-es-la-nota-en-metacritic-del-nuevo-warhammer-40k-comparada-con-la-saga/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 08:01 UTC"
     }
   ]
 }
