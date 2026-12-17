@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 11:07:56 UTC",
+  "last_updated": "2026-12-17 11:35:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -644,16 +644,16 @@
       "timestamp": "2026-12-17 08:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Metal Gear Solid 3: Snake Eater, Final Fantasy XII and 8 more",
+      "headline": "Thread on /v/ naming Okami, Final Fantasy XII, Devil May Cry 3: Dante's Awakening and 8 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754048687",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "Okami",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
-        "Metal Gear Solid 3: Snake Eater",
+        "Okami",
         "Final Fantasy XII",
+        "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
         "Destroy All Humans!",
         "Viewtiful Joe 2",
@@ -661,10 +661,10 @@
         "The Suffering",
         "God of War",
         "Burnout 3",
-        "Okami"
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1459,18 +1459,20 @@
       "timestamp": "2026-12-17 03:59 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grim Grimoire, Shadow of Destiny, Ephemeral Fantasia and 2 more",
+      "headline": "Thread on /v/ naming Way of the Samurai, Shadow of Destiny, Ephemeral Fantasia and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754039407",
-      "matched_game": "Grim Grimoire",
+      "matched_game": "Way of the Samurai",
       "matched_games": [
-        "Grim Grimoire",
+        "Way of the Samurai",
         "Shadow of Destiny",
         "Ephemeral Fantasia",
         "Enter the Matrix",
-        "Max Payne"
+        "Max Payne",
+        "Grim Grimoire",
+        "Viewtiful Joe"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4634,18 +4636,20 @@
       "timestamp": "2026-12-16 19:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Final Fantasy X, Grand Theft Auto: San Andreas, Kingdom Hearts and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754012552",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
+        "Grand Theft Auto: San Andreas",
         "Kingdom Hearts",
-        "Grand Theft Auto: San Andreas"
+        "The Sims"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4670,6 +4674,25 @@
       "hype": 0,
       "timestamp": "2026-12-16 19:01 UTC",
       "views": 9276
+    },
+    {
+      "headline": "Thread on /v/ naming Ar Tonelico",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754012470",
+      "matched_game": "Ar Tonelico",
+      "matched_games": [
+        "Ar Tonelico"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-16 19:01 UTC"
     },
     {
       "headline": "One Video Game Console Actually Got A Price Cut In 2026",
@@ -7302,20 +7325,20 @@
       "timestamp": "2026-12-16 15:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts, Blade 2, Monster Hunter and 4 more",
+      "headline": "Thread on /v/ naming Tales of the Abyss, Blade 2, Monster Hunter and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754001430",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Tales of the Abyss",
       "matched_games": [
-        "Kingdom Hearts",
+        "Tales of the Abyss",
         "Blade 2",
         "Monster Hunter",
-        "Tales of the Abyss",
         "Devil May Cry",
         "Metal Gear Solid 2",
-        "Crazy Taxi"
+        "Crazy Taxi",
+        "Kingdom Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -36632,7 +36655,7 @@
       "timestamp": "2026-12-13 13:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Kingdom Hearts, Kingdom Hearts II, Ghost Rider and 2 more",
+      "headline": "Thread on /vg/ naming Kingdom Hearts, Kingdom Hearts II, Ghost Rider and 3 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -36643,7 +36666,8 @@
         "Kingdom Hearts II",
         "Ghost Rider",
         "Metal Gear Solid 2: Sons of Liberty",
-        "Monsters Inc."
+        "Monsters Inc.",
+        "Peter Pan"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146401,127 +146425,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-03 11:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752997790",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:33 UTC"
-    },
-    {
-      "headline": "Why Even Nintendo Is Releasing Games On Game Key Cards",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": true,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:30 UTC"
-    },
-    {
-      "headline": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:27 UTC"
-    },
-    {
-      "headline": "Nintendo analizaría 'caso por caso' sus juegos para utilizar el formato de tarjeta llave, según un rumor",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026337018/nintendo-analizaria-caso-por-caso-sus-juegos-para-utilizar-el-formato-de-tarjeta-llave-segun-un-rumor/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:22 UTC"
-    },
-    {
-      "headline": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:14 UTC"
-    },
-    {
-      "headline": "How to complete the Thank You, Next challenge in BitLife",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/how-to-complete-the-thank-you-next-challenge-in-bitlife/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:12 UTC"
-    },
-    {
-      "headline": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55155721",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 11:12 UTC"
     }
   ]
 }
