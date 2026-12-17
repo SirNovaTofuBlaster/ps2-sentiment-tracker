@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 05:54:54 UTC",
+  "last_updated": "2026-12-17 06:04:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -36,6 +36,25 @@
       "hype": 0,
       "timestamp": "2026-12-17 05:15 UTC",
       "views": 727
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754042776",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 05:15 UTC"
     },
     {
       "headline": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
@@ -144,15 +163,17 @@
       "timestamp": "2026-12-17 03:59 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Ephemeral Fantasia and Shadow of Destiny",
+      "headline": "Thread on /v/ naming Enter the Matrix, Max Payne, Shadow of Destiny and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754039407",
-      "matched_game": "Ephemeral Fantasia",
+      "matched_game": "Enter the Matrix",
       "matched_games": [
-        "Ephemeral Fantasia",
-        "Shadow of Destiny"
+        "Enter the Matrix",
+        "Max Payne",
+        "Shadow of Destiny",
+        "Ephemeral Fantasia"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146312,25 +146333,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-03 06:22 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Pro Evolution Soccer",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589822762",
-      "matched_game": "Pro Evolution Soccer",
-      "matched_games": [
-        "Pro Evolution Soccer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 05:55 UTC"
     }
   ]
 }
