@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 13:17:37 UTC",
+  "last_updated": "2026-12-17 13:31:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -69,6 +69,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 12:53 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Sniper Elite",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754057387",
+      "matched_game": "Sniper Elite",
+      "matched_games": [
+        "Sniper Elite"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 12:51 UTC"
     },
     {
       "headline": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running",
@@ -1321,19 +1340,21 @@
       "timestamp": "2026-12-17 10:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Ape Escape 2, Silent Hill 3 and Silent Hill 4: The Room",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Silent Hill 2, Ape Escape 2 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754052361",
-      "matched_game": "Ape Escape 2",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Silent Hill 2",
         "Ape Escape 2",
         "Silent Hill 3",
         "Silent Hill 4: The Room"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2616,6 +2637,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 04:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Second Sight",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754040732",
+      "matched_game": "Second Sight",
+      "matched_games": [
+        "Second Sight"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 04:15 UTC"
     },
     {
       "headline": "Thread on /v/ naming The Sopranos",
@@ -146795,74 +146835,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-03 13:40 UTC"
-    },
-    {
-      "headline": "First Professor Layton and the New World of Steam Review Is Now Live",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:30 UTC"
-    },
-    {
-      "headline": "Video: Monster Hunter Wilds Nintendo Switch 2 vs. PS5 graphics comparison",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/video-monster-hunter-wilds-nintendo-switch-2-vs-ps5-graphics-comparison/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:27 UTC"
-    },
-    {
-      "headline": "Modders levam Frame Generation a GTA 6 na PS5 com opções até 120 FPS",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/modders-levam-frame-generation-a-gta-6-na-ps5-com-opcoes-ate-120-fps",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:23 UTC"
-    },
-    {
-      "headline": "Day 868 of posting a Daily Screenshots from the games I've been playing",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55159904",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:19 UTC"
     }
   ]
 }
