@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 01:06:44 UTC",
+  "last_updated": "2026-12-17 01:16:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1811,20 +1811,21 @@
       "timestamp": "2026-12-16 20:18 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Pimp My Ride, Grand Theft Auto: San Andreas, Half-Life and 1 more",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas, Half-Life and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754016884",
-      "matched_game": "Pimp My Ride",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
-        "Pimp My Ride",
+        "Grand Theft Auto III",
         "Grand Theft Auto: San Andreas",
         "Half-Life",
-        "The Italian Job"
+        "The Italian Job",
+        "Pimp My Ride"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2044,22 +2045,23 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Sub Rebellion, Sky Odyssey, Grand Theft Auto: Vice City and 3 more",
+      "headline": "Thread on /vr/ naming Grand Theft Auto: Vice City, Rayman Revolution, State of Emergency and 4 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "Sub Rebellion",
+      "matched_game": "Grand Theft Auto: Vice City",
       "matched_games": [
-        "Sub Rebellion",
-        "Sky Odyssey",
         "Grand Theft Auto: Vice City",
+        "Rayman Revolution",
         "State of Emergency",
         "Alter Echo",
-        "RTX Red Rock"
+        "RTX Red Rock",
+        "Sub Rebellion",
+        "Sky Odyssey"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -146561,61 +146563,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-03 01:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Total Overdose",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752974760",
-      "matched_game": "Total Overdose",
-      "matched_games": [
-        "Total Overdose"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:15 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752974640",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:13 UTC"
-    },
-    {
-      "headline": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 35,
-      "hype": 0,
-      "timestamp": "2026-12-03 01:06 UTC"
     }
   ]
 }
