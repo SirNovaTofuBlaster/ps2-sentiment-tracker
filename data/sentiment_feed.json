@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 18:34:43 UTC",
+  "last_updated": "2026-12-17 18:48:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,45 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 19:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Peter Pan",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754074746",
+      "matched_game": "Peter Pan",
+      "matched_games": [
+        "Peter Pan"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 18:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754073197",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X",
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 18:19 UTC"
     },
     {
       "headline": "Thread on /v/ naming Monster Hunter",
@@ -146813,78 +146852,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-03 18:52 UTC"
-    },
-    {
-      "headline": "Here Are the 8 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/here-are-the-8-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 18:45 UTC"
-    },
-    {
-      "headline": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
-      "matched_game": "Grand Theft Auto: Vice City",
-      "matched_games": [
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-03 18:44 UTC"
-    },
-    {
-      "headline": "PickMos - Official Gameplay Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=FNNfI3lKtB8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 18:37 UTC",
-      "views": 2828
-    },
-    {
-      "headline": "Should these handhelds be getting bigger?",
-      "source": "YouTube: WULFF DEN",
-      "source_type": "youtube",
-      "feed": "youtube:UCr613nJgA50o8DUUT00qHvw",
-      "link": "https://www.youtube.com/watch?v=--FGw-Wsc8A",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 18:36 UTC",
-      "views": 137983
     }
   ]
 }
