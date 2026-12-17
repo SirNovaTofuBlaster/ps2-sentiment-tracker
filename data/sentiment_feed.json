@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-17 13:45:38 UTC",
+  "last_updated": "2026-12-17 13:59:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Guitar Hero and Rock Band",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754059779",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero",
+        "Rock Band"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 13:50 UTC"
+    },
     {
       "headline": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
       "source": "Rock Paper Shotgun Latest Articles Feed",
@@ -1084,18 +1104,20 @@
       "timestamp": "2026-12-17 11:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex and Max Payne",
+      "headline": "Thread on /v/ naming The Matrix: Path of Neo, Enter the Matrix, Deus Ex and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754054651",
-      "matched_game": "Deus Ex",
+      "matched_game": "The Matrix: Path of Neo",
       "matched_games": [
+        "The Matrix: Path of Neo",
+        "Enter the Matrix",
         "Deus Ex",
         "Max Payne"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2987,18 +3009,18 @@
       "timestamp": "2026-12-17 04:14 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754040593",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Kingdom Hearts",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5806,13 +5828,16 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming State of Emergency, Alter Echo, RTX Red Rock and 5 more",
+      "headline": "Thread on /vr/ naming Seek and Destroy, Choro Q, Road Trip Adventure and 8 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "State of Emergency",
+      "matched_game": "Seek and Destroy",
       "matched_games": [
+        "Seek and Destroy",
+        "Choro Q",
+        "Road Trip Adventure",
         "State of Emergency",
         "Alter Echo",
         "RTX Red Rock",
@@ -5823,7 +5848,7 @@
         "Stretch Panic"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -147038,113 +147063,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-03 14:00 UTC"
-    },
-    {
-      "headline": "Sea of Solitude: The Director’s Cut coming to PS5, Xbox Series, and PC in spring 2027",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:58 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming ICO",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753003519",
-      "matched_game": "ICO",
-      "matched_games": [
-        "ICO"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:57 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Peter Pan",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753003441",
-      "matched_game": "Peter Pan",
-      "matched_games": [
-        "Peter Pan"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:55 UTC"
-    },
-    {
-      "headline": "MindsEye Madness Continues as Controversial Mission Is Silently Removed from the Game",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:45 UTC"
-    },
-    {
-      "headline": "Impressions: Xenoblade Chronicles 3 Gets A Stellar Upgrade On Switch 2, But Heroes' Vault Lets It Down",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/previews/impressions-xenoblade-chronicles-3-gets-a-stellar-upgrade-on-switch-2-but-heroes-vault-lets-it-down",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:45 UTC"
-    },
-    {
-      "headline": "Forza Horizon Recomp Out NOW! Back Online Too",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=USiVNPWfH0Y",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 13:45 UTC",
-      "views": 12096
     }
   ]
 }
