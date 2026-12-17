@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 09:53:40 UTC",
+  "last_updated": "2026-12-17 10:07:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 09:36 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming SSX 3, The Sims and NBA Street",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754050930",
+      "matched_game": "SSX 3",
+      "matched_games": [
+        "SSX 3",
+        "The Sims",
+        "NBA Street"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 09:33 UTC"
     },
     {
       "headline": "Português Bobo and the Chest of Nightmares recebe atualização",
@@ -1681,6 +1702,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 00:33 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754030315",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 00:25 UTC"
     },
     {
       "headline": "GTA 6: Try These No-Kill, Totally Gross Robberies",
@@ -3731,21 +3771,21 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Rayman Revolution, Stretch Panic, Sub Rebellion and 5 more",
+      "headline": "Thread on /vr/ naming Stretch Panic, Sub Rebellion, Sky Odyssey and 5 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "Rayman Revolution",
+      "matched_game": "Stretch Panic",
       "matched_games": [
-        "Rayman Revolution",
         "Stretch Panic",
         "Sub Rebellion",
         "Sky Odyssey",
         "State of Emergency",
         "Alter Echo",
         "RTX Red Rock",
-        "Grand Theft Auto: Vice City"
+        "Grand Theft Auto: Vice City",
+        "Rayman Revolution"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -146454,59 +146494,6 @@
       "hype": 0,
       "timestamp": "2026-12-03 10:08 UTC",
       "views": 5771
-    },
-    {
-      "headline": "PlayStation Partner Awards 2026 Japan Asia winners announced",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-03 10:05 UTC"
-    },
-    {
-      "headline": "Over 30 Years Later, A Fan Translation Of The PC-FX Launch Title 'Team Innocent' Has Just Hit Version 1.0",
-      "source": "Time Extension",
-      "source_type": "news",
-      "feed": "https://www.timeextension.com/feed",
-      "link": "https://www.timeextension.com/news/2026/12/over-30-years-later-a-fan-translation-of-the-pc-fx-launch-title-team-innocent-has-just-hit-version-1-0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-03 10:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Heroes of Might and Magic",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/752994873",
-      "matched_game": "Heroes of Might and Magic",
-      "matched_games": [
-        "Heroes of Might and Magic"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-03 09:57 UTC"
     }
   ]
 }
