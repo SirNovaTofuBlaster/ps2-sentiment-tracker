@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 14:05:52 UTC",
+  "last_updated": "2026-12-18 14:33:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -73,17 +73,18 @@
       "timestamp": "2026-12-18 14:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Getaway: Black Monday",
+      "headline": "Thread on /v/ naming God Hand and The Getaway: Black Monday",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754124631",
-      "matched_game": "The Getaway: Black Monday",
+      "matched_game": "God Hand",
       "matched_games": [
+        "God Hand",
         "The Getaway: Black Monday"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -154,6 +155,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 13:38 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Need for Speed Underground",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754124328",
+      "matched_game": "Need for Speed Underground",
+      "matched_games": [
+        "Need for Speed Underground"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142965,92 +142985,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-04 14:35 UTC"
-    },
-    {
-      "headline": "Rayman Legends Retold interview: Ubisoft explains pricing, Rayman Origins remaster, lack of online co-op, more",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/rayman-legends-retold-interview-price-point-rayman-origins-remaster-online-co-op/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-04 14:30 UTC"
-    },
-    {
-      "headline": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-04 14:21 UTC"
-    },
-    {
-      "headline": "Monster Hunter Wilds - Official Nintendo Switch 2 Launch Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=ALzPwvhdFJU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 14:17 UTC",
-      "views": 7988
-    },
-    {
-      "headline": "More Than 9,000 New Steam Releases Couldn’t Find 10 Concurrent Players Last Month",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 14:14 UTC"
-    },
-    {
-      "headline": "Dressmaker review",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/dressmaker-review",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 14:12 UTC"
     }
   ]
 }
