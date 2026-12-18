@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 22:45:39 UTC",
+  "last_updated": "2026-12-18 22:58:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -878,15 +878,15 @@
       "views": 1404
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Grand Theft Auto: Vice City, ICO and 2 more",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City, Deus Ex, ICO and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754144953",
-      "matched_game": "Deus Ex",
+      "matched_game": "Grand Theft Auto: Vice City",
       "matched_games": [
-        "Deus Ex",
         "Grand Theft Auto: Vice City",
+        "Deus Ex",
         "ICO",
         "Haunting Ground",
         "Kingdom Hearts"
@@ -31928,17 +31928,18 @@
       "timestamp": "2026-12-15 19:34 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Kingdom Hearts",
+      "headline": "Thread on /vr/ naming Final Fantasy X and Kingdom Hearts",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12986995",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
         "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142669,25 +142670,6 @@
       "hype": 0,
       "timestamp": "2026-12-04 23:00 UTC",
       "views": 2063
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753102770",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 22:45 UTC"
     }
   ]
 }
