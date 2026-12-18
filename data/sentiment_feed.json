@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 19:34:51 UTC",
+  "last_updated": "2026-12-18 19:48:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -232,6 +232,25 @@
       "hype": 0,
       "timestamp": "2026-12-18 19:00 UTC",
       "views": 39
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754141363",
+      "matched_game": "The Sims 2",
+      "matched_games": [
+        "The Sims 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 18:58 UTC"
     },
     {
       "headline": "Thread on /vg/ naming Pro Evolution Soccer",
@@ -1022,7 +1041,7 @@
         "Haunting Ground"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142919,44 +142938,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 19:50 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753092058",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 19:41 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Pro Evolution Soccer",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/589994670",
-      "matched_game": "Pro Evolution Soccer",
-      "matched_games": [
-        "Pro Evolution Soccer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 19:35 UTC"
     }
   ]
 }
