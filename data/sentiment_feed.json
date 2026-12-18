@@ -1,7 +1,33 @@
 {
-  "last_updated": "2026-12-18 01:19:40 UTC",
+  "last_updated": "2026-12-18 01:33:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Deus Ex, Grand Theft Auto: San Andreas, Grand Theft Auto: Vice City and 5 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754097625",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto: Vice City",
+        "Grand Theft Auto III",
+        "Devil May Cry 3",
+        "Resident Evil 4",
+        "Devil May Cry",
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 01:22 UTC"
+    },
     {
       "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
       "source": "Push Square",
@@ -473,7 +499,7 @@
       "timestamp": "2026-12-17 23:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: Vice City and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -481,8 +507,8 @@
       "matched_game": "Grand Theft Auto III",
       "matched_games": [
         "Grand Theft Auto III",
-        "Grand Theft Auto: Vice City",
-        "Grand Theft Auto: San Andreas"
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto: Vice City"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -4894,6 +4920,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 16:22 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4 and Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754066962",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4",
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 16:21 UTC"
     },
     {
       "headline": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
@@ -143819,25 +143865,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-04 01:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Silent Hill 4: The Room",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753044145",
-      "matched_game": "Silent Hill 4: The Room",
-      "matched_games": [
-        "Silent Hill 4: The Room"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 01:29 UTC"
     }
   ]
 }
