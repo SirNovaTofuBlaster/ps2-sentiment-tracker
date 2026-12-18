@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 18:11:25 UTC",
+  "last_updated": "2026-12-18 18:24:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -364,6 +364,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-18 17:25 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Romancing SaGa",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754135887",
+      "matched_game": "Romancing SaGa",
+      "matched_games": [
+        "Romancing SaGa"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 17:25 UTC"
     },
@@ -2463,6 +2482,25 @@
       "timestamp": "2026-12-18 14:26 UTC"
     },
     {
+      "headline": "Thread on /v/ naming WALL-E",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754126215",
+      "matched_game": "WALL-E",
+      "matched_games": [
+        "WALL-E"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 14:23 UTC"
+    },
+    {
       "headline": "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
       "source": "Kotaku",
       "source_type": "news",
@@ -3310,16 +3348,18 @@
       "views": 1410
     },
     {
-      "headline": "Thread on /v/ naming Odin Sphere, Romancing SaGa and Deus Ex",
+      "headline": "Thread on /v/ naming Dynasty Warriors 3, Romancing SaGa, Deus Ex and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754122702",
-      "matched_game": "Odin Sphere",
+      "matched_game": "Dynasty Warriors 3",
       "matched_games": [
-        "Odin Sphere",
+        "Dynasty Warriors 3",
         "Romancing SaGa",
-        "Deus Ex"
+        "Deus Ex",
+        "Odin Sphere",
+        "Indigo Prophecy"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -5423,15 +5463,19 @@
       "timestamp": "2026-12-18 05:49 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII and Final Fantasy X",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Final Fantasy XII, Final Fantasy X and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754108593",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "Final Fantasy XII",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Prince of Persia: The Sands of Time",
+        "Red Faction 2",
+        "Red Faction"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -6396,7 +6440,7 @@
       "timestamp": "2026-12-18 01:00 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Devil May Cry, God of War, Castlevania: Lament of Innocence and 1 more",
+      "headline": "Thread on /vr/ naming Devil May Cry, God of War, Genji and 2 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -6405,8 +6449,9 @@
       "matched_games": [
         "Devil May Cry",
         "God of War",
-        "Castlevania: Lament of Innocence",
-        "Contra: Shattered Soldier"
+        "Genji",
+        "Contra: Shattered Soldier",
+        "Castlevania: Lament of Innocence"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -19658,13 +19703,15 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming State of Emergency, Alter Echo, RTX Red Rock and 8 more",
+      "headline": "Thread on /vr/ naming Gregory Horror Show, Graffiti Kingdom, State of Emergency and 10 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "State of Emergency",
+      "matched_game": "Gregory Horror Show",
       "matched_games": [
+        "Gregory Horror Show",
+        "Graffiti Kingdom",
         "State of Emergency",
         "Alter Echo",
         "RTX Red Rock",
@@ -19678,7 +19725,7 @@
         "Road Trip Adventure"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142823,79 +142870,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 18:30 UTC"
-    },
-    {
-      "headline": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne and Area 51",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753087531",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne",
-        "Area 51"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:23 UTC"
-    },
-    {
-      "headline": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — 2 Years of the Zone Trailer",
-      "source": "YouTube: XBOX",
-      "source_type": "youtube",
-      "feed": "youtube:UCjBp_7RuDBUYbd1LegWEJ8g",
-      "link": "https://www.youtube.com/watch?v=ia7wpsimWgU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:18 UTC",
-      "views": 32734
-    },
-    {
-      "headline": "pet plato 💯",
-      "source": "YouTube: Official ATLUS West",
-      "source_type": "youtube",
-      "feed": "youtube:UC7hgDFSPvJVIUx_b8i1cILA",
-      "link": "https://www.youtube.com/shorts/4dEE2MLUFnM",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:15 UTC",
-      "views": 12660
     }
   ]
 }
