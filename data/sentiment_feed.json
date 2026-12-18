@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 07:23:40 UTC",
+  "last_updated": "2026-12-18 07:51:20 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -88,6 +88,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-18 06:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754109298",
+      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_games": [
+        "Jak and Daxter: The Precursor Legacy"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 06:10 UTC"
     },
     {
       "headline": "Injustice 3 \"First Broadcast\" Teased For January 2027",
@@ -503,6 +522,25 @@
       "hype": 0,
       "timestamp": "2026-12-18 02:52 UTC",
       "views": 9551
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754101450",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 02:43 UTC"
     },
     {
       "headline": "Thread on /v/ naming Yakuza and Yakuza 2",
@@ -1168,7 +1206,7 @@
       "views": 377
     },
     {
-      "headline": "Thread on /v/ naming Seek and Destroy and Dead to Rights",
+      "headline": "Thread on /v/ naming Seek and Destroy, Dead to Rights and Guitar Hero",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1176,7 +1214,8 @@
       "matched_game": "Seek and Destroy",
       "matched_games": [
         "Seek and Destroy",
-        "Dead to Rights"
+        "Dead to Rights",
+        "Guitar Hero"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3792,18 +3831,19 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Unreal Tournament, Deus Ex, Metal Gear Solid 2 and 2 more",
+      "headline": "Thread on /v/ naming Devil May Cry, Deus Ex, Metal Gear Solid 2 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754074617",
-      "matched_game": "Unreal Tournament",
+      "matched_game": "Devil May Cry",
       "matched_games": [
-        "Unreal Tournament",
+        "Devil May Cry",
         "Deus Ex",
         "Metal Gear Solid 2",
         "Resident Evil 4",
-        "Shadow the Hedgehog"
+        "Shadow the Hedgehog",
+        "Unreal Tournament"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -143398,44 +143438,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-04 07:56 UTC"
-    },
-    {
-      "headline": "Skydance prepara hasta 8000 despidos tras comprar Warner Bros. y ya habría cancelado varios videojuegos",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026338006/skydance-prepara-hasta-8000-despidos-tras-comprar-warner-bros-y-ya-habria-cancelado-varios-videojuegos/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 07:41 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Okami and Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753059268",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Okami",
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 07:37 UTC"
     }
   ]
 }
