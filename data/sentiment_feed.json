@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 18:36:39 UTC",
+  "last_updated": "2026-12-18 18:39:19 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -156,14 +156,15 @@
       "timestamp": "2026-12-18 18:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 3: Snake Eater",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754138101",
       "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -454,6 +455,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-18 17:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Guitar Hero",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754137123",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 17:48 UTC"
     },
     {
       "headline": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
@@ -6756,7 +6776,7 @@
       "timestamp": "2026-12-18 01:00 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Devil May Cry, God of War, Genji and 2 more",
+      "headline": "Thread on /vr/ naming Devil May Cry, God of War, Genji and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -6766,6 +6786,7 @@
         "Devil May Cry",
         "God of War",
         "Genji",
+        "Zone of the Enders",
         "Contra: Shattered Soldier",
         "Castlevania: Lament of Innocence"
       ],
@@ -20019,7 +20040,7 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Gregory Horror Show, Graffiti Kingdom, State of Emergency and 10 more",
+      "headline": "Thread on /vr/ naming Gregory Horror Show, Graffiti Kingdom, Way of the Samurai 2 and 12 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -20028,6 +20049,8 @@
       "matched_games": [
         "Gregory Horror Show",
         "Graffiti Kingdom",
+        "Way of the Samurai 2",
+        "Eternal Poison",
         "State of Emergency",
         "Alter Echo",
         "RTX Red Rock",
@@ -143050,40 +143073,6 @@
       "hype": 0,
       "timestamp": "2026-12-04 18:39 UTC",
       "views": 47657
-    },
-    {
-      "headline": "Crítica de ‘Behemoth! Una vida. En piezas’: Pedro Pascal entrega la actuación más arriesgada de su carrera",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/behemoth-2026/115592/critica-behemoth-una-vida-en-piezas-tony-gilroy-pedro-pascal",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:38 UTC"
-    },
-    {
-      "headline": "[Ahoy] Dragunov.",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55213689",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 18:36 UTC"
     }
   ]
 }
