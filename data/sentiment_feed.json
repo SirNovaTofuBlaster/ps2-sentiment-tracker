@@ -1,7 +1,28 @@
 {
-  "last_updated": "2026-12-18 09:02:42 UTC",
+  "last_updated": "2026-12-18 09:16:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Half-Life, Final Fantasy X and God of War II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754114012",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life",
+        "Final Fantasy X",
+        "God of War II"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 08:42 UTC"
+    },
     {
       "headline": "Thread on /vg/ naming LEGO Batman",
       "source": "4chan /vg/",
@@ -4158,13 +4179,14 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Metal Gear Solid 2, Resident Evil 4 and 3 more",
+      "headline": "Thread on /v/ naming Star Wars Battlefront II, Deus Ex, Metal Gear Solid 2 and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754074617",
-      "matched_game": "Deus Ex",
+      "matched_game": "Star Wars Battlefront II",
       "matched_games": [
+        "Star Wars Battlefront II",
         "Deus Ex",
         "Metal Gear Solid 2",
         "Resident Evil 4",
@@ -4173,7 +4195,7 @@
         "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -143328,59 +143350,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-04 09:27 UTC"
-    },
-    {
-      "headline": "Anunciados los ganadores de los PlayStation Partner Awards 2026 Japan Asia",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026338013/anunciados-los-ganadores-de-los-playstation-partner-awards-2026-japan-asia/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 09:13 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753062245",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-04 09:08 UTC"
-    },
-    {
-      "headline": "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/peanuts-first-comic-strip-76th-anniversary-retrospective/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-04 09:04 UTC"
     }
   ]
 }
