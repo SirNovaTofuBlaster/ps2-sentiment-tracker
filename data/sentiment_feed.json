@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 04:06:57 UTC",
+  "last_updated": "2026-12-19 04:16:57 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -157,14 +157,16 @@
       "timestamp": "2026-12-19 02:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3",
+      "headline": "Thread on /v/ naming Devil May Cry 3, Resident Evil 4 and Sonic Riders",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754164804",
       "matched_game": "Devil May Cry 3",
       "matched_games": [
-        "Devil May Cry 3"
+        "Devil May Cry 3",
+        "Resident Evil 4",
+        "Sonic Riders"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1254,6 +1256,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-18 22:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754152013",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 22:00 UTC"
     },
