@@ -1,7 +1,28 @@
 {
-  "last_updated": "2026-12-19 12:14:49 UTC",
+  "last_updated": "2026-12-19 12:42:34 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X, Final Fantasy X-2 and Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754184006",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X",
+        "Final Fantasy X-2",
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 12:25 UTC"
+    },
     {
       "headline": "An Outlast movie is once again in the works",
       "source": "Eurogamer.net Latest Articles Feed",
@@ -103,6 +124,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-19 12:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754183050",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 11:57 UTC"
     },
     {
       "headline": "Alivio para los fans de Star Wars: el director del remake de KOTOR asegura que la historia será fiel al original",
@@ -538,18 +578,20 @@
       "timestamp": "2026-12-19 10:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sonic Heroes and Spyro: Enter the Dragonfly",
+      "headline": "Thread on /v/ naming Kingdom Hearts II, Dawn of Mana, Spyro: Enter the Dragonfly and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754180448",
-      "matched_game": "Sonic Heroes",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "Sonic Heroes",
-        "Spyro: Enter the Dragonfly"
+        "Kingdom Hearts II",
+        "Dawn of Mana",
+        "Spyro: Enter the Dragonfly",
+        "Sonic Heroes"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -659,6 +701,26 @@
       "hype": 0,
       "timestamp": "2026-12-19 10:00 UTC",
       "views": 571
+    },
+    {
+      "headline": "Thread on /v/ naming Heroes of Might and Magic and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754179156",
+      "matched_game": "Heroes of Might and Magic",
+      "matched_games": [
+        "Heroes of Might and Magic",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 09:50 UTC"
     },
     {
       "headline": "El sueño de los fans: Fallout Unity rehace el Fallout original en primera persona y con combate en tiempo real",
@@ -907,6 +969,25 @@
       "hype": 0,
       "timestamp": "2026-12-19 08:00 UTC",
       "views": 68
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754176043",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 07:58 UTC"
     },
     {
       "headline": "Thread on /v/ naming Sonic Riders",
@@ -14294,7 +14375,7 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Deus Ex, Metal Gear Solid 2 and 18 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Spider-Man 2, Deus Ex and 18 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -14302,6 +14383,7 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "Spider-Man 2",
         "Deus Ex",
         "Metal Gear Solid 2",
         "Shadow the Hedgehog",
@@ -14320,8 +14402,7 @@
         "Okami",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
         "Final Fantasy X",
-        "Tony Hawk's Pro Skater 3",
-        "Spider-Man 2"
+        "Tony Hawk's Pro Skater 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142216,113 +142297,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 12:45 UTC"
-    },
-    {
-      "headline": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 12:39 UTC"
-    },
-    {
-      "headline": "Talos Principle III release date announced",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55241581",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-05 12:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex and Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753138439",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 12:24 UTC"
-    },
-    {
-      "headline": "XBOX 360 💿💿",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/DLKdrO9q7S8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 12:18 UTC",
-      "views": 6954
-    },
-    {
-      "headline": "Stranger Than Heaven Act 3 Minami Story Trailer Released",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/watch?v=Vr-r9qlIZL8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 12:15 UTC",
-      "views": 250
-    },
-    {
-      "headline": "Path of Exile Mobile no está cancelado, pero no lo esperes pronto",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026339011/path-of-exile-mobile-no-esta-cancelado-pero-no-lo-esperes-pronto/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 12:15 UTC"
     }
   ]
 }
