@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-19 10:20:46 UTC",
+  "last_updated": "2026-12-19 10:49:04 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Crazy Taxi",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754180772",
+      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_games": [
+        "Resident Evil Code: Veronica X",
+        "Crazy Taxi"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 10:46 UTC"
+    },
     {
       "headline": "Random Game Saturday: Phantom Gear (Mega Drive)",
       "source": "Time Extension",
@@ -610,14 +630,15 @@
       "timestamp": "2026-12-19 04:29 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4",
+      "headline": "Thread on /vg/ naming Persona 4 and Persona 3 FES",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
       "link": "https://boards.4chan.org/vg/thread/591599696",
       "matched_game": "Persona 4",
       "matched_games": [
-        "Persona 4"
+        "Persona 4",
+        "Persona 3 FES"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -686,18 +707,18 @@
       "timestamp": "2026-12-19 04:27 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Silent Hill 3",
+      "headline": "Thread on /v/ naming Silent Hill 3 and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754169673",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Silent Hill 3"
+        "Silent Hill 3",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -13574,7 +13595,7 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Deus Ex, Metal Gear Solid 2 and 17 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Spider-Man 2, Deus Ex and 18 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -13582,6 +13603,7 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "Spider-Man 2",
         "Deus Ex",
         "Metal Gear Solid 2",
         "Shadow the Hedgehog",
@@ -142013,81 +142035,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-05 10:54 UTC"
-    },
-    {
-      "headline": "Jarro de agua fría para los fans: el regreso de Rayman 2 y 3 es posible, pero no hay nada planeado por ahora",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026339008/jarro-de-agua-fria-para-los-fans-el-regreso-de-rayman-2-y-3-es-posible-pero-no-hay-nada-planeado-por-ahora/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 10:45 UTC"
-    },
-    {
-      "headline": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55238397",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 10:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X, Final Fantasy XI, Spider-Man and 3 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753134584",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Final Fantasy XI",
-        "Spider-Man",
-        "God of War",
-        "Burnout 3: Takedown",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 10:28 UTC"
-    },
-    {
-      "headline": "Best Hugo build in HUNGER",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/best-hugo-build-in-hunger/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-05 10:20 UTC"
     }
   ]
 }
