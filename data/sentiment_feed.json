@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-19 03:35:38 UTC",
+  "last_updated": "2026-12-19 03:48:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754167417",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 03:20 UTC"
+    },
     {
       "headline": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
       "source": "Nintendo Life",
@@ -22878,15 +22897,13 @@
       "timestamp": "2026-12-16 19:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Gregory Horror Show, Graffiti Kingdom, Way of the Samurai 2 and 12 more",
+      "headline": "Thread on /vr/ naming Way of the Samurai 2, Eternal Poison, State of Emergency and 12 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12988780",
-      "matched_game": "Gregory Horror Show",
+      "matched_game": "Way of the Samurai 2",
       "matched_games": [
-        "Gregory Horror Show",
-        "Graffiti Kingdom",
         "Way of the Samurai 2",
         "Eternal Poison",
         "State of Emergency",
@@ -22899,7 +22916,9 @@
         "Stretch Panic",
         "Seek and Destroy",
         "Choro Q",
-        "Road Trip Adventure"
+        "Road Trip Adventure",
+        "Gregory Horror Show",
+        "Graffiti Kingdom"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142154,25 +142173,6 @@
       "hype": 0,
       "timestamp": "2026-12-05 03:50 UTC",
       "views": 115232
-    },
-    {
-      "headline": "Thread on /v/ naming Silent Hill 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753119849",
-      "matched_game": "Silent Hill 2",
-      "matched_games": [
-        "Silent Hill 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 03:41 UTC"
     }
   ]
 }
