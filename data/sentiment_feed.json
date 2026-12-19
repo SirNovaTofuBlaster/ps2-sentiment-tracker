@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 09:22:46 UTC",
+  "last_updated": "2026-12-19 09:50:20 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -597,17 +597,18 @@
       "timestamp": "2026-12-19 04:27 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Silent Hill 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754169673",
-      "matched_game": "Silent Hill 3",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
+        "Grand Theft Auto: San Andreas",
         "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -13446,17 +13447,16 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Tony Hawk's Pro Skater 3, Deus Ex, Metal Gear Solid 2 and 17 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Deus Ex, Metal Gear Solid 2 and 17 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754074617",
-      "matched_game": "Tony Hawk's Pro Skater 3",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Tony Hawk's Pro Skater 3",
+        "Resident Evil 4",
         "Deus Ex",
         "Metal Gear Solid 2",
-        "Resident Evil 4",
         "Shadow the Hedgehog",
         "Unreal Tournament",
         "Devil May Cry",
@@ -13472,7 +13472,8 @@
         "God of War",
         "Okami",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Tony Hawk's Pro Skater 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142175,81 +142176,6 @@
       "hype": 0,
       "timestamp": "2026-12-05 09:50 UTC",
       "views": 17184
-    },
-    {
-      "headline": "El creador de PlayStation avisa del fin de las consolas por los precios altos y la IA: 'No es una situación sana'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026339006/el-creador-de-playstation-avisa-del-fin-de-las-consolas-por-los-precios-altos-y-la-ia-no-es-una-situacion-sana/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 09:45 UTC"
-    },
-    {
-      "headline": "Gran Turismo 7 - December Update 1.73 | PS5, PS4 & PS VR2 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=PmTO4BWAUFA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 09:43 UTC",
-      "views": 185830
-    },
-    {
-      "headline": "Was Dragons Dogma 2 Event Worth It, Beyond Good and Evil Remake Leaked, The Best Gaming Podcast 429",
-      "source": "YouTube: ACG",
-      "source_type": "youtube",
-      "feed": "youtube:UCK9_x1DImhU-eolIay5rb2Q",
-      "link": "https://www.youtube.com/watch?v=3PySCyhOcA0",
-      "matched_game": "Beyond Good and Evil",
-      "matched_games": [
-        "Beyond Good and Evil"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 2,
-      "timestamp": "2026-12-05 09:42 UTC",
-      "views": 28427
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4 and Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753132957",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4",
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 09:36 UTC"
     }
   ]
 }
