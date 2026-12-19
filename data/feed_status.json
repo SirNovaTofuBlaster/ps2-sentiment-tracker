@@ -495,8 +495,10 @@
     "ok": true
   },
   "https://latam.ign.com/feed.xml": {
+    "error": "ReadTimeout",
+    "failing_since": "2026-12-19 15:37 UTC",
     "latest": "2026-12-18 23:00 UTC",
-    "ok": true
+    "ok": false
   },
   "https://lemmy.world/feeds/c/games.xml?sort=New": {
     "latest": "2026-12-19 12:51 UTC",
@@ -617,11 +619,11 @@
     "ok": true
   },
   "https://www.eurogamer.net/feed": {
-    "latest": "2026-12-19 13:02 UTC",
+    "latest": "2026-12-19 15:20 UTC",
     "ok": true
   },
   "https://www.eurogamer.pt/feed": {
-    "latest": "2026-12-19 14:52 UTC",
+    "latest": "2026-12-19 15:11 UTC",
     "ok": true
   },
   "https://www.gamespot.com/feeds/mashup/": {
@@ -649,7 +651,7 @@
     "ok": true
   },
   "https://www.polygon.com/rss/index.xml": {
-    "latest": "2026-12-19 15:00 UTC",
+    "latest": "2026-12-19 15:13 UTC",
     "ok": true
   },
   "https://www.pushsquare.com/feeds/latest": {
