@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 15:07:39 UTC",
+  "last_updated": "2026-12-19 15:35:25 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -141,17 +141,18 @@
       "timestamp": "2026-12-19 14:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "headline": "Thread on /v/ naming Manhunt and Grand Theft Auto III",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754188545",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Manhunt",
       "matched_games": [
+        "Manhunt",
         "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -231,6 +232,25 @@
       "hype": 0,
       "timestamp": "2026-12-19 14:15 UTC",
       "views": 1057
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754187801",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 14:08 UTC"
     },
     {
       "headline": "Super System Analyzer Is a Homebrewed Diagnostic Tool for All Your SNES Hardware Woes",
@@ -674,13 +694,14 @@
       "timestamp": "2026-12-19 12:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Max Payne",
+      "headline": "Thread on /v/ naming The Hobbit and Max Payne",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754184581",
-      "matched_game": "Max Payne",
+      "matched_game": "The Hobbit",
       "matched_games": [
+        "The Hobbit",
         "Max Payne"
       ],
       "match_score": 100,
@@ -836,6 +857,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 12:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts and Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754183391",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts",
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 12:07 UTC"
     },
     {
       "headline": "An Outlast movie is once again in the works",
@@ -1226,6 +1267,28 @@
       "hype": 0,
       "timestamp": "2026-12-19 11:07 UTC",
       "views": 330
+    },
+    {
+      "headline": "Thread on /v/ naming Guitar Hero, Jak and Daxter: The Precursor Legacy, Bully and 1 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754181332",
+      "matched_game": "Guitar Hero",
+      "matched_games": [
+        "Guitar Hero",
+        "Jak and Daxter: The Precursor Legacy",
+        "Bully",
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 11:04 UTC"
     },
     {
       "headline": "RED DEAD  PS2",
@@ -1699,6 +1762,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-19 08:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754177341",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 08:45 UTC"
     },
@@ -3013,6 +3095,25 @@
       "hype": 0,
       "timestamp": "2026-12-19 01:00 UTC",
       "views": 6285
+    },
+    {
+      "headline": "Thread on /vmg/ naming The Sims",
+      "source": "4chan /vmg/",
+      "source_type": "4chan",
+      "feed": "4chan:vmg",
+      "link": "https://boards.4chan.org/vmg/thread/2310704",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 01:00 UTC"
     },
     {
       "headline": "Thread on /v/ naming Home Alone and The Gift",
@@ -142433,93 +142534,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 15:36 UTC"
-    },
-    {
-      "headline": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 15:30 UTC"
-    },
-    {
-      "headline": "Fortnite - Official Infinite Launch Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=O8ZXPnHc_0s",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 15:30 UTC",
-      "views": 73671
-    },
-    {
-      "headline": "Zombie Apocalypse Archie Show Casts More Iconic Characters",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/afterlife-with-archied-december-2026-casting/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 15:19 UTC"
-    },
-    {
-      "headline": "Remothered: Red Nun’s Legacy launch trailer – survival horror title arrives on Nintendo Switch 2",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/remothered-red-nuns-legacy-launch-trailer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 15:14 UTC"
-    },
-    {
-      "headline": "This Tiny PC Has 192GB of RAM! ACEMAGIC F9A First Look",
-      "source": "YouTube: ETA PRIME",
-      "source_type": "youtube",
-      "feed": "youtube:UC_0CVCfC_3iuHqmyClu59Uw",
-      "link": "https://www.youtube.com/watch?v=2GR0BZw2bPk",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 15:12 UTC",
-      "views": 402714
     }
   ]
 }
