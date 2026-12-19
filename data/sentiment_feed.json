@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 22:21:54 UTC",
+  "last_updated": "2026-12-19 22:32:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -90,6 +90,25 @@
       "hype": 0,
       "timestamp": "2026-12-19 21:56 UTC",
       "views": 172
+    },
+    {
+      "headline": "Thread on /v/ naming The Bouncer",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754210604",
+      "matched_game": "The Bouncer",
+      "matched_games": [
+        "The Bouncer"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 21:45 UTC"
     },
     {
       "headline": "Thread on /v/ naming Max Payne",
@@ -4006,15 +4025,14 @@
       "timestamp": "2026-12-19 10:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Jak II, Jak 3, Spyro: Enter the Dragonfly and 10 more",
+      "headline": "Thread on /v/ naming Splinter Cell, Spyro: Enter the Dragonfly, Sonic Heroes and 11 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754180448",
-      "matched_game": "Jak II",
+      "matched_game": "Splinter Cell",
       "matched_games": [
-        "Jak II",
-        "Jak 3",
+        "Splinter Cell",
         "Spyro: Enter the Dragonfly",
         "Sonic Heroes",
         "Kingdom Hearts II",
@@ -4025,10 +4043,12 @@
         "Final Fantasy XII",
         "Crash Bandicoot: Wrath of Cortex",
         "Deus Ex",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Jak II",
+        "Jak 3"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142411,100 +142431,6 @@
       "hype": 0,
       "timestamp": "2026-12-05 22:32 UTC",
       "views": 406443
-    },
-    {
-      "headline": "All The Guns, Weapons, And Other Useful Items In Fortnite Infinite",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 22:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4 and Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753170639",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4",
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 22:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Burnout 3 and Star Wars Battlefront",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753170597",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
-      "matched_games": [
-        "Metal Gear Solid 3: Snake Eater",
-        "Burnout 3",
-        "Star Wars Battlefront"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 22:25 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753170617",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 22:25 UTC"
-    },
-    {
-      "headline": "Let’s Take A Closer Look At The Fortnite Infinite Map",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/lets-take-a-closer-look-at-the-fortnite-infinite-map/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 22:25 UTC"
     }
   ]
 }
