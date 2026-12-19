@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 05:31:40 UTC",
+  "last_updated": "2026-12-19 05:59:30 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 05:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming LEGO Star Wars II: The Original Trilogy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754171082",
+      "matched_game": "LEGO Star Wars II: The Original Trilogy",
+      "matched_games": [
+        "LEGO Star Wars II: The Original Trilogy"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 05:04 UTC"
     },
     {
       "headline": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
@@ -55,6 +74,25 @@
       "hype": 0,
       "timestamp": "2026-12-19 05:00 UTC",
       "views": 0
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754170895",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 04:58 UTC"
     },
     {
       "headline": "HistoricNerd Live: Last Two Episodes of X-TV live commentary",
@@ -184,6 +222,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 04:27 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754169673",
+      "matched_game": "Silent Hill 3",
+      "matched_games": [
+        "Silent Hill 3"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 04:23 UTC"
     },
     {
       "headline": "Thread on /v/ naming Katamari Damacy",
@@ -2432,15 +2489,17 @@
       "timestamp": "2026-12-18 19:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sniper Elite and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Ratchet & Clank, Kingdom Hearts, Sniper Elite and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754143409",
-      "matched_game": "Sniper Elite",
+      "matched_game": "Ratchet & Clank",
       "matched_games": [
+        "Ratchet & Clank",
+        "Kingdom Hearts",
         "Sniper Elite",
-        "Kingdom Hearts"
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -6953,18 +7012,18 @@
       "timestamp": "2026-12-18 12:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2 and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754122183",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Silent Hill 2",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -89519,20 +89578,20 @@
       "views": 96432
     },
     {
-      "headline": "Thread on /vrpg/ naming Deus Ex, Disgaea: Hour of Darkness, Tales of the Abyss and 1 more",
+      "headline": "Thread on /vrpg/ naming Disgaea: Hour of Darkness, Deus Ex, Tales of the Abyss and 1 more",
       "source": "4chan /vrpg/",
       "source_type": "4chan",
       "feed": "4chan:vrpg",
       "link": "https://boards.4chan.org/vrpg/thread/4187369",
-      "matched_game": "Deus Ex",
+      "matched_game": "Disgaea: Hour of Darkness",
       "matched_games": [
-        "Deus Ex",
         "Disgaea: Hour of Darkness",
+        "Deus Ex",
         "Tales of the Abyss",
         "Phantom Brave"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142304,76 +142363,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 06:05 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Iron Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753125806",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 05:57 UTC"
-    },
-    {
-      "headline": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55231904",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 05:53 UTC"
-    },
-    {
-      "headline": "Best players for FC 27 Cold Tuesday Night Evolution",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/best-players-for-fc-27-cold-tuesday-night-evolution/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-05 05:52 UTC"
-    },
-    {
-      "headline": "Nintendo Switch eShop charts – December 5, 2026 – Metroid Dread gets another bump, now in the top 5",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-eshop-charts-december-5-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 05:50 UTC"
     }
   ]
 }
