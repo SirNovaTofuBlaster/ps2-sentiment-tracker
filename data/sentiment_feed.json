@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 06:01:42 UTC",
+  "last_updated": "2026-12-19 06:12:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -268,7 +268,7 @@
         "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4769,6 +4769,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-18 16:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dark Angel",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754132138",
+      "matched_game": "Dark Angel",
+      "matched_games": [
+        "Dark Angel"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 16:14 UTC"
     },
@@ -12970,7 +12989,7 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Deus Ex, Metal Gear Solid 2 and 16 more",
+      "headline": "Thread on /v/ naming Final Fantasy X, Tony Hawk's Pro Skater 3, Deus Ex and 17 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -12978,6 +12997,7 @@
       "matched_game": "Final Fantasy X",
       "matched_games": [
         "Final Fantasy X",
+        "Tony Hawk's Pro Skater 3",
         "Deus Ex",
         "Metal Gear Solid 2",
         "Resident Evil 4",
@@ -142380,23 +142400,6 @@
       "hype": 0,
       "timestamp": "2026-12-05 06:29 UTC",
       "views": 942
-    },
-    {
-      "headline": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 06:05 UTC"
     }
   ]
 }
