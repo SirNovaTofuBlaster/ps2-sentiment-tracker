@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-19 19:29:29 UTC",
+  "last_updated": "2026-12-19 19:38:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754203213",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 19:26 UTC"
+    },
     {
       "headline": "Warframe had ‘its best financial year of all time,’ but  creative director Rebecca Ford also acknowledges its imperfections",
       "source": "Destructoid",
@@ -1207,17 +1226,18 @@
       "views": 82
     },
     {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
+      "headline": "Thread on /v/ naming Jak II and Jak and Daxter: The Precursor Legacy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754192534",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_game": "Jak II",
       "matched_games": [
+        "Jak II",
         "Jak and Daxter: The Precursor Legacy"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3165,14 +3185,14 @@
       "timestamp": "2026-12-19 10:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Crash Bandicoot: Wrath of Cortex, Spyro: Enter the Dragonfly, Sonic Heroes and 6 more",
+      "headline": "Thread on /v/ naming Deus Ex, Spyro: Enter the Dragonfly, Sonic Heroes and 7 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754180448",
-      "matched_game": "Crash Bandicoot: Wrath of Cortex",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Crash Bandicoot: Wrath of Cortex",
+        "Deus Ex",
         "Spyro: Enter the Dragonfly",
         "Sonic Heroes",
         "Kingdom Hearts II",
@@ -3180,10 +3200,11 @@
         "Need for Speed Carbon",
         "Shadow the Hedgehog",
         "Red Faction",
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Crash Bandicoot: Wrath of Cortex"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4833,7 +4854,7 @@
       "timestamp": "2026-12-19 00:38 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Kingdom Hearts and Kingdom Hearts II",
+      "headline": "Thread on /vg/ naming Kingdom Hearts, Kingdom Hearts II and Metal Gear Solid 2: Sons of Liberty",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -4841,7 +4862,8 @@
       "matched_game": "Kingdom Hearts",
       "matched_games": [
         "Kingdom Hearts",
-        "Kingdom Hearts II"
+        "Kingdom Hearts II",
+        "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142480,42 +142502,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 19:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753160610",
-      "matched_game": "Devil May Cry",
-      "matched_games": [
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 19:36 UTC"
-    },
-    {
-      "headline": "Rhythm platformer dating simulation game Velvet: Borrowed Light announced for PC",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/rhythm-platformer-dating-simulation-game-velvet-borrowed-light-announced-for-pc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-05 19:30 UTC"
     }
   ]
 }
