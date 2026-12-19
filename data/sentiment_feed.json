@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-19 16:36:28 UTC",
+  "last_updated": "2026-12-19 16:46:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Deus Ex and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754194606",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 16:41 UTC"
+    },
     {
       "headline": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
       "source": "Eurogamer.net Latest Articles Feed",
@@ -2053,19 +2073,20 @@
       "timestamp": "2026-12-19 10:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow the Hedgehog, Spyro: Enter the Dragonfly, Sonic Heroes and 3 more",
+      "headline": "Thread on /v/ naming Red Faction, Spyro: Enter the Dragonfly, Sonic Heroes and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754180448",
-      "matched_game": "Shadow the Hedgehog",
+      "matched_game": "Red Faction",
       "matched_games": [
-        "Shadow the Hedgehog",
+        "Red Faction",
         "Spyro: Enter the Dragonfly",
         "Sonic Heroes",
         "Kingdom Hearts II",
         "Dawn of Mana",
-        "Need for Speed Carbon"
+        "Need for Speed Carbon",
+        "Shadow the Hedgehog"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3060,6 +3081,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 04:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming No One Lives Forever and Jak and Daxter: The Precursor Legacy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754168790",
+      "matched_game": "No One Lives Forever",
+      "matched_games": [
+        "No One Lives Forever",
+        "Jak and Daxter: The Precursor Legacy"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 03:57 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil Code: Veronica X",
@@ -142712,42 +142753,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 16:51 UTC"
-    },
-    {
-      "headline": "Wholesome Snack 2026 (The Game Awards Edition)",
-      "source": "YouTube: thegameawards",
-      "source_type": "youtube",
-      "feed": "youtube:UCqDS7KWjAPKv-7ZSlro9OiQ",
-      "link": "https://www.youtube.com/watch?v=sAnvGx6emJw",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 16:45 UTC",
-      "views": 34609
-    },
-    {
-      "headline": "Wholesome Snack: The Game Awards Edition 2026 - Indie Game Showcase",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=nn0w_PSoEe4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 16:45 UTC",
-      "views": 36325
     }
   ]
 }
