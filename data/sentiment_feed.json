@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 05:04:14 UTC",
+  "last_updated": "2026-12-19 05:28:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -415,7 +415,7 @@
       "timestamp": "2026-12-19 02:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3, Haunting Ground, Sonic Riders and 1 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3, Resident Evil 4, Sonic Riders and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -423,9 +423,9 @@
       "matched_game": "Devil May Cry 3",
       "matched_games": [
         "Devil May Cry 3",
-        "Haunting Ground",
+        "Resident Evil 4",
         "Sonic Riders",
-        "Resident Evil 4"
+        "Haunting Ground"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3764,16 +3764,16 @@
       "timestamp": "2026-12-18 17:25 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII, Romancing SaGa, Final Fantasy X and 2 more",
+      "headline": "Thread on /v/ naming Final Fantasy X, Romancing SaGa, Final Fantasy XII and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754135887",
-      "matched_game": "Final Fantasy XII",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy XII",
-        "Romancing SaGa",
         "Final Fantasy X",
+        "Romancing SaGa",
+        "Final Fantasy XII",
         "Chaos Legion",
         "Persona 3"
       ],
@@ -6936,17 +6936,18 @@
       "timestamp": "2026-12-18 12:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754122183",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
+        "Silent Hill 2",
         "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -12859,14 +12860,13 @@
       "views": 5523
     },
     {
-      "headline": "Thread on /v/ naming SpongeBob SquarePants: Battle for Bikini Bottom, Final Fantasy X, Deus Ex and 16 more",
+      "headline": "Thread on /v/ naming Final Fantasy X, Deus Ex, Metal Gear Solid 2 and 16 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754074617",
-      "matched_game": "SpongeBob SquarePants: Battle for Bikini Bottom",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "SpongeBob SquarePants: Battle for Bikini Bottom",
         "Final Fantasy X",
         "Deus Ex",
         "Metal Gear Solid 2",
@@ -12884,7 +12884,8 @@
         "We Love Katamari",
         "Guitar Hero",
         "God of War",
-        "Okami"
+        "Okami",
+        "SpongeBob SquarePants: Battle for Bikini Bottom"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142356,26 +142357,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-05 05:50 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Rock Band and Guitar Hero",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753124582",
-      "matched_game": "Rock Band",
-      "matched_games": [
-        "Rock Band",
-        "Guitar Hero"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-05 05:24 UTC"
     }
   ]
 }
