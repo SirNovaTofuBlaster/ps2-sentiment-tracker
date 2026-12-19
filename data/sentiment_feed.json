@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 06:12:41 UTC",
+  "last_updated": "2026-12-19 06:26:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -277,17 +277,18 @@
       "timestamp": "2026-12-19 04:23 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Katamari Damacy",
+      "headline": "Thread on /v/ naming Final Fantasy X and Katamari Damacy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754169082",
-      "matched_game": "Katamari Damacy",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
         "Katamari Damacy"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
