@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 08:57:11 UTC",
+  "last_updated": "2026-12-20 09:06:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -144,13 +144,14 @@
       "timestamp": "2026-12-20 07:51 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Samurai Warriors 2",
+      "headline": "Thread on /v/ naming Turok Evolution and Samurai Warriors 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754234806",
-      "matched_game": "Samurai Warriors 2",
+      "matched_game": "Turok Evolution",
       "matched_games": [
+        "Turok Evolution",
         "Samurai Warriors 2"
       ],
       "match_score": 100,
@@ -1225,6 +1226,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-20 00:14 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12995643",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 23:55 UTC"
     },
     {
       "headline": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
@@ -142253,57 +142273,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-06 09:15 UTC"
-    },
-    {
-      "headline": "All Infinite Royale rewards in Fortnite Infinite Chapter 8, season 1",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-infinite-royale-rewards-in-fortnite-infinite-chapter-8-season-1/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 09:03 UTC"
-    },
-    {
-      "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-06 09:00 UTC"
-    },
-    {
-      "headline": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 09:00 UTC"
     }
   ]
 }
