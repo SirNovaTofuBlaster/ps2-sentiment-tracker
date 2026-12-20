@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 04:00:44 UTC",
+  "last_updated": "2026-12-20 04:03:10 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -115,17 +115,20 @@
       "timestamp": "2026-12-20 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 3",
+      "headline": "Thread on /v/ naming Resident Evil 4, Turok Evolution, Guitar Hero II and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754223854",
-      "matched_game": "Persona 3",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
+        "Resident Evil 4",
+        "Turok Evolution",
+        "Guitar Hero II",
         "Persona 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -149,6 +152,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-20 02:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754223379",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 02:12 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
