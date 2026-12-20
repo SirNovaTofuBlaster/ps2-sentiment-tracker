@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 09:54:07 UTC",
+  "last_updated": "2026-12-20 10:04:34 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -231,6 +231,25 @@
       "timestamp": "2026-12-20 08:00 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754235534",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 07:54 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Max Payne and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -407,7 +426,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142307,122 +142326,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-06 10:15 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753201359",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 10:03 UTC"
-    },
-    {
-      "headline": "Thread on /vrpg/ naming Kingdom Hearts, Final Fantasy X, Eternal Poison and 6 more",
-      "source": "4chan /vrpg/",
-      "source_type": "4chan",
-      "feed": "4chan:vrpg",
-      "link": "https://boards.4chan.org/vrpg/thread/4183194",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "Final Fantasy X",
-        "Eternal Poison",
-        "Radiata Stories",
-        "Persona 3",
-        "Dark Cloud 2",
-        "Wild ARMs 3",
-        "Suikoden III",
-        "Grandia III"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 10:01 UTC"
-    },
-    {
-      "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-06 10:00 UTC"
-    },
-    {
-      "headline": "The Sunday Papers",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 10:00 UTC"
-    },
-    {
-      "headline": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-06 10:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753201158",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 09:58 UTC"
     }
   ]
 }
