@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 21:34:37 UTC",
+  "last_updated": "2026-12-20 21:48:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -56,6 +56,27 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-20 21:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X-2, Final Fantasy XII and Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754267183",
+      "matched_game": "Final Fantasy X-2",
+      "matched_games": [
+        "Final Fantasy X-2",
+        "Final Fantasy XII",
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 21:12 UTC"
     },
     {
       "headline": "Thread on /v/ naming Monster Hunter",
@@ -131,15 +152,15 @@
       "views": 141
     },
     {
-      "headline": "Thread on /v/ naming Sonic Heroes and Sonic Riders",
+      "headline": "Thread on /v/ naming Sonic Riders and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754265606",
-      "matched_game": "Sonic Heroes",
+      "matched_game": "Sonic Riders",
       "matched_games": [
-        "Sonic Heroes",
-        "Sonic Riders"
+        "Sonic Riders",
+        "Sonic Heroes"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142678,41 +142699,6 @@
       "hype": 0,
       "timestamp": "2026-12-06 22:00 UTC",
       "views": 23803
-    },
-    {
-      "headline": "Forget ‘Determination’: Toby Fox is shutting down misguided critics with the power of Borat",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/forget-determination-toby-fox-is-shutting-down-misguided-critics-with-the-power-of-borat/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 21:44 UTC"
-    },
-    {
-      "headline": "Finding Mario Kart Figures for $1 Each!",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/QWxVMoqf3u4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 21:34 UTC",
-      "views": 4024
     }
   ]
 }
