@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 00:15:16 UTC",
+  "last_updated": "2026-12-20 00:25:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1471,6 +1471,25 @@
       "timestamp": "2026-12-19 18:59 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754201637",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 18:58 UTC"
+    },
+    {
       "headline": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
       "source": "Rock Paper Shotgun Latest Articles Feed",
       "source_type": "news",
@@ -2633,18 +2652,19 @@
       "views": 148
     },
     {
-      "headline": "Thread on /v/ naming Jak II and Jak and Daxter: The Precursor Legacy",
+      "headline": "Thread on /v/ naming Ratchet & Clank, Jak and Daxter: The Precursor Legacy and Jak II",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754192534",
-      "matched_game": "Jak II",
+      "matched_game": "Ratchet & Clank",
       "matched_games": [
-        "Jak II",
-        "Jak and Daxter: The Precursor Legacy"
+        "Ratchet & Clank",
+        "Jak and Daxter: The Precursor Legacy",
+        "Jak II"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2951,14 +2971,15 @@
       "views": 1956
     },
     {
-      "headline": "Thread on /v/ naming Persona 4",
+      "headline": "Thread on /v/ naming Persona 4 and Fatal Frame",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754189895",
       "matched_game": "Persona 4",
       "matched_games": [
-        "Persona 4"
+        "Persona 4",
+        "Fatal Frame"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142787,26 +142808,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-06 00:27 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Iron Man and Spider-Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753177575",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man",
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 00:23 UTC"
     }
   ]
 }
