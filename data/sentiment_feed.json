@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 06:03:36 UTC",
+  "last_updated": "2026-12-20 06:12:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-20 05:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming X-Men Legends",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754230889",
+      "matched_game": "X-Men Legends",
+      "matched_games": [
+        "X-Men Legends"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 05:19 UTC"
     },
     {
       "headline": "Our Kirby and the World Beyond story theories",
@@ -5914,15 +5933,15 @@
       "timestamp": "2026-12-19 08:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sonic Heroes and God of War",
+      "headline": "Thread on /v/ naming God of War and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754177341",
-      "matched_game": "Sonic Heroes",
+      "matched_game": "God of War",
       "matched_games": [
-        "Sonic Heroes",
-        "God of War"
+        "God of War",
+        "Sonic Heroes"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142419,25 +142438,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-06 06:31 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753193551",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 06:05 UTC"
     }
   ]
 }
