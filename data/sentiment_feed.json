@@ -1,7 +1,41 @@
 {
-  "last_updated": "2026-12-19 23:43:44 UTC",
+  "last_updated": "2026-12-20 00:11:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+      "source": "Kotaku",
+      "source_type": "news",
+      "feed": "https://kotaku.com/rss",
+      "link": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-19 23:51 UTC"
+    },
+    {
+      "headline": "Change your (old) passwords used in itch.io; someone stole a copy of their 2015-era database",
+      "source": "Forum: Lemmy games",
+      "source_type": "forum",
+      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
+      "link": "https://lemmy.world/post/55931176",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-19 23:49 UTC"
+    },
     {
       "headline": "Thread on /v/ naming God of War",
       "source": "4chan /v/",
@@ -170,14 +204,15 @@
       "timestamp": "2026-12-19 22:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "headline": "Thread on /v/ naming Final Fantasy XII and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754214182",
       "matched_game": "Final Fantasy XII",
       "matched_games": [
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1289,19 +1324,19 @@
       "views": 192
     },
     {
-      "headline": "Thread on /v/ naming Fantastic Four, Spider-Man, Iron Man and 3 more",
+      "headline": "Thread on /v/ naming Spider-Man, The Hulk, X-Men Legends and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754202304",
-      "matched_game": "Fantastic Four",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Fantastic Four",
         "Spider-Man",
-        "Iron Man",
         "The Hulk",
         "X-Men Legends",
-        "The Punisher"
+        "The Punisher",
+        "Fantastic Four",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -6655,6 +6690,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 23:15 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12993349",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-18 23:06 UTC"
     },
     {
       "headline": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
@@ -142752,23 +142806,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-06 00:14 UTC"
-    },
-    {
-      "headline": "All new Gizmos in Fortnite Infinite Chapter 8, season 1",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-new-gizmos-in-fortnite-infinite-chapter-8-season-1/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-05 23:49 UTC"
     }
   ]
 }
