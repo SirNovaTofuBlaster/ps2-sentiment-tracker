@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 13:44:14 UTC",
+  "last_updated": "2026-12-20 13:53:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1844,6 +1844,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-20 04:41 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming State of Emergency",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12996110",
+      "matched_game": "State of Emergency",
+      "matched_games": [
+        "State of Emergency"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 04:28 UTC"
     },
     {
       "headline": "It's The Final Spawncast of The Year | Spawncast #493",
@@ -142808,61 +142827,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-06 14:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753209845",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 13:51 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Winx Club",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753209678",
-      "matched_game": "Winx Club",
-      "matched_games": [
-        "Winx Club"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 13:47 UTC"
-    },
-    {
-      "headline": "Leak reveals details about cancelled Pokemon: Let’s Go anime",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/leak-reveals-details-about-cancelled-pokemon-lets-go-anime/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-06 13:47 UTC"
     }
   ]
 }
