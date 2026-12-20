@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 10:50:15 UTC",
+  "last_updated": "2026-12-20 11:00:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1341,17 +1341,18 @@
       "timestamp": "2026-12-20 02:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "headline": "Thread on /v/ naming Top Gun and Grand Theft Auto III",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754223379",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Top Gun",
       "matched_games": [
+        "Top Gun",
         "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
