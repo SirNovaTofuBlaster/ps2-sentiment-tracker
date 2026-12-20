@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 08:25:40 UTC",
+  "last_updated": "2026-12-20 08:38:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2028,19 +2028,19 @@
       "views": 1434
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Max Payne and God of War",
+      "headline": "Thread on /v/ naming God of War, Final Fantasy X and Max Payne",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754207458",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "God of War",
       "matched_games": [
+        "God of War",
         "Final Fantasy X",
-        "Max Payne",
-        "God of War"
+        "Max Payne"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142234,95 +142234,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-06 08:39 UTC"
-    },
-    {
-      "headline": "Mega Man 4 cumple 35 años: el clásico de NES que cambió para siempre la saga de Capcom",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026340004/mega-man-4-cumple-35-anos-el-clasico-de-nes-que-cambio-para-siempre-la-saga-de-capcom/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 08:34 UTC"
-    },
-    {
-      "headline": "Day 871 of posting a Daily Screenshots from the games I've been playing",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55276108",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 08:34 UTC"
-    },
-    {
-      "headline": "Parece un bonito simulador de granjas, pero también es un oscuro juego de terror: así es Village in the Shade",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026340003/parece-un-bonito-simulador-de-granjas-pero-tambien-es-un-oscuro-juego-de-terror-asi-es-village-in-the-shade/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 08:33 UTC"
-    },
-    {
-      "headline": "Los 26 del 26: Resident Evil Requiem, el mejor homenaje a los 30 años de una saga que sabe reinventarse",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026340002/los-26-del-26-resident-evil-requiem-el-mejor-homenaje-a-los-30-anos-de-una-saga-que-sabe-reinventarse/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-06 08:28 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas and Grand Theft Auto: Vice City",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753198132",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto: Vice City"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-06 08:27 UTC"
     }
   ]
 }
