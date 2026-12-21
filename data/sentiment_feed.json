@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 00:15:53 UTC",
+  "last_updated": "2026-12-21 00:25:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -255,19 +255,20 @@
       "timestamp": "2026-12-20 22:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Deus Ex and Final Fantasy X",
+      "headline": "Thread on /v/ naming Persona 4, Deus Ex, Final Fantasy X and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754270836",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Persona 4",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
+        "Persona 4",
         "Deus Ex",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1219,6 +1220,25 @@
       "hype": 0,
       "timestamp": "2026-12-20 18:24 UTC",
       "views": 1468
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754258198",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 18:19 UTC"
     },
     {
       "headline": "Thread on /v/ naming Final Fantasy X and Okage: Shadow King",
@@ -131630,7 +131650,7 @@
       "timestamp": "2026-12-08 06:00 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Final Fantasy X, Final Fantasy X-2 and The Bouncer",
+      "headline": "Thread on /vr/ naming Final Fantasy X, Kingdom Hearts, Final Fantasy X-2 and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -131638,6 +131658,7 @@
       "matched_game": "Final Fantasy X",
       "matched_games": [
         "Final Fantasy X",
+        "Kingdom Hearts",
         "Final Fantasy X-2",
         "The Bouncer"
       ],
@@ -142823,25 +142844,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-07 00:25 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Monster Hunter",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12972183",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 00:23 UTC"
     }
   ]
 }
