@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 11:48:57 UTC",
+  "last_updated": "2026-12-21 11:57:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -67,6 +67,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-21 11:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754301650",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-21 11:28 UTC"
     },
@@ -663,18 +682,19 @@
       "views": 1433
     },
     {
-      "headline": "Thread on /v/ naming Okami and Shadow of the Colossus",
+      "headline": "Thread on /v/ naming Shadow of the Colossus, Okami and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754298228",
-      "matched_game": "Okami",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
+        "Shadow of the Colossus",
         "Okami",
-        "Shadow of the Colossus"
+        "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142192,40 +142212,6 @@
       "hype": 0,
       "timestamp": "2026-12-07 12:00 UTC",
       "views": 8714
-    },
-    {
-      "headline": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 11:56 UTC"
-    },
-    {
-      "headline": "Rayman Legends Retold update 1 out now, patch notes",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/rayman-legends-retold-update-1-out-now-patch-notes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 11:55 UTC"
     }
   ]
 }
