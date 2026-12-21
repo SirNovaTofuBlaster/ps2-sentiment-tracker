@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-21 13:44:10 UTC",
+  "last_updated": "2026-12-21 13:53:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Destroy All Humans! 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754306216",
+      "matched_game": "Destroy All Humans! 2",
+      "matched_games": [
+        "Destroy All Humans! 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 13:47 UTC"
+    },
     {
       "headline": "GOLDEN AXE 🪓",
       "source": "YouTube: ANGEL PS2",
@@ -1142,18 +1161,19 @@
       "timestamp": "2026-12-21 10:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Blade 2 and God of War",
+      "headline": "Thread on /v/ naming Spider-Man, God of War and Blade 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754300142",
-      "matched_game": "Blade 2",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Blade 2",
-        "God of War"
+        "Spider-Man",
+        "God of War",
+        "Blade 2"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142081,59 +142101,6 @@
       "hype": 0,
       "timestamp": "2026-12-07 14:00 UTC",
       "views": 5527
-    },
-    {
-      "headline": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/highlander-reboot-henry-cavill-release-2028/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:50 UTC"
-    },
-    {
-      "headline": "Spyro poderá voltar mais cedo do que esperas",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/spyro-podera-voltar-mais-cedo-do-que-esperas",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:49 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Gift",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753279731",
-      "matched_game": "The Gift",
-      "matched_games": [
-        "The Gift"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:49 UTC"
     }
   ]
 }
