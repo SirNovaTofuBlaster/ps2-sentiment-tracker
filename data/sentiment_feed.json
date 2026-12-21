@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 04:17:18 UTC",
+  "last_updated": "2026-12-21 04:30:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -436,6 +436,25 @@
       "views": 287
     },
     {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754278423",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 00:40 UTC"
+    },
+    {
       "headline": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
       "source": "Nintendo Life",
       "source_type": "news",
@@ -790,17 +809,18 @@
       "timestamp": "2026-12-20 22:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts II",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Kingdom Hearts II",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754272317",
-      "matched_game": "Kingdom Hearts II",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
+        "Devil May Cry 3: Dante's Awakening",
         "Kingdom Hearts II"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142624,53 +142644,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-07 04:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753259475",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 04:28 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Rez, Splinter Cell, The Getaway and 7 more",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12972428",
-      "matched_game": "Rez",
-      "matched_games": [
-        "Rez",
-        "Splinter Cell",
-        "The Getaway",
-        "Jak and Daxter: The Precursor Legacy",
-        "Ratchet & Clank",
-        "Silent Hill 3",
-        "God of War",
-        "Soul Calibur 2",
-        "Graffiti Kingdom",
-        "Blood Will Tell"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 04:26 UTC"
     }
   ]
 }
