@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 12:14:42 UTC",
+  "last_updated": "2026-12-21 12:42:21 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -188,6 +188,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-21 11:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Splinter Cell",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754302150",
+      "matched_game": "Splinter Cell",
+      "matched_games": [
+        "Splinter Cell"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-21 11:45 UTC"
     },
@@ -2336,14 +2355,15 @@
       "timestamp": "2026-12-20 23:22 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "headline": "Thread on /v/ naming Tales of the Abyss and Tales of Legendia",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754274349",
       "matched_game": "Tales of the Abyss",
       "matched_games": [
-        "Tales of the Abyss"
+        "Tales of the Abyss",
+        "Tales of Legendia"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -142052,146 +142072,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 12:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Fire Warrior",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753276789",
-      "matched_game": "Fire Warrior",
-      "matched_games": [
-        "Fire Warrior"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:36 UTC"
-    },
-    {
-      "headline": "Duskfade reveals free Coliseum DLC",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/duskfade-reveals-free-coliseum-dlc/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:32 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Urban Reign",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753276587",
-      "matched_game": "Urban Reign",
-      "matched_games": [
-        "Urban Reign"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:31 UTC"
-    },
-    {
-      "headline": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:30 UTC"
-    },
-    {
-      "headline": "Un personaje secundario de GTA 6 necesitó 15.000 líneas de diálogo para reaccionar a todo lo que hace el jugador",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026341015/un-personaje-secundario-de-gta-6-necesito-15000-lineas-de-dialogo-para-reaccionar-a-todo-lo-que-hace-el-jugador/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:30 UTC"
-    },
-    {
-      "headline": "SpongeBob Defenders Tier List – Best Units [RELEASE]",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/spongebob-defenders-tier-list/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:26 UTC"
-    },
-    {
-      "headline": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/ubisoft-even-supporting-its-rayman-ps5-remake-with-new-content",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-07 12:15 UTC"
-    },
-    {
-      "headline": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 12:15 UTC"
     }
   ]
 }
