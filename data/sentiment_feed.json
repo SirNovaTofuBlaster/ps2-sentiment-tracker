@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 18:31:46 UTC",
+  "last_updated": "2026-12-21 18:40:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -54,14 +54,16 @@
       "timestamp": "2026-12-21 18:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Guitar Hero",
+      "headline": "Thread on /v/ naming Guitar Hero, Rock Band and Rock Band 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754319949",
       "matched_game": "Guitar Hero",
       "matched_games": [
-        "Guitar Hero"
+        "Guitar Hero",
+        "Rock Band",
+        "Rock Band 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2565,15 +2567,16 @@
       "timestamp": "2026-12-21 13:59 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry and Ace Combat Zero: The Belkan War",
+      "headline": "Thread on /v/ naming Viewtiful Joe, Ace Combat Zero: The Belkan War and Devil May Cry",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754306436",
-      "matched_game": "Devil May Cry",
+      "matched_game": "Viewtiful Joe",
       "matched_games": [
-        "Devil May Cry",
-        "Ace Combat Zero: The Belkan War"
+        "Viewtiful Joe",
+        "Ace Combat Zero: The Belkan War",
+        "Devil May Cry"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -3905,20 +3908,21 @@
       "timestamp": "2026-12-21 10:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God of War, Blade 2, Spider-Man and 1 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, God of War, Blade 2 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754300142",
-      "matched_game": "God of War",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
+        "Devil May Cry 3: Dante's Awakening",
         "God of War",
         "Blade 2",
         "Spider-Man",
         "God of War II"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -141748,23 +141752,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 18:41 UTC"
-    },
-    {
-      "headline": "Momento especial de Persona nos Game Awards",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/momento-especial-de-persona-nos-game-awards",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 18:39 UTC"
     }
   ]
 }
