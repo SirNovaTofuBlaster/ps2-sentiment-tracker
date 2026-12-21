@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 19:29:19 UTC",
+  "last_updated": "2026-12-21 19:38:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -457,7 +457,7 @@
       "timestamp": "2026-12-21 18:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Guitar Hero, Rock Band 2, Rock Band and 1 more",
+      "headline": "Thread on /v/ naming Guitar Hero, DJ Hero, Rock Band and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -465,9 +465,9 @@
       "matched_game": "Guitar Hero",
       "matched_games": [
         "Guitar Hero",
-        "Rock Band 2",
+        "DJ Hero",
         "Rock Band",
-        "DJ Hero"
+        "Rock Band 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2441,17 +2441,18 @@
       "timestamp": "2026-12-21 15:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Area 51",
+      "headline": "Thread on /v/ naming Half-Life and Area 51",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754309670",
-      "matched_game": "Area 51",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Area 51"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -14897,6 +14898,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 17:07 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Fatal Frame",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12994994",
+      "matched_game": "Fatal Frame",
+      "matched_games": [
+        "Fatal Frame"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-19 17:04 UTC"
     },
     {
       "headline": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
@@ -141529,127 +141549,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-07 19:38 UTC"
-    },
-    {
-      "headline": "Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/overwatch-season-6-skins-battle-pass-mythics/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:36 UTC"
-    },
-    {
-      "headline": "Winter Holidays in World of Warships: Legends",
-      "source": "YouTube: XBOX",
-      "source_type": "youtube",
-      "feed": "youtube:UCjBp_7RuDBUYbd1LegWEJ8g",
-      "link": "https://www.youtube.com/watch?v=VP0xr1FGhjA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:36 UTC",
-      "views": 18623
-    },
-    {
-      "headline": "Overwatch gets Competitive 6v6 role queue, Fallout collab, Blizzard World refresh, Mythic Ashe, and more in season 6",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/overwatch-competitive-6v6-blizzard-world-refresh-mythic-ashe-more/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:35 UTC"
-    },
-    {
-      "headline": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:31 UTC"
-    },
-    {
-      "headline": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
-      "source": "YouTube: XBOX",
-      "source_type": "youtube",
-      "feed": "youtube:UCjBp_7RuDBUYbd1LegWEJ8g",
-      "link": "https://www.youtube.com/watch?v=eIOD6mS83Ck",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:31 UTC",
-      "views": 21867
-    },
-    {
-      "headline": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 19:30 UTC"
-    },
-    {
-      "headline": "Why We Can’t Go Back Home In The Zelda: Ocarina Of Time Remake",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/why-we-cant-go-back-home-in-the-zelda-ocarina-of-time-remake-2001004256",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-07 19:30 UTC"
     }
   ]
 }
