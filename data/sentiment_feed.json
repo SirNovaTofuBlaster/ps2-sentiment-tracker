@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 22:30:40 UTC",
+  "last_updated": "2026-12-21 22:44:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-22 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /vm/ naming Final Fantasy XI: Online",
+      "source": "4chan /vm/",
+      "source_type": "4chan",
+      "feed": "4chan:vm",
+      "link": "https://boards.4chan.org/vm/thread/3352941",
+      "matched_game": "Final Fantasy XI: Online",
+      "matched_games": [
+        "Final Fantasy XI: Online"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 22:41 UTC"
     },
     {
       "headline": "Thread on /vr/ naming Final Fantasy X",
@@ -6686,19 +6705,21 @@
       "timestamp": "2026-12-21 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Hulk, Miami Vice and Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Deus Ex, Silent Hill 2, Miami Vice and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754283646",
-      "matched_game": "The Hulk",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "The Hulk",
+        "Deus Ex",
+        "Silent Hill 2",
         "Miami Vice",
-        "Grand Theft Auto: San Andreas"
+        "Grand Theft Auto: San Andreas",
+        "The Hulk"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -141230,58 +141251,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 22:44 UTC"
-    },
-    {
-      "headline": "Fable Will Have The Longest Main Story In The Series, But A Short One By Modern RPG Standards",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 22:30 UTC"
-    },
-    {
-      "headline": "Los Simpson: La Película 2 revela su título oficial, estrena primer teaser parodiando a Avengers: Doomsday y confirma el regreso de Puerco Araña",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/los-simpson/115615/los-simpson-la-pelicula-2-revela-su-titulo-oficial-estrena-primer-teaser-parodiando-a-avengers-dooms",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 22:30 UTC"
-    },
-    {
-      "headline": "Memories from the journey across Euchronia 🧭 Play Metaphor: ReFantazio now!",
-      "source": "YouTube: Official ATLUS West",
-      "source_type": "youtube",
-      "feed": "youtube:UC7hgDFSPvJVIUx_b8i1cILA",
-      "link": "https://www.youtube.com/shorts/KjK76VV41s8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 22:30 UTC",
-      "views": 5539
     }
   ]
 }
