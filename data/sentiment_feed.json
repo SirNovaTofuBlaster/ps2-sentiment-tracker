@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-21 13:25:51 UTC",
+  "last_updated": "2026-12-21 13:39:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754305665",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 13:31 UTC"
+    },
     {
       "headline": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
       "source": "Eurogamer.net Latest Articles Feed",
@@ -527,17 +546,18 @@
       "timestamp": "2026-12-21 11:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Splinter Cell",
+      "headline": "Thread on /v/ naming Grand Theft Auto III and Splinter Cell",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754302150",
-      "matched_game": "Splinter Cell",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
+        "Grand Theft Auto III",
         "Splinter Cell"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -580,6 +600,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-21 11:33 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12998614",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 11:32 UTC"
     },
     {
       "headline": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
@@ -2170,17 +2209,18 @@
       "timestamp": "2026-12-21 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Miami Vice",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Miami Vice",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754283646",
-      "matched_game": "Miami Vice",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
+        "Grand Theft Auto: San Andreas",
         "Miami Vice"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2949,6 +2989,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-20 22:42 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 2, ICO and Shadow of the Colossus",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754271392",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2",
+        "ICO",
+        "Shadow of the Colossus"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 22:28 UTC"
     },
     {
       "headline": "How to complete A Survivor objective in Path of Exile 2",
@@ -25748,6 +25809,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 22:42 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming MTV Music Generator 2",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12991194",
+      "matched_game": "MTV Music Generator 2",
+      "matched_games": [
+        "MTV Music Generator 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-17 22:38 UTC"
     },
     {
       "headline": "J.A. Bayona dirigirá y producirá la película live-action de 'Attack on Titan'",
@@ -141934,165 +142014,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-07 13:41 UTC"
-    },
-    {
-      "headline": "Resident Evil anime gratuito é o que promete Silver Palace",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/resident-evil-anime-gratuito-e-o-que-promete-silver-palace",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:37 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753279140",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:36 UTC"
-    },
-    {
-      "headline": "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753278965",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:32 UTC"
-    },
-    {
-      "headline": "Championship Manager - New retrogaming review published on GamesNostalgia",
-      "source": "GamesNostalgia - Retrogaming Reviews, Gaming History and Guides",
-      "source_type": "news",
-      "feed": "https://gamesnostalgia.com/rss2.xml",
-      "link": "https://gamesnostalgia.net/game/championship-manager",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:32 UTC"
-    },
-    {
-      "headline": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/we-are-reviewing-it-internally-persona-1-and-2-remakes-officially-being-weighed-up-by-atlus",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-07 13:30 UTC"
-    },
-    {
-      "headline": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:30 UTC"
-    },
-    {
-      "headline": "Mario & Luigi Brothership Recomp is Out AND Updated!",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=dkGg34PcMac",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:30 UTC",
-      "views": 14343
-    },
-    {
-      "headline": "Simple 1500 Series: The Sniper",
-      "source": "YouTube: Gary",
-      "source_type": "youtube",
-      "feed": "youtube:UC202eItEazdvnMRK09RTtaw",
-      "link": "https://www.youtube.com/shorts/z9pUyKjKJJQ",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 13:27 UTC",
-      "views": 1453
     }
   ]
 }
