@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 02:21:42 UTC",
+  "last_updated": "2026-12-21 02:35:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2885,6 +2885,25 @@
       "timestamp": "2026-12-20 14:39 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754247470",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 14:34 UTC"
+    },
+    {
       "headline": "Witcher 4 questions answered - we chat to CDPR about Geralt, Lady Gaga + More | FPS #111",
       "source": "Podcast: Friends Per Second",
       "source_type": "podcast",
@@ -3584,6 +3603,27 @@
       ],
       "match_score": 100,
       "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 12:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4, Cowboy Bebop and Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754243094",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "Cowboy Bebop",
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -142654,25 +142694,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-07 02:40 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753253408",
-      "matched_game": "Devil May Cry",
-      "matched_games": [
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-07 02:21 UTC"
     }
   ]
 }
