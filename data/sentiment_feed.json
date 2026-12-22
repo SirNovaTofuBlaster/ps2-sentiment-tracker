@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-22 07:07:39 UTC",
+  "last_updated": "2026-12-22 07:21:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754355297",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 06:32 UTC"
+    },
     {
       "headline": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
       "source": "Nintendo Life",
@@ -569,18 +588,19 @@
       "timestamp": "2026-12-22 01:06 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Reign of Fire and War of the Monsters",
+      "headline": "Thread on /v/ naming G-Force, War of the Monsters and Reign of Fire",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754342227",
-      "matched_game": "Reign of Fire",
+      "matched_game": "G-Force",
       "matched_games": [
-        "Reign of Fire",
-        "War of the Monsters"
+        "G-Force",
+        "War of the Monsters",
+        "Reign of Fire"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
