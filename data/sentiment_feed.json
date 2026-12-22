@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 06:26:38 UTC",
+  "last_updated": "2026-12-22 06:54:15 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1145,14 +1145,15 @@
       "timestamp": "2026-12-21 22:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow Hearts",
+      "headline": "Thread on /v/ naming Shadow Hearts and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754335731",
       "matched_game": "Shadow Hearts",
       "matched_games": [
-        "Shadow Hearts"
+        "Shadow Hearts",
+        "God of War"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2814,7 +2815,7 @@
       "timestamp": "2026-12-21 18:25 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Viewtiful Joe, Devil May Cry 3: Dante's Awakening, Resident Evil 4 and 2 more",
+      "headline": "Thread on /v/ naming Viewtiful Joe, Tony Hawk Underground, Devil May Cry 3: Dante's Awakening and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -2822,6 +2823,7 @@
       "matched_game": "Viewtiful Joe",
       "matched_games": [
         "Viewtiful Joe",
+        "Tony Hawk Underground",
         "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
         "Nightmare of Druaga",
@@ -140620,42 +140622,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 06:58 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753333314",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 06:41 UTC"
-    },
-    {
-      "headline": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 06:29 UTC"
     }
   ]
 }
