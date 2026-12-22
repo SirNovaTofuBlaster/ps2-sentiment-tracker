@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 20:27:05 UTC",
+  "last_updated": "2026-12-22 20:35:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -728,6 +728,26 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-22 18:39 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry and Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754384191",
+      "matched_game": "Devil May Cry",
+      "matched_games": [
+        "Devil May Cry",
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 18:39 UTC"
     },
@@ -21142,7 +21162,7 @@
       "timestamp": "2026-12-19 23:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 1 more",
+      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 2 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -21152,7 +21172,8 @@
         "Alone in the Dark",
         "Fatal Frame",
         "Resident Evil Code: Veronica X",
-        "Run Like Hell: Hunt or Be Hunted"
+        "Run Like Hell: Hunt or Be Hunted",
+        "Silent Hill 4: The Room"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -138894,59 +138915,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 20:37 UTC"
-    },
-    {
-      "headline": "Everything new in Marathon Symbiosis update",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/marathon-symbiosis-update-patch-notes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 20:31 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming The Sims",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12975984",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 20:30 UTC"
-    },
-    {
-      "headline": "GTA 6 Spoilercast - Kinda Funny Gamescast",
-      "source": "Podcast: Kinda Funny Gamescast: Video Game Podcast",
-      "source_type": "podcast",
-      "feed": "https://feeds.megaphone.fm/ROOSTER3727935380",
-      "link": "https://clrtpod.com/m/pscrb.fm/rss/p/arttrk.com/p/2D5E6/mgln.ai/e/1246/traffic.megaphone.fm/TBIEA8134998125.mp3",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 20:28 UTC"
     }
   ]
 }
