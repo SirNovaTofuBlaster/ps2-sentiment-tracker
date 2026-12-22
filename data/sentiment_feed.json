@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 13:09:52 UTC",
+  "last_updated": "2026-12-22 13:22:58 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -141,6 +141,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-22 12:33 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Unreal Tournament",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754365336",
+      "matched_game": "Unreal Tournament",
+      "matched_games": [
+        "Unreal Tournament"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 12:32 UTC"
     },
     {
       "headline": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026",
@@ -3524,7 +3543,7 @@
         "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -140431,75 +140450,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 13:23 UTC"
-    },
-    {
-      "headline": "My Boyfriend Is Playing GTA 6 Wrong, And It’s Making Me Want To Commit Real Crimes",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/my-boyfriend-is-playing-gta-6-wrong-and-its-making-me-want-to-commit-real-crimes/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:21 UTC"
-    },
-    {
-      "headline": "127: A Very eXy Christmas Argument ft. Frankie Ward and Alex Spencer",
-      "source": "Podcast: Press X to Continue",
-      "source_type": "podcast",
-      "feed": "https://audioboom.com/channels/5144387.rss",
-      "link": "https://audioboom.com/posts/8990054",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:17 UTC"
-    },
-    {
-      "headline": "Phasmophobia - Edgefield Rework Launch Trailer | PS5 & PS VR2 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=6b78t_yCD-c",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:15 UTC",
-      "views": 41723
-    },
-    {
-      "headline": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 35,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:09 UTC"
     }
   ]
 }
