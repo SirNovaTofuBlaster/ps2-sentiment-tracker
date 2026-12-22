@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 06:58:29 UTC",
+  "last_updated": "2026-12-22 07:07:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 35,
       "hype": 0,
       "timestamp": "2026-12-22 06:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Okami",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754355052",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 06:23 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -118,6 +137,26 @@
       "matched_game": "Backyard Baseball",
       "matched_games": [
         "Backyard Baseball"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 03:35 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Xena: Warrior Princess and Metal Gear Solid 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754349060",
+      "matched_game": "Xena: Warrior Princess",
+      "matched_games": [
+        "Xena: Warrior Princess",
+        "Metal Gear Solid 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1363,18 +1402,18 @@
       "timestamp": "2026-12-21 22:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Aeon Flux and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Aeon Flux",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754333217",
-      "matched_game": "Aeon Flux",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Aeon Flux",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Aeon Flux"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2832,19 +2871,19 @@
       "timestamp": "2026-12-21 18:25 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Viewtiful Joe, Tony Hawk Underground, Devil May Cry 3: Dante's Awakening and 3 more",
+      "headline": "Thread on /v/ naming Tony Hawk Underground, Devil May Cry 3: Dante's Awakening, Resident Evil 4 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754320603",
-      "matched_game": "Viewtiful Joe",
+      "matched_game": "Tony Hawk Underground",
       "matched_games": [
-        "Viewtiful Joe",
         "Tony Hawk Underground",
         "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
         "Nightmare of Druaga",
-        "God Hand"
+        "God Hand",
+        "Viewtiful Joe"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -140566,79 +140605,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 07:30 UTC"
-    },
-    {
-      "headline": "Thread on /vst/ naming Dark Angel",
-      "source": "4chan /vst/",
-      "source_type": "4chan",
-      "feed": "4chan:vst",
-      "link": "https://boards.4chan.org/vst/thread/2535902",
-      "matched_game": "Dark Angel",
-      "matched_games": [
-        "Dark Angel"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 07:01 UTC"
-    },
-    {
-      "headline": "Let it Die: Inferno - Infinity Season Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=eNfiF1KbytY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 07:00 UTC",
-      "views": 47884
-    },
-    {
-      "headline": "Keith's gaming mags - Mid-1995 Pt.1 - Ultimate Future Games",
-      "source": "Podcast: Arcade Attack Retro Gaming Podcast",
-      "source_type": "podcast",
-      "feed": "https://feed.podbean.com/arcadeattackpodcast/feed.xml",
-      "link": "https://arcadeattackpodcast.podbean.com/e/mid-90s-mags-pt-1-new/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 07:00 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming The Arcade",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12973997",
-      "matched_game": "The Arcade",
-      "matched_games": [
-        "The Arcade"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 06:58 UTC"
     }
   ]
 }
