@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 19:37:45 UTC",
+  "last_updated": "2026-12-22 19:51:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -39,6 +39,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 19:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754387185",
+      "matched_game": "Kingdom Hearts II",
+      "matched_games": [
+        "Kingdom Hearts II"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 19:26 UTC"
     },
     {
       "headline": "The Best Video Game Characters Of 2026",
@@ -138804,82 +138823,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 19:53 UTC"
-    },
-    {
-      "headline": "\"mipc\" -- Now up to 4 players can play The Secret of Monkey Island!",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55384479",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 19:50 UTC"
-    },
-    {
-      "headline": "Fallout Shelter: The Experiment estrena tráiler, presenta los Refugios 66 y 99 y confirma fecha de estreno",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/fallout-shelter/115634/fallout-shelter-the-experiment-estrena-trailer-refugios-66-y-99-fecha-de-estreno",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 19:44 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life, Resident Evil 4, Silent Hill 2 and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753369302",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life",
-        "Resident Evil 4",
-        "Silent Hill 2",
-        "Alone in the Dark",
-        "Test Drive"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 19:43 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753368886",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 19:37 UTC"
     }
   ]
 }
