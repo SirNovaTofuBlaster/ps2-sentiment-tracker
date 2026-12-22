@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 11:46:13 UTC",
+  "last_updated": "2026-12-22 11:55:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1637,15 +1637,13 @@
       "views": 851
     },
     {
-      "headline": "Thread on /v/ naming SpongeBob SquarePants: Battle for Bikini Bottom, Final Fantasy X, Devil May Cry 3: Dante's Awakening and 9 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Tom Clancy's Splinter Cell Chaos Theory, TimeSplitters: Future Perfect and 9 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754352393",
-      "matched_game": "SpongeBob SquarePants: Battle for Bikini Bottom",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
-        "SpongeBob SquarePants: Battle for Bikini Bottom",
-        "Final Fantasy X",
         "Devil May Cry 3: Dante's Awakening",
         "Tom Clancy's Splinter Cell Chaos Theory",
         "TimeSplitters: Future Perfect",
@@ -1655,10 +1653,12 @@
         "We Love Katamari",
         "Resident Evil 4",
         "Guitar Hero",
-        "God of War"
+        "God of War",
+        "SpongeBob SquarePants: Battle for Bikini Bottom",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2908,18 +2908,19 @@
       "timestamp": "2026-12-21 22:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God of War and Shadow Hearts",
+      "headline": "Thread on /v/ naming Final Fantasy X, Shadow Hearts and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754335731",
-      "matched_game": "God of War",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "God of War",
-        "Shadow Hearts"
+        "Final Fantasy X",
+        "Shadow Hearts",
+        "God of War"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -140995,23 +140996,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 11:59 UTC"
-    },
-    {
-      "headline": "Atualização da PlayStation Portal leva jogos na nuvem às contas de crianças",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/atualizacao-da-playstation-portal-leva-jogos-na-nuvem-as-contas-de-criancas",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:47 UTC"
     }
   ]
 }
