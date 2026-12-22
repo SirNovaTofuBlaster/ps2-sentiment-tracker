@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 12:44:11 UTC",
+  "last_updated": "2026-12-22 12:53:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -16,6 +16,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-22 12:40 UTC"
+    },
+    {
+      "headline": "Thread on /vg/ naming Deus Ex",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/591942593",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 12:40 UTC"
     },
@@ -2003,7 +2022,7 @@
       "views": 852
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Tom Clancy's Splinter Cell Chaos Theory, TimeSplitters: Future Perfect and 10 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Tom Clancy's Splinter Cell Chaos Theory, TimeSplitters: Future Perfect and 11 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -2021,6 +2040,7 @@
         "Guitar Hero",
         "God of War",
         "Deus Ex",
+        "Okami",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
         "Final Fantasy X"
       ],
@@ -4480,19 +4500,19 @@
       "timestamp": "2026-12-21 19:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts, SpongeBob SquarePants: Battle for Bikini Bottom, Gauntlet: Dark Legacy and 3 more",
+      "headline": "Thread on /v/ naming Destroy All Humans!, SpongeBob SquarePants: Battle for Bikini Bottom, Gauntlet: Dark Legacy and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754323806",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Destroy All Humans!",
       "matched_games": [
-        "Kingdom Hearts",
+        "Destroy All Humans!",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
         "Gauntlet: Dark Legacy",
-        "Destroy All Humans!",
         "Persona 3",
-        "Odin Sphere"
+        "Odin Sphere",
+        "Kingdom Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -140845,83 +140865,6 @@
       "sentiment": 35,
       "hype": 0,
       "timestamp": "2026-12-08 12:55 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Baldur's Gate: Dark Alliance 2, Okami, Resident Evil 4 and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753346362",
-      "matched_game": "Baldur's Gate: Dark Alliance 2",
-      "matched_games": [
-        "Baldur's Gate: Dark Alliance 2",
-        "Okami",
-        "Resident Evil 4",
-        "Final Fantasy XII",
-        "Urban Reign"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 12:49 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X and Deus Ex",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753346301",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 12:48 UTC"
-    },
-    {
-      "headline": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 12:45 UTC"
-    },
-    {
-      "headline": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 12:45 UTC"
     }
   ]
 }
