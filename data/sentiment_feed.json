@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-22 07:55:09 UTC",
+  "last_updated": "2026-12-22 08:05:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming LEGO Batman",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/591928139",
+      "matched_game": "LEGO Batman",
+      "matched_games": [
+        "LEGO Batman"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 08:02 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Spider-Man",
       "source": "4chan /v/",
@@ -273,15 +292,15 @@
       "timestamp": "2026-12-22 03:35 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Xena: Warrior Princess and Metal Gear Solid 2",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2 and Xena: Warrior Princess",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754349060",
-      "matched_game": "Xena: Warrior Princess",
+      "matched_game": "Metal Gear Solid 2",
       "matched_games": [
-        "Xena: Warrior Princess",
-        "Metal Gear Solid 2"
+        "Metal Gear Solid 2",
+        "Xena: Warrior Princess"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1327,15 +1346,15 @@
       "timestamp": "2026-12-21 22:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow Hearts and God of War",
+      "headline": "Thread on /v/ naming God of War and Shadow Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754335731",
-      "matched_game": "Shadow Hearts",
+      "matched_game": "God of War",
       "matched_games": [
-        "Shadow Hearts",
-        "God of War"
+        "God of War",
+        "Shadow Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1399,6 +1418,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-21 22:24 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Splinter Cell",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754334274",
+      "matched_game": "Splinter Cell",
+      "matched_games": [
+        "Splinter Cell"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 22:23 UTC"
     },
     {
       "headline": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
@@ -3662,6 +3700,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-21 17:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754316691",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-21 17:15 UTC"
     },
@@ -140671,26 +140728,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 08:07 UTC"
-    },
-    {
-      "headline": "How will this dinosaur adventure end? | Lost Eden - first playthrough (pt2 end)",
-      "source": "YouTube: PeteDorr",
-      "source_type": "youtube",
-      "feed": "youtube:UCeTvRtfRFyWXdO_ZbyArPjA",
-      "link": "https://www.youtube.com/watch?v=zFWoMJzh44Q",
-      "matched_game": "Dinosaur Adventure",
-      "matched_games": [
-        "Dinosaur Adventure"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 08:00 UTC",
-      "views": 3038
     }
   ]
 }
