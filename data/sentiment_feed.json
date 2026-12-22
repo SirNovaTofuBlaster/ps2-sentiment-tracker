@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 05:28:37 UTC",
+  "last_updated": "2026-12-22 05:56:21 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -56,15 +56,16 @@
       "timestamp": "2026-12-22 04:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill: Shattered Memories and Indigo Prophecy",
+      "headline": "Thread on /v/ naming Max Payne, Indigo Prophecy and Silent Hill: Shattered Memories",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754348858",
-      "matched_game": "Silent Hill: Shattered Memories",
+      "matched_game": "Max Payne",
       "matched_games": [
-        "Silent Hill: Shattered Memories",
-        "Indigo Prophecy"
+        "Max Payne",
+        "Indigo Prophecy",
+        "Silent Hill: Shattered Memories"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -108,6 +109,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-22 03:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Cowboy Bebop, Way of the Samurai and We Love Katamari",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754348634",
+      "matched_game": "Cowboy Bebop",
+      "matched_games": [
+        "Cowboy Bebop",
+        "Way of the Samurai",
+        "We Love Katamari"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 03:25 UTC"
     },
     {
       "headline": "Thread on /v/ naming Ape Escape 3",
@@ -708,6 +730,25 @@
       "hype": 0,
       "timestamp": "2026-12-22 00:00 UTC",
       "views": 11606
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754339092",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 23:57 UTC"
     },
     {
       "headline": "The Half-Life 3 subreddit has gone feral",
@@ -2359,20 +2400,20 @@
       "timestamp": "2026-12-21 18:59 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Thing, Kingdom Hearts II, Monster Hunter and 1 more",
+      "headline": "Thread on /v/ naming Kingdom Hearts II, Monster Hunter, Kingdom Hearts and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754322493",
-      "matched_game": "The Thing",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "The Thing",
         "Kingdom Hearts II",
         "Monster Hunter",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "The Thing"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2663,18 +2704,21 @@
       "timestamp": "2026-12-21 18:25 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Devil May Cry 3: Dante's Awakening",
+      "headline": "Thread on /v/ naming Viewtiful Joe, Devil May Cry 3: Dante's Awakening, Resident Evil 4 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754320603",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Viewtiful Joe",
       "matched_games": [
+        "Viewtiful Joe",
+        "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
-        "Devil May Cry 3: Dante's Awakening"
+        "Nightmare of Druaga",
+        "God Hand"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -140631,62 +140675,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 06:00 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Final Fantasy X, Final Fantasy X-2, The Bouncer and 1 more",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12973968",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Final Fantasy X-2",
-        "The Bouncer",
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 05:52 UTC"
-    },
-    {
-      "headline": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 05:51 UTC"
-    },
-    {
-      "headline": "GameStop Relists Game Informer Vault On eBay After Policy Violation, Immediately Hits $100 Million Again",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/gamestop-relists-game-informer-vault-on-ebay-after-policy-violation-immediately-hits-100-million-again-2001005696",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 05:51 UTC"
     }
   ]
 }
