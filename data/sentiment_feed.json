@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 11:13:54 UTC",
+  "last_updated": "2026-12-22 11:41:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -209,6 +209,25 @@
       "timestamp": "2026-12-22 10:47 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754362198",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 10:43 UTC"
+    },
+    {
       "headline": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
       "source": "Rock Paper Shotgun Latest Articles Feed",
       "source_type": "news",
@@ -241,6 +260,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-22 10:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754361938",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 10:33 UTC"
     },
     {
       "headline": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
@@ -565,7 +603,7 @@
         "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -784,6 +822,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 08:38 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754358693",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 08:35 UTC"
     },
     {
       "headline": "Solución Wordle en español y tildes hoy 22 de diciembre y pistas a la palabra oculta",
@@ -1296,7 +1353,7 @@
       "views": 851
     },
     {
-      "headline": "Thread on /v/ naming SpongeBob SquarePants: Battle for Bikini Bottom and Final Fantasy X",
+      "headline": "Thread on /v/ naming SpongeBob SquarePants: Battle for Bikini Bottom, Final Fantasy X, Devil May Cry 3: Dante's Awakening and 9 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1304,7 +1361,17 @@
       "matched_game": "SpongeBob SquarePants: Battle for Bikini Bottom",
       "matched_games": [
         "SpongeBob SquarePants: Battle for Bikini Bottom",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Devil May Cry 3: Dante's Awakening",
+        "Tom Clancy's Splinter Cell Chaos Theory",
+        "TimeSplitters: Future Perfect",
+        "Need for Speed Most Wanted",
+        "Star Wars Battlefront II",
+        "Shadow of the Colossus",
+        "We Love Katamari",
+        "Resident Evil 4",
+        "Guitar Hero",
+        "God of War"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1539,16 +1606,16 @@
       "views": 566
     },
     {
-      "headline": "Thread on /v/ naming Max Payne, Indigo Prophecy and Silent Hill: Shattered Memories",
+      "headline": "Thread on /v/ naming Indigo Prophecy, Silent Hill: Shattered Memories and Max Payne",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754348858",
-      "matched_game": "Max Payne",
+      "matched_game": "Indigo Prophecy",
       "matched_games": [
-        "Max Payne",
         "Indigo Prophecy",
-        "Silent Hill: Shattered Memories"
+        "Silent Hill: Shattered Memories",
+        "Max Payne"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -140712,135 +140779,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 11:41 UTC"
-    },
-    {
-      "headline": "Marvel's Iron Man ha usado IA generativa en su desarrollo, confirma su página oficial de Steam",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026342011/marvels-iron-man-ha-usado-ia-generativa-en-su-desarrollo-confirma-su-pagina-oficial-de-steam/",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:32 UTC"
-    },
-    {
-      "headline": "Back 4 Blood 2 Seemingly Real, Beta Test for PC Spotted",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:30 UTC"
-    },
-    {
-      "headline": "Nvidia GPU Vulnerabiilty Brings Down One Of The World’s Biggest Cloud Networks, And Umamusume With It",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/nvidia-gpu-vulnerability-cygames-umamusume-pretty-derby-offline-hack-2001005694",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:30 UTC"
-    },
-    {
-      "headline": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:30 UTC"
-    },
-    {
-      "headline": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 35,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Teenage Mutant Ninja Turtles, Okami, Marvel vs. Capcom 2 and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753342350",
-      "matched_game": "Teenage Mutant Ninja Turtles",
-      "matched_games": [
-        "Teenage Mutant Ninja Turtles",
-        "Okami",
-        "Marvel vs. Capcom 2",
-        "God Hand",
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:14 UTC"
-    },
-    {
-      "headline": "Earth64 Turns Any Real-Life Location Into A Super Mario 64 Level",
-      "source": "Retro Dodo",
-      "source_type": "news",
-      "feed": "https://retrododo.com/feed/",
-      "link": "https://retrododo.com/earth64-turns-any-real-life-location-into-a-super-mario-64-level/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 11:13 UTC"
     }
   ]
 }
