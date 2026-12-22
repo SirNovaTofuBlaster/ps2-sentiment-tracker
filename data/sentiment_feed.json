@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 09:03:48 UTC",
+  "last_updated": "2026-12-22 09:15:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -266,6 +266,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 07:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754357489",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 07:48 UTC"
     },
     {
       "headline": "Thread on /v/ naming Monster Hunter",
@@ -140736,51 +140755,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 09:19 UTC"
-    },
-    {
-      "headline": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/batman-knightfall-part-1-streaming-hbo-max-bane-dark-knight-rises/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 09:04 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Tekken 4, Tekken 5, SSX 3 and 7 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753338063",
-      "matched_game": "Tekken 4",
-      "matched_games": [
-        "Tekken 4",
-        "Tekken 5",
-        "SSX 3",
-        "Avatar: The Last Airbender",
-        "Guilty Gear XX: Accent Core plus",
-        "Soul Calibur 2",
-        "Soul Calibur 3",
-        "SoulCalibur II",
-        "Dead or Alive 2",
-        "Crazy Taxi"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 09:03 UTC"
     }
   ]
 }
