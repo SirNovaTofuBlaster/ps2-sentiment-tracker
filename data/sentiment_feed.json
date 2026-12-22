@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 23:43:53 UTC",
+  "last_updated": "2026-12-22 00:11:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1705,19 +1705,19 @@
       "timestamp": "2026-12-21 18:24 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Area 51, Half-Life and Destroy All Humans!",
+      "headline": "Thread on /v/ naming Destroy All Humans!, Area 51 and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754320367",
-      "matched_game": "Area 51",
+      "matched_game": "Destroy All Humans!",
       "matched_games": [
+        "Destroy All Humans!",
         "Area 51",
-        "Half-Life",
-        "Destroy All Humans!"
+        "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -7084,21 +7084,22 @@
       "timestamp": "2026-12-21 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Silent Hill 2, Miami Vice and 2 more",
+      "headline": "Thread on /v/ naming King Arthur, Miami Vice, Grand Theft Auto: San Andreas and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754283646",
-      "matched_game": "Deus Ex",
+      "matched_game": "King Arthur",
       "matched_games": [
-        "Deus Ex",
-        "Silent Hill 2",
+        "King Arthur",
         "Miami Vice",
         "Grand Theft Auto: San Andreas",
-        "The Hulk"
+        "The Hulk",
+        "Deus Ex",
+        "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -140895,77 +140896,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 00:13 UTC"
-    },
-    {
-      "headline": "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/youre-losing-money-in-gta-6-if-you-dont-do-yasmani-and-tyrones-jobs-2001005637",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 00:00 UTC"
-    },
-    {
-      "headline": "Where Winds Meet × Michelle Yeoh - The Way of \"Xia\" Teaser | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=iVRU8tVoqZs",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 00:00 UTC",
-      "views": 63735
-    },
-    {
-      "headline": "Por qué los fans creen que Spider-Man: Beyond the Spider-Verse adelanta un cruce con el UCM tras conectar con Brand New Day",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/spider-man-beyond-the-spider-verse/115618/por-que-los-fans-creen-que-spider-man-beyond-the-spider-verse-adelanta-un-cruce-con-el-ucm-tras-cone",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 23:53 UTC"
-    },
-    {
-      "headline": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-07 23:45 UTC"
     }
   ]
 }
