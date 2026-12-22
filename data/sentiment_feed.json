@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 02:13:05 UTC",
+  "last_updated": "2026-12-22 02:21:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -90,15 +90,15 @@
       "timestamp": "2026-12-22 01:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Indigo Prophecy and Devil May Cry",
+      "headline": "Thread on /v/ naming Devil May Cry and Indigo Prophecy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754343269",
-      "matched_game": "Indigo Prophecy",
+      "matched_game": "Devil May Cry",
       "matched_games": [
-        "Indigo Prophecy",
-        "Devil May Cry"
+        "Devil May Cry",
+        "Indigo Prophecy"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -842,18 +842,19 @@
       "timestamp": "2026-12-21 22:06 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Guilty Gear Isuka and Devil May Cry",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Guilty Gear Isuka and Devil May Cry",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754333283",
-      "matched_game": "Guilty Gear Isuka",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
         "Guilty Gear Isuka",
         "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4214,21 +4215,25 @@
       "timestamp": "2026-12-21 15:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming DJ Hero, Guitar Hero, Rock Band and 2 more",
+      "headline": "Thread on /v/ naming Devil May Cry, God Hand, Resident Evil 4 and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754310282",
-      "matched_game": "DJ Hero",
+      "matched_game": "Devil May Cry",
       "matched_games": [
+        "Devil May Cry",
+        "God Hand",
+        "Resident Evil 4",
+        "Forever Kingdom",
         "DJ Hero",
         "Guitar Hero",
         "Rock Band",
-        "Resident Evil 4",
-        "Forever Kingdom"
+        "Persona 3",
+        "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -7156,6 +7161,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-21 06:57 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Van Helsing",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754292942",
+      "matched_game": "Van Helsing",
+      "matched_games": [
+        "Van Helsing"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 06:23 UTC"
     },
     {
       "headline": "Thread on /vr/ naming Tokyo Xtreme Racer and Max Payne",
@@ -140717,23 +140741,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-08 02:24 UTC"
-    },
-    {
-      "headline": "Onimusha: Way of the Sword sales top two million",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 02:15 UTC"
     }
   ]
 }
