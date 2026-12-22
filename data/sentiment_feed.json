@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 13:41:05 UTC",
+  "last_updated": "2026-12-22 13:50:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2322,15 +2322,13 @@
       "views": 852
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Okami, Winx Club and 12 more",
+      "headline": "Thread on /v/ naming Winx Club, SpongeBob SquarePants: Battle for Bikini Bottom, Final Fantasy X and 12 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754352393",
-      "matched_game": "Deus Ex",
+      "matched_game": "Winx Club",
       "matched_games": [
-        "Deus Ex",
-        "Okami",
         "Winx Club",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
         "Final Fantasy X",
@@ -2343,10 +2341,12 @@
         "We Love Katamari",
         "Resident Evil 4",
         "Guitar Hero",
-        "God of War"
+        "God of War",
+        "Deus Ex",
+        "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -7374,16 +7374,17 @@
       "timestamp": "2026-12-21 15:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Area 51 and Half-Life",
+      "headline": "Thread on /v/ naming Grand Theft Auto: Liberty City Stories, Area 51, Half-Life and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754309670",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Grand Theft Auto: Liberty City Stories",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto: Liberty City Stories",
         "Area 51",
-        "Half-Life"
+        "Half-Life",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -140496,43 +140497,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-08 13:58 UTC"
-    },
-    {
-      "headline": "Paper Mario: The Origami King Recomp Out NOW and GOOD",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=leaIPDShhvA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:45 UTC",
-      "views": 7126
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753348809",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-08 13:45 UTC"
     }
   ]
 }
