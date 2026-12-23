@@ -27,11 +27,14 @@ from urllib.parse import quote
 import requests
 from rapidfuzz import fuzz
 
+import ebay_prices   # only its rules for telling which spellings are one game: no key is read and eBay is not asked
+
 ROOT = Path(__file__).parent
 DATA_DIR = ROOT / "data"
 SNAPSHOT_PATH = DATA_DIR / "sentiment_feed.json"
 DEMAND_PATH = DATA_DIR / "demand.json"
 PRICES_PATH = DATA_DIR / "prices" / "latest.json"   # read only: numbers from eBay
+AUDIT_PATH = DATA_DIR / "prices" / "audit.json"     # read only: which spelling stands for a merged one
 WIKI_CHECKS_PATH = DATA_DIR / "wiki_checks.json"    # title -> what its Wikipedia article says
 WIKI_MAP_PATH = DATA_DIR / "wiki_titles.json"       # PS2 title -> resolved Wikipedia article
 WIKI_OVERRIDES_PATH = ROOT / "wiki_overrides.json"  # hand-curated fixes, committed
@@ -179,6 +182,39 @@ def feed_stats(items, now):
                 row["youtube_views"] += views
                 row["youtube_videos"] += 1
     return stats, any_views
+
+
+def price_finder(games, audit, pinned):
+    """A function giving the latest.json entry for a title as the feed spells it, or None. The price job
+    files a game under one title: its library spelling, the pinned one ("Shin Megami Tensei: Persona 4" for
+    "Persona 4"), or the spelling it stands for since duplicates were merged (audit.json: "keeper"). Looked up
+    by the exact title alone, those games silently had no eBay signal (4 of the 60 ranked on 2026-12-23)."""
+    games = {title: entry for title, entry in games.items() if isinstance(entry, dict)}
+    plain = {title: entry for title, entry in games.items() if entry.get("kind") not in ("console", "edition")}
+    by_key, by_name = {}, {}
+    for title, entry in plain.items():
+        by_key.setdefault(ebay_prices.key_of(title), entry)
+        by_name.setdefault(ebay_prices.search_terms(title)[0], entry)
+    for game in pinned:
+        entry = by_key.get(game["key"])
+        if entry is not None:
+            by_name.setdefault(game["search"], entry)
+    spellings = audit.get("spellings") if isinstance(audit.get("spellings"), dict) else {}
+
+    def find(title):
+        kept = spellings.get(title)
+        keeper = kept.get("keeper") if isinstance(kept, dict) else None
+        return (games.get(title) or by_key.get(ebay_prices.key_of(title))
+                or by_name.get(ebay_prices.search_terms(title)[0]) or plain.get(keeper))
+    return find
+
+
+def pinned_games():
+    """The watchlist's pinned games; none when it cannot be read (the price job reports that itself)."""
+    try:
+        return ebay_prices.load_watchlist()[0]
+    except ebay_prices.EbayError:
+        return []
 
 
 def ebay_change(entry):
@@ -366,7 +402,7 @@ def build_demand():
     if not stats:
         print("No matched games in the snapshot; nothing to rank.")
         return
-    prices = load_json(PRICES_PATH, {}).get("games", {})
+    prices = price_finder(load_json(PRICES_PATH, {}).get("games", {}), load_json(AUDIT_PATH, {}), pinned_games())
     ranked = sorted(stats, key=lambda t: (-stats[t]["mentions"], t))
     wanted = ranked[:MAX_TITLES]
     # Articles are read for the games named in the last day first (the dashboard's "rare" list needs
@@ -392,7 +428,7 @@ def build_demand():
             row = {"title": title, "mentions": stats[title]["mentions"], "recent": stats[title]["recent"],
                    "prior": stats[title]["prior"], "sources": set(stats[title]["sources"]),
                    "youtube_views": stats[title]["youtube_views"], "youtube_videos": stats[title]["youtube_videos"],
-                   "ebay_change_pct": ebay_change(prices.get(title)), "article": None, "url": None,
+                   "ebay_change_pct": ebay_change(prices(title)), "article": None, "url": None,
                    "views_30d": None, "trend_pct": None}
             article = usable_article(title, checks, resolved, overrides)
             if article and article in used_articles:

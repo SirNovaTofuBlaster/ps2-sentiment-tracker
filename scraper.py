@@ -72,6 +72,13 @@ CEILING_HARD_MAX = 80000
 TIMESTAMP_FORMAT = "%Y-%m-%d %H:%M UTC"
 FETCH_TIME_BUDGET = 600  # seconds from the first extra feed; YouTube/podcast feeds not reached by then wait
 HOST_FAILURE_LIMIT = 3  # consecutive YouTube/podcast host-level failures skip the rest of that host
+# ...but a host that answers at once with a server error (YouTube's 503s, which on some nights hit about a third of the
+# requests at random) costs no time, so it takes this many in a row: at 3, one bad patch skipped 120 of 125 channels.
+HOST_ERROR_LIMIT = 10
+# Reddit turning GitHub's servers away (HTTP 401/403/404 for every address, since 2026-11-17): after this many refusals in
+# a run that Reddit has not answered once, the rest are not sent. Eleven requests a minute apart were ten minutes an hour.
+REDDIT_BLOCKED_AFTER = 2
+REDDIT_BLOCKED_CODES = {401, 403, 404}
 POLL_TOLERANCE = timedelta(minutes=20)  # at most this early, and at most a twentieth of the interval
 # How often each source type may be fetched (feeds.json "poll_every_hours"): a quarter or half
 # of an hour, or whole hours from 1 to 24. scrape_loop.py keeps the scraper running and starts
@@ -1630,6 +1637,12 @@ def host_is_down(e):
     return response is not None and (response.status_code >= 500 or response.status_code == 429)
 
 
+def host_is_erroring(e):
+    """The host did answer, at once, with a server error (5xx): cheap to ask again, unlike a timeout."""
+    response = getattr(e, "response", None)
+    return response is not None and response.status_code >= 500
+
+
 def newest_by_key(feed, job):
     """Newest dated entry per source key in a fetched feed."""
     newest = {}
@@ -1809,7 +1822,7 @@ def run_scraper():
 
     items = []
     core_failures = extra_failures = skipped = 0
-    host_failures = defaultdict(int)
+    host_failures, host_errors = defaultdict(int), defaultdict(int)
     fetched_types = set()
     with requests.Session() as session:
         session.headers["User-Agent"] = USER_AGENT
@@ -1822,7 +1835,9 @@ def run_scraper():
         print(f"Scanning {len(due_jobs)} of {len(jobs)} feeds (due now: {', '.join(t for t in SOURCE_TYPES if t in due)}) "
               f"against PS2 titles ({matcher.summary()})...")
         extras_started = None  # the time budget is for the extras: Reddit's waits don't use it up
-        reddit_refused = False  # Reddit said "too many requests" even after waiting: ask no more this run
+        reddit_refused = False  # Reddit said "too many requests" even after waiting, or turns us away: ask no more this run
+        reddit_answered = False  # one Reddit feed was read this run
+        reddit_blocks, reddit_error, reddit_failures = 0, None, 0
         last_board_request = last_reddit_request = None
         for job in due_jobs:
             url, core = job["url"], job["type"] in CORE_TYPES
@@ -1835,9 +1850,13 @@ def run_scraper():
                 continue
             if job["type"] == "reddit" and reddit_refused:
                 core_failures += 1
-                print(f"  SKIPPED {url}: Reddit is limiting requests")
+                reddit_failures += 1
+                if reddit_error:   # turned away: these would have had the same answer, so they are not shown as working
+                    for src in job["sources"]:
+                        record_failure(status, source_key(src), reddit_error, now_text)
+                print(f"  SKIPPED {url}: Reddit is {'turning us away' if reddit_error else 'limiting requests'}")
                 continue
-            if not core and host_failures[host] >= HOST_FAILURE_LIMIT:
+            if not core and (host_failures[host] >= HOST_FAILURE_LIMIT or host_errors[host] >= HOST_ERROR_LIMIT):
                 skipped += 1
                 print(f"  SKIPPED {url}: {host} keeps failing")
                 continue
@@ -1863,18 +1882,29 @@ def run_scraper():
                     if feed.get("bozo") and not feed.entries:
                         raise ValueError("unreadable feed")
             except (requests.RequestException, ValueError) as e:
-                if job["type"] == "reddit" and getattr(getattr(e, "response", None), "status_code", None) == 429:
-                    reddit_refused = True
+                if job["type"] == "reddit":
+                    code = getattr(getattr(e, "response", None), "status_code", None)
+                    reddit_failures += 1
+                    reddit_blocks = reddit_blocks + 1 if code in REDDIT_BLOCKED_CODES else 0
+                    if code == 429:
+                        reddit_refused = True
+                    elif reddit_blocks >= REDDIT_BLOCKED_AFTER and not reddit_answered:
+                        reddit_refused, reddit_error = True, feed_error(e)
                 if core:
                     core_failures += 1
                 else:
                     extra_failures += 1
-                    host_failures[host] = host_failures[host] + 1 if host_is_down(e) else 0
+                    if host_is_erroring(e):
+                        host_errors[host] += 1
+                    else:
+                        host_failures[host] = host_failures[host] + 1 if host_is_down(e) else 0
+                        host_errors[host] = 0 if not host_is_down(e) else host_errors[host]
                 print(f"  FAILED {url}: {e}")
                 for src in job["sources"]:
                     record_failure(status, source_key(src), feed_error(e), now_text)
                 continue
-            host_failures[host] = 0
+            host_failures[host] = host_errors[host] = 0
+            reddit_answered = reddit_answered or job["type"] == "reddit"
             if feed is None:  # a board: scan_board() has already done the rest
                 items.extend(named)
                 print(f"  {len(named):3d} threads naming a game  {url}")
@@ -1891,7 +1921,14 @@ def run_scraper():
     # feeds' health, and when those two were tried, are kept even then: a site that refused us
     # is asked again after its usual interval, not at once. The extras' results are thrown away
     # with the run, so their status and clocks stay as they were and they are fetched again.
-    aborting = bool(core_jobs) and (not items or core_failures > len(core_jobs) // 2)
+    # Reddit turning every request away is one site's outage, not a failed run: the run is then judged on
+    # the news feeds alone (and not called off at all when none was due), so what the boards, channels
+    # and shows gave is kept and the loop does not sit out the wait it keeps for a failed round.
+    judged, judged_failures = len(core_jobs), core_failures
+    if reddit_refused and not reddit_answered:
+        judged -= sum(1 for job in core_jobs if job["type"] == "reddit")
+        judged_failures -= reddit_failures
+    aborting = judged > 0 and (not items or judged_failures > judged // 2)
     if aborting:
         core_keys = {source_key(src) for job in core_jobs for src in job["sources"]}
         status = {key: value for key, value in status.items() if key in core_keys}
@@ -1903,7 +1940,7 @@ def run_scraper():
     save_json_if_changed(POLL_STATE_PATH, polls, previous_polls)
     if aborting:
         raise SystemExit(
-            f"Aborting: {core_failures}/{len(core_jobs)} news/Reddit feeds failed and {len(items)} items were "
+            f"Aborting: {judged_failures}/{judged} news/Reddit feeds failed and {len(items)} items were "
             "collected; keeping the previous snapshot."
         )
     if not items:

@@ -74,9 +74,11 @@ def row_key(row):
 
     A 4chan row is the exception. Its headline is written by the scraper from the board and
     the games named ("Thread on /vr/ naming Ico"), so two threads about one game read the
-    same; when the thread was started is what tells them apart, and that never changes."""
+    same; when the thread was started is what tells them apart, and that never changes. The
+    headline is not part of it: it is written again whenever a reply names another game, and
+    until 2026-12-23 every rewrite was kept as a new mention of every game in the thread."""
     if row.get("t") == "4chan":
-        return (row["g"], row["s"], row["h"], row.get("d"))
+        return (row["g"], row["s"], row.get("d"))
     return (row["g"], row["s"], row["h"])
 
 
@@ -177,6 +179,20 @@ def archive_digital(items):
     return changed_total
 
 
+def without_repeats(rows):
+    """The rows with each 4chan mention kept once (its first row): those archived again under a
+    rewritten headline are dropped. Every other row is left exactly as it is."""
+    seen, kept = set(), []
+    for row in rows:
+        if isinstance(row, dict) and row.get("t") == "4chan" and {"g", "s", "h"} <= row.keys():
+            key = row_key(row)
+            if key in seen:
+                continue
+            seen.add(key)
+        kept.append(row)
+    return kept
+
+
 def archive():
     snapshot = load_json(SNAPSHOT_PATH, {})
     items = [i for i in snapshot.get("items", []) if isinstance(i, dict)]
@@ -194,10 +210,14 @@ def archive():
         return
 
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
-    added_total = 0
-    for month, new_rows in sorted(by_month.items()):
+    added_total = repeats_total = 0
+    kept_months = {path.stem for path in ARCHIVE_DIR.glob("20??-??.json")}
+    for month in sorted(set(by_month) | kept_months):
+        new_rows = by_month.get(month, [])
         path = ARCHIVE_DIR / f"{month}.json"
-        existing = load_json(path, [])
+        stored = load_json(path, [])
+        existing = without_repeats(stored)
+        repeats = len(stored) - len(existing)
         known = {row_key(r) for r in existing if isinstance(r, dict) and {"g", "s", "h"} <= r.keys()}
         added = []
         for row in new_rows:
@@ -206,15 +226,16 @@ def archive():
                 continue
             known.add(key)
             added.append(row)
-        if not added:
+        if not added and not repeats:
             continue
         merged = [r for r in existing if isinstance(r, dict)] + added
         merged.sort(key=lambda r: (r.get("d", ""), r.get("g", "")))
         write_json(path, merged)
         added_total += len(added)
-        print(f"  {month}: +{len(added)} ({len(merged)} total)")
+        repeats_total += repeats
+        print(f"  {month}: +{len(added)}" + (f", -{repeats} counted twice" if repeats else "") + f" ({len(merged)} total)")
 
-    if not added_total:
+    if not added_total and not repeats_total:
         print("No new PS2 game mentions." if digital_changed else "Nothing new to archive.")
         return
 

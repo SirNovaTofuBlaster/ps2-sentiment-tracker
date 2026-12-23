@@ -1024,13 +1024,16 @@
             badge.className = `text-xs border px-2 py-0.5 font-mono-custom ${TONES[tone]}`;
         }
 
-                async function fetchSentimentData() {
+        let visibilityWatched = false;
+        let feedIsReal = false;      // the feed on screen came from the site's own file, not from the sample below it
+        async function fetchSentimentData() {
             setBadge('Fetching JSON...', 'info');
 
             // Unsaved source edits survive a refresh; only the feed health is reloaded then. The sources and the feed are
             // fetched at the same time.
             const sourcesLoaded = feedConfig ? loadFeedStatus() : loadSources();
 
+            const before = feedIsReal ? { feedPartial, feedOmitted, feedOldest } : null;   // what is on screen now, if it is real
             let data = fallbackData;
             feedPartial = false;
             feedOmitted = {};
@@ -1052,7 +1055,15 @@
                     data = await response.json();
                 }
                 setBadge('Live GitHub JSON', 'success');
+                feedIsReal = true;
             } catch (error) {
+                if (before) {
+                    // A refresh that failed (no connection) must not swap the real feed for the made-up sample.
+                    ({ feedPartial, feedOmitted, feedOldest } = before);
+                    setBadge('Could not refresh: showing the last data', 'info');
+                    await sourcesLoaded;
+                    return;
+                }
                 console.warn('Could not load data/sentiment_feed.json. Falling back to mock dataset.', error);
                 setBadge('Fallback Mock Mode', 'info');
             }
@@ -1069,7 +1080,12 @@
             paintPaidSymbols();
             loadCrowd();        // the anonymous sharing account, if the visitor made one
             crowdSync(true);    // take in what another browser saved to the account, send what is new here
-            if (typeof document.addEventListener === 'function') document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') crowdSync(); });
+            if (!visibilityWatched && typeof document.addEventListener === 'function') {
+                visibilityWatched = true;      // once: REFRESH runs this function again
+                document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') crowdSync(); });
+                document.addEventListener('error', coverFailed, true);   // these two do not bubble: caught on the way down
+                document.addEventListener('load', coverLoaded, true);
+            }
             loadGachaState();   // coins, what is left in each machine and the prizes won
             registerServiceWorker();
             loadWikiChecks();   // Wikipedia's "collectible" verdicts; the list is drawn again when they arrive
@@ -1880,8 +1896,22 @@
            The two must stay in step: a test compares them on the whole PS2 library. */
         const ROMAN_NUMERALS = new Map(Object.entries({ ii: '2', iii: '3', iv: '4', vi: '6', vii: '7', viii: '8', ix: '9', xi: '11', xii: '12', xiii: '13' }));
 
+        // The same few thousand titles are asked for again and again (over half a second of a page load, 2026-12-23), so
+        // each answer is remembered. The limit is only a guard: the library, the feed and the lists together stay under it.
+        const PRICE_KEYS = new Map();
+        const PRICE_KEYS_MAX = 20000;
         function priceKey(title) {
-            let text = String(title ?? '').trim();
+            const given = String(title ?? '');
+            let key = PRICE_KEYS.get(given);
+            if (key === undefined) {
+                key = makePriceKey(given);
+                if (PRICE_KEYS.size >= PRICE_KEYS_MAX) PRICE_KEYS.clear();
+                PRICE_KEYS.set(given, key);
+            }
+            return key;
+        }
+        function makePriceKey(title) {
+            let text = title.trim();
             const inverted = text.match(/^([^:]+?),\s*(The|A|An)(:.*)?$/);
             if (inverted) text = `${inverted[2]} ${inverted[1]}${inverted[3] || ''}`;
             let names = (text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -2629,10 +2659,12 @@
         // by its game's name ("resident evil 4 steelbook").
         function addEditionKeywords(data = editionsData) {
             const lists = data && typeof data.lists === 'object' && data.lists ? data.lists : {};
+            const byKey = new Map();
+            for (const game of library) { const key = priceKey(game.title); if (!byKey.has(key)) byKey.set(key, game); }
             for (const region of Object.keys(RARE_SITE)) {
                 for (const edition of Array.isArray(lists[region]) ? lists[region] : []) {
                     if (!edition || typeof edition.title !== 'string' || !Array.isArray(edition.kinds)) continue;
-                    const entry = library.find(game => priceKey(game.title) === priceKey(edition.title));
+                    const entry = byKey.get(priceKey(edition.title));
                     if (!entry) continue;
                     const extra = plainText(`${edition.title} ${edition.kinds.filter(kind => typeof kind === 'string').join(' ')}`);
                     if (extra && !entry.plains.includes(extra)) {
@@ -2773,7 +2805,7 @@
                     .filter(url => /^https:\/\//i.test(String(url ?? '')))
                     .map(url => `<a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${esc(siteName(url))}</a>`).join(', ');
                 const rank = Number.isInteger(entry.rank) ? entry.rank : i + 1;
-                const coverSrc = coverUrl(entry.title, region) || (entry.other_title ? coverUrl(entry.other_title, region) : '');
+                const coverSrc = coverUrl(entry.title, region) || (entry.other_title ? coverUrl(entry.other_title, region) : '') || coverUrl(withoutEdition(entry.title), region);
                 const coverHtml = `<span class="rr-cover" aria-hidden="true"><span class="rr-initials">${esc(initialsOf(entry.title))}</span>${coverSrc
                     ? `<img src="${esc(coverSrc)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ''}</span>`;
                 const guideHtml = typeof value === 'number' && Number.isFinite(value)
@@ -4293,7 +4325,7 @@
             ensureCoverIndex();
             document.getElementById('collectionNote').textContent =
                 'Your list is kept only in this browser (there is no login; your counts of how many copies you own go to your anonymous account, and nothing else leaves), so clearing the browser\'s data or switching device loses it: use Save a backup file to keep a copy, and Load a backup file to restore it. '
-                + (coversShown ? 'Cover pictures are the one thing that leaves your browser: it asks thumbnails.libretro.com (the Libretro thumbnail collection) for each cover, which names the game and shows that site your address; untick Show cover images to stop that. Cover art belongs to its publishers and is shown small. ' : '')
+                + (coversShown ? 'Cover pictures are the one thing that leaves your browser: it asks thumbnails.libretro.com (the Libretro thumbnail collection) for each cover, or the collection\'s copy on GitHub (raw.githubusercontent.com) when that site does not answer, which names the game and shows that site your address; untick Show cover images to stop that. Cover art belongs to its publishers and is shown small. ' : '')
                 + 'Values are the median eBay asking price today for that region (PAL on eBay UK, US on eBay US): asking prices, not what anything sold for, and not what a buyer would pay you. '
                 + 'Complete uses the median of complete copies where eBay has them; loose uses the overall median; sealed has no eBay figure, so it uses a dated article price where one exists.'
                 + (collectionKept ? '' : ' This browser would not store the list, so it will be gone when you close the page.');
@@ -5824,6 +5856,13 @@
         -------------------------------------------------------------------- */
         const COVERS_SHOWN_KEY = 'ps2-sentiment-tracker.covers-shown';
         const COVER_BASE = 'https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/';
+        // The same files in the collection's own GitHub repository, for when its site does not answer (it was down for days in
+        // November 2026 and every cover on the page went with it).
+        const COVER_MIRROR = 'https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/';
+        const COVER_SLOW_MS = 6000;              // a cover on screen that has not come after this long: the site hangs
+        let coverHost = COVER_BASE;              // where new covers are asked for: the site, or the mirror for the rest of the visit
+        let coverHostAnswered = false;           // the site has sent a picture during this visit
+        let coverWatch = null;
         const COVER_SOURCE = 'the Libretro thumbnail collection';
         let coverIndex = null;                   // priceKey -> [title, US suffix, PAL suffix]
         let coverSame = {};                      // priceKey of a spelling -> priceKey of the spelling the Library shows for that game
@@ -5866,6 +5905,35 @@
             try { refreshCollection(); paintGameCover(); redrawCoverLists(); redrawGacha(); redrawMarketplace(); redrawUnderrated(); redrawWorst(); } catch { /* the next draw shows them */ }
         }
 
+        // A cover that fails on the collection's site is asked for once from the mirror; only when that fails too does the
+        // picture's own onerror hide it. The first failure before any success also sends the rest of the visit to the mirror.
+        const onCoverSite = (img) => img?.tagName === 'IMG' && String(img.getAttribute('src') || '').startsWith(COVER_BASE);
+        function toCoverMirror(img) {
+            img.setAttribute('src', COVER_MIRROR + img.getAttribute('src').slice(COVER_BASE.length));
+        }
+        function coverFailed(event) {
+            if (!onCoverSite(event.target)) return;
+            event.stopImmediatePropagation();
+            if (!coverHostAnswered) coverHost = COVER_MIRROR;
+            toCoverMirror(event.target);
+        }
+        function coverLoaded(event) {
+            if (onCoverSite(event.target)) coverHostAnswered = true;
+        }
+        function watchCoverHost() {
+            if (coverWatch || coverHostAnswered || coverHost !== COVER_BASE || typeof setTimeout !== 'function') return;
+            coverWatch = setTimeout(() => {
+                coverWatch = null;
+                if (coverHostAnswered || coverHost !== COVER_BASE) return;
+                const waiting = [...(document.querySelectorAll?.('img') ?? [])].filter(img => onCoverSite(img) && !img.complete);
+                const onScreen = waiting.some(img => { const box = img.getBoundingClientRect(); return box.width > 0 && box.bottom > 0 && box.top < window.innerHeight; });
+                if (!onScreen) return;      // nothing was asked for yet (covers load as they scroll into view)
+                coverHost = COVER_MIRROR;
+                waiting.forEach(toCoverMirror);
+            }, COVER_SLOW_MS);
+            coverWatch?.unref?.();          // Node, in the tests: never keep it running for this
+        }
+
         // The address of a game's box art: the region's own picture when there is one, else the other's.
         function coverUrl(title, region = 'US') {
             if (!coversShown || !coverIndex) return '';
@@ -5876,7 +5944,7 @@
             if (named) {
                 const file = named.edition.cover;
                 if (typeof file === 'string' && /^covers\/[\w.-]+$/.test(file)) return file;   // a picture of this very box, kept with the site
-                if (typeof file === 'string' && file && !/[\\/]/.test(file)) return `${COVER_BASE}${encodeURIComponent(file)}.png`;
+                if (typeof file === 'string' && file && !/[\\/]/.test(file)) return coverAddress(file);
                 return typeof named.edition.game === 'string' ? coverUrl(named.edition.game, named.region) : '';
             }
             const key = priceKey(title);
@@ -5886,8 +5954,15 @@
             if (!Array.isArray(found) || typeof found[0] !== 'string' || !found[0]) return '';
             const [us, pal] = [found[1], found[2]].map(value => typeof value === 'string' ? value : '');
             const suffix = region === 'PAL' ? (pal || us) : (us || pal);
-            return suffix ? `${COVER_BASE}${encodeURIComponent(found[0] + suffix)}.png` : '';
+            return suffix ? coverAddress(found[0] + suffix) : '';
         }
+        function coverAddress(file) {
+            watchCoverHost();
+            return `${coverHost}${encodeURIComponent(file)}.png`;
+        }
+        // The game inside an edition's name ("Bully Collector's Edition" -> "Bully"), for its box when the edition has none.
+        const EDITION_TAIL = /[\s:]+(?:(?:ultimate )?collector'?s|limited|deluxe|premium|(?:raiho )?special|\d+th anniversary|alchemic art)\b.*$/i;
+        const withoutEdition = (title) => String(title ?? '').replace(EDITION_TAIL, '');
 
         // What happened to a game's cover, in words, for its tile.
         function coverNote(title) {

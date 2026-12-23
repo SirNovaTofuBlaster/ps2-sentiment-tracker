@@ -72,6 +72,30 @@ class ArchiveTests(unittest.TestCase):
                          [("Ico", "2026-10-05 09:00 UTC"), ("Ico", "2026-10-06 21:30 UTC"),
                           ("Ico", "2026-10-07 08:15 UTC"), ("Okami", "2026-10-07 08:15 UTC")])
 
+    def test_a_thread_whose_headline_is_rewritten_is_still_one_mention(self):
+        """A reply naming another game rewrites the thread's headline; until 2026-12-23 each rewrite archived every
+        game of the thread again (1,078 of December's 6,479 rows)."""
+        start = "2026-10-05 09:00 UTC"
+        self.run_with([thread(101, start)])
+        rows = self.run_with([thread(101, start, games=("Okami", "Ico"))])
+        self.assertEqual([(r["g"], r["h"]) for r in rows],
+                         [("Ico", "Thread on /vr/ naming Ico"), ("Okami", "Thread on /vr/ naming Okami and Ico")])
+
+    def test_mentions_archived_twice_before_the_fix_are_dropped_from_every_month(self):
+        folder = self.folder / "archive"
+        folder.mkdir(parents=True)
+        def row(headline, day, **extra):
+            return {"g": "Ico", "d": f"{day} 09:00 UTC", "h": headline, "s": "4chan /vr/", "t": "4chan", "r": False, **extra}
+        news = {"g": "Ico", "d": "2026-09-01 09:00 UTC", "h": "Ico", "s": "Kotaku", "t": "news", "n": 50, "r": False}
+        old = [row("Thread on /vr/ naming Ico", "2026-09-01"), row("Thread on /vr/ naming Ico and Okami", "2026-09-01"),
+               row("Thread on /vr/ naming Ico", "2026-09-02"), news, dict(news, h="Ico again")]
+        (folder / "2026-09.json").write_text(json.dumps(old), encoding="utf-8")
+        self.run_with([item()])
+        kept = json.loads((folder / "2026-09.json").read_text(encoding="utf-8"))
+        self.assertEqual(sorted(r["h"] for r in kept), ["Ico", "Ico again", "Thread on /vr/ naming Ico", "Thread on /vr/ naming Ico"])
+        index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
+        self.assertEqual({m["month"]: m["mentions"] for m in index["months"]}["2026-09"], 4)
+
     def test_only_what_the_scraper_wrote_is_archived_for_a_thread(self):
         """The archive is permanent, so it must hold nothing a poster wrote: a thread's row is
         the generated headline, the board, the game and how it was matched. It has no mood
