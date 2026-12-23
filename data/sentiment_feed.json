@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 23:10:42 UTC",
+  "last_updated": "2026-12-23 23:24:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -306,6 +306,26 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-23 21:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Rock Band and Guitar Hero",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754457295",
+      "matched_game": "Rock Band",
+      "matched_games": [
+        "Rock Band",
+        "Guitar Hero"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 21:38 UTC"
     },
     {
       "headline": "تختيم GTA SAN ANDREAS",
@@ -29693,6 +29713,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-20 05:19 UTC"
+    },
+    {
+      "headline": "Thread on /vrpg/ naming Persona 4",
+      "source": "4chan /vrpg/",
+      "source_type": "4chan",
+      "feed": "4chan:vrpg",
+      "link": "https://boards.4chan.org/vrpg/thread/4196247",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-20 05:06 UTC"
     },
     {
       "headline": "Our Kirby and the World Beyond story theories",
@@ -136112,57 +136151,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 23:26 UTC"
-    },
-    {
-      "headline": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 23:20 UTC"
-    },
-    {
-      "headline": "City Connection launches ‘irem Revival’ brand, teases three upcoming games",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/city-connection-launches-irem-revival-brand-teases-three-upcoming-games",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-09 23:19 UTC"
-    },
-    {
-      "headline": "Passatempo de Fortnite oferece consola Xbox especial e cartões-presente",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/passatempo-de-fortnite-oferece-consola-xbox-especial-e-cartoes-presente",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 23:17 UTC"
     }
   ]
 }
