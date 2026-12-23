@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 15:04:09 UTC",
+  "last_updated": "2026-12-23 15:12:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -638,6 +638,27 @@
       "hype": 0,
       "timestamp": "2026-12-23 13:15 UTC",
       "views": 4304
+    },
+    {
+      "headline": "Thread on /v/ naming Grandia II, Persona 4 and God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754432150",
+      "matched_game": "Grandia II",
+      "matched_games": [
+        "Grandia II",
+        "Persona 4",
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 13:13 UTC"
     },
     {
       "headline": "GamesCare Demos 'Pulse Edition' of Earthion, the Sega Mega Drive Cart Featuring Flashing LED Lights",
@@ -2492,6 +2513,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-23 07:02 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Yakuza",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754420704",
+      "matched_game": "Yakuza",
+      "matched_games": [
+        "Yakuza"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 07:00 UTC"
     },
     {
       "headline": "PlatinumGames suspends development on Project G.G.",
@@ -4421,15 +4461,16 @@
       "timestamp": "2026-12-22 22:46 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man and Spider-Man",
+      "headline": "Thread on /v/ naming The Thing, Spider-Man and Iron Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754398410",
-      "matched_game": "Iron Man",
+      "matched_game": "The Thing",
       "matched_games": [
-        "Iron Man",
-        "Spider-Man"
+        "The Thing",
+        "Spider-Man",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -137815,80 +137856,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 15:12 UTC"
-    },
-    {
-      "headline": "Vivid World coming to both Nintendo Switch 2 and Switch",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/vivid-world-coming-to-both-nintendo-switch-2-and-switch/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 15:09 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Cowboy Bebop",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753424319",
-      "matched_game": "Cowboy Bebop",
-      "matched_games": [
-        "Cowboy Bebop"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 15:08 UTC"
-    },
-    {
-      "headline": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 15:08 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming TimeSplitters 2, Half-Life and Silent Hill 2",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12976028",
-      "matched_game": "TimeSplitters 2",
-      "matched_games": [
-        "TimeSplitters 2",
-        "Half-Life",
-        "Silent Hill 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 15:07 UTC"
     }
   ]
 }
