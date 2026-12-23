@@ -1650,6 +1650,17 @@ def console_reject_reason(item, console, market):
     return None
 
 
+def outside_name(phrases, game):
+    """The phrases that are not part of the game's own name. "Collection" marks a pile of games in a French
+    listing, but "Sonic Mega Collection Plus" is a game: every copy of it on eBay France was thrown out
+    (0 of 16, 2026-12-23), and every copy of "Arcade USA" as an American import.
+    An edition keeps every rule: its name says what comes in the box ("Action Figure"), which is also sold alone."""
+    if game.get("require"):
+        return tuple(phrases)
+    own = (" ".join(words(readable(game.get("title")))), game["search"])
+    return tuple(phrase for phrase in phrases if not any(has_phrase(name, [phrase]) for name in own))
+
+
 def reject_reason(item, game, market, keyword_search, sealed_ok=False):
     """Why a listing is left out, or None to count it."""
     if game.get("kind") == "console":
@@ -1672,14 +1683,14 @@ def reject_reason(item, game, market, keyword_search, sealed_ok=False):
         return "other_platform"
     # An edition's extras count only as part of the copy ("Limited Edition with Art Book"), never
     # sold on their own ("Limited Edition Art Book").
-    junk = [phrase for phrase in JUNK_PHRASES
+    junk = [phrase for phrase in outside_name(JUNK_PHRASES, game)
             if phrase not in (game.get("allow") or ()) or not comes_with(item.get("title"), phrase)]
-    if has_phrase(text, junk) or has_phrase(text, market.get("junk", ())) or has_phrase(text, game["exclude"]) \
+    if has_phrase(text, junk) or has_phrase(text, outside_name(market.get("junk", ()), game)) or has_phrase(text, game["exclude"]) \
             or is_the_soundtrack(item.get("title"), name_text, game["search"]):
         return "not_a_copy"
     if not sealed_ok and has_phrase(text, GRADED_OR_SEALED) and not has_phrase(text, NOT_GRADED):
         return "graded_or_sealed"
-    if has_phrase(text, IMPORT_PHRASES) or has_phrase(text, market["foreign"]):
+    if has_phrase(text, outside_name(IMPORT_PHRASES, game)) or has_phrase(text, outside_name(market["foreign"], game)):
         return "import"
     if has_phrase(text, INCOMPLETE_PHRASES + tuple(market.get("incomplete", ()))):
         return "incomplete"

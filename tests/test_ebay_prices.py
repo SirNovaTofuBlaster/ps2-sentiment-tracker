@@ -3869,6 +3869,32 @@ class RespaceAndNearMissTests(Quiet):
         self.assertEqual(day["near_games"], {"Kuon": {"scattered": 3, "number": 1}})
 
 
+class OwnNameWordsTests(unittest.TestCase):
+    """2026-12-23: a word that marks junk or an import must not count when it is part of the game's own name."""
+
+    def reason(self, title, listing_title, market_id):
+        market = ebay_prices.MARKETS[market_id]
+        item = listing(listing_title, 10.0, currency=market["currency"])
+        item["itemWebUrl"] = f"https://{market['site']}/itm/111"
+        return ebay_prices.reject_reason(item, game(title), market, True)
+
+    def test_a_collection_is_a_game_on_ebay_france_and_a_pile_of_others_is_not(self):
+        self.assertIsNone(self.reason("Sonic Mega Collection Plus", "Sonic Mega Collection Plus PS2 complet", "EBAY_FR"))
+        self.assertEqual(self.reason("Okami", "Okami PS2 collection jeux", "EBAY_FR"), "not_a_copy")
+        self.assertEqual(self.reason("Sonic Mega Collection Plus", "Sonic Mega Collection Plus PS2 boite seule", "EBAY_FR"), "not_a_copy")
+
+    def test_a_country_in_the_name_is_not_an_import(self):
+        self.assertIsNone(self.reason("Arcade USA", "Arcade USA PS2 PAL", "EBAY_GB"))
+        self.assertEqual(self.reason("Arcade USA", "Arcade USA PS2 NTSC", "EBAY_GB"), "import")
+        self.assertEqual(self.reason("Okami", "Okami PS2 USA", "EBAY_GB"), "import")
+
+    def test_an_edition_keeps_every_rule(self):
+        phrases = ("figure", "lot")
+        named = {"title": "Batman Action Figure Edition", "search": "batman action figure edition"}
+        self.assertEqual(ebay_prices.outside_name(phrases, named), ("lot",))
+        self.assertEqual(ebay_prices.outside_name(phrases, {**named, "require": ["figure"]}), phrases)
+
+
 class SearchLogTests(unittest.TestCase):
     GAME = {"title": "Kuon", "level": "normal"}
 

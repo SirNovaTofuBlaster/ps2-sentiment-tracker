@@ -1082,6 +1082,67 @@ class RunScraperTests(unittest.TestCase):
         reddit = [url for url, _ in self.fetched if "reddit.com" in url]
         self.assertEqual(reddit, [first], "the second Reddit request is not sent")
 
+    def blocked_reddit(self, code=404):
+        self.config["sources"] += [subreddit("psx", group="More"), subreddit("jrpg", group="Even more")]
+        for source in ("ps2+PCSX2", "gaming", "psx", "jrpg"):
+            self.failures[f"https://www.reddit.com/r/{source}/new/.rss?limit=100"] = http_error(code)
+
+    def test_reddit_turning_us_away_costs_two_requests_and_not_the_run(self):
+        """Since 2026-11-17 Reddit answers GitHub's servers 404 for every address. Eleven requests a minute apart
+        and the wait after a failed round took 25 minutes of every hour from the other sources."""
+        self.blocked_reddit()
+        output, status = self.run_scraper()
+        self.assertEqual(len([url for url, _ in self.fetched if "reddit.com" in url]), scraper.REDDIT_BLOCKED_AFTER)
+        self.item(output, "Silent Hill 2 remake announced", "Example News")
+        for name in ("ps2", "gaming", "psx", "jrpg"):
+            self.assertEqual(status[f"reddit:{name}"]["error"], "HTTP 404", "the ones not asked are not shown as working")
+        self.assertIn("reddit", json.loads(scraper.POLL_STATE_PATH.read_text(encoding="utf-8")), "asked again after its usual interval")
+
+    def test_a_round_with_only_a_blocked_reddit_due_is_not_a_failed_round(self):
+        self.blocked_reddit(403)
+        soon = NOW.strftime(scraper.TIMESTAMP_FORMAT)
+        scraper.DATA_DIR.mkdir(parents=True, exist_ok=True)
+        scraper.POLL_STATE_PATH.write_text(json.dumps({kind: soon for kind in scraper.SOURCE_TYPES if kind != "reddit"}), encoding="utf-8")
+        scraper.FEEDS_PATH.write_text(json.dumps(self.config), encoding="utf-8")
+        with mock.patch("builtins.print"), mock.patch.dict(os.environ, {"FULL_RUN": ""}):
+            scraper.run_scraper()          # no SystemExit: the loop goes on after its short pause
+        self.assertTrue(all("reddit.com" in url for url, _ in self.fetched))
+        self.assertFalse(scraper.OUTPUT_PATH.exists())
+        self.assertFalse(json.loads(scraper.STATUS_PATH.read_text(encoding="utf-8"))["reddit:ps2"]["ok"])
+
+    def test_failed_news_still_calls_the_run_off_while_reddit_is_blocked(self):
+        self.blocked_reddit()
+        self.failures[self.NEWS_URL] = requests.ConnectionError("down")
+        scraper.FEEDS_PATH.write_text(json.dumps(self.config), encoding="utf-8")
+        with mock.patch("builtins.print"), self.assertRaises(SystemExit):
+            scraper.run_scraper()
+        self.assertFalse(scraper.OUTPUT_PATH.exists())
+
+    def test_one_missing_subreddit_does_not_stop_the_others(self):
+        self.config["sources"] += [subreddit("psx", group="More"), subreddit("jrpg", group="Even more")]
+        for source in ("gaming", "psx"):       # two in a row, but Reddit answered the first request
+            self.failures[f"https://www.reddit.com/r/{source}/new/.rss?limit=100"] = http_error(404)
+        self.fixtures["https://www.reddit.com/r/jrpg/new/.rss?limit=100"] = atom("posts", [])
+        self.run_scraper()
+        self.assertEqual(len([url for url, _ in self.fetched if "reddit.com" in url]), 4)
+
+    def test_quick_server_errors_do_not_skip_a_host_as_fast_as_timeouts(self):
+        """YouTube's 503s come at once and at random: three in a row used to skip every channel after them."""
+        ids = [f"UC{n:022d}" for n in range(14)]
+        self.config["sources"] = [s for s in self.config["sources"] if s["type"] != "youtube"] + [youtube(i, name=i) for i in ids]
+        address = "https://www.youtube.com/feeds/videos.xml?channel_id={}".format
+        for channel in ids:
+            self.failures[address(channel)] = http_error(503)
+        self.fixtures[address(ids[4])] = atom("Channel", [("Okami review", "https://www.youtube.com/watch?v=o", NOW, None)])
+        del self.failures[address(ids[4])]
+        self.run_scraper()
+        asked = [url for url, _ in self.fetched if "youtube.com" in url]
+        self.assertIn(address(ids[4]), asked, "four errors before it did not stop the fifth channel")
+        self.failures[address(ids[4])] = http_error(503)
+        self.fetched.clear()
+        self.run_scraper()
+        self.assertEqual(len([url for url, _ in self.fetched if "youtube.com" in url]), scraper.HOST_ERROR_LIMIT)
+
     def test_items_only_ageing_out_do_not_rewrite_the_snapshot(self):
         output, _ = self.run_scraper()
         old = {**output["items"][0], "link": "https://news.example/very-old", "headline": "Very old",

@@ -54,6 +54,19 @@ class SignalTests(unittest.TestCase):
         self.assertLess(demand.momentum_score(1, 0), 85, "one stray mention is not a surge")
         self.assertTrue(all(0 <= demand.momentum_score(r, p) <= 100 for r in (0, 1, 50) for p in (0, 5, 500)))
 
+    def test_a_price_is_found_under_the_title_the_price_job_files_it_by(self):
+        """2026-12-23: 4 of the 60 ranked games had no eBay signal because the feed spells them another way."""
+        games = {"Shin Megami Tensei: Persona 4": {"id": 1}, "Ico": {"id": 2}, "Soul Calibur 2": {"id": 3},
+                 "Getaway, The": {"id": 4}, "Kingdom Hearts II": {"id": 5}, "Kuon Box": {"id": 6, "kind": "edition"}}
+        audit = {"spellings": {"SoulCalibur II": {"keeper": "Soul Calibur 2"}, "Broken": None}}
+        pinned = [{"key": "shin megami tensei persona 4", "search": "persona 4"}]
+        find = demand.price_finder(games, audit, pinned)
+        for title, wanted in (("Persona 4", 1), ("ICO", 2), ("SoulCalibur II", 3), ("The Getaway", 4), ("Kingdom Hearts 2", 5)):
+            self.assertEqual(find(title), games[next(t for t, e in games.items() if e["id"] == wanted)], title)
+        for title in ("Persona 3", "Broken", "Kuon", ""):
+            self.assertIsNone(find(title), title)
+        self.assertIsNone(demand.price_finder({}, {}, [])("Ico"))
+
     def test_ebay_change_needs_a_week_old_median_and_enough_copies(self):
         entry = {"UK": {"median": 120.0, "copies": 10, "week": {"median": 100.0}},
                  "US": {"median": 90.0, "copies": 2, "week": {"median": 10.0}}}

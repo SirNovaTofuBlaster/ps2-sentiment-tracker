@@ -151,6 +151,18 @@ await check('source keys are unique and follow scraper.source_key()', () => {
     assert.ok(sources.some(src => src.type === '4chan') && sources.some(src => src.type === 'forum'), 'every kind of source is covered');
 });
 
+await check('a refresh that fails keeps the feed on screen, never the made-up sample', async () => {
+    const saved = context.fetch;
+    context.fetch = async () => { throw new Error('offline'); };
+    vm.runInContext(`allFeedData = [{ headline: 'real' }]; feedIsReal = true; feedPartial = true; feedOldest = 'x'; globalThis.__loading = fetchSentimentData()`, context);
+    await vm.runInContext('__loading', context);
+    assert.equal(vm.runInContext('allFeedData[0].headline', context), 'real');
+    assert.equal(vm.runInContext('feedPartial && feedOldest', context), 'x');
+    assert.match(vm.runInContext(`document.getElementById('dataSourceBadge').innerText`, context), /Could not refresh/);
+    vm.runInContext(`allFeedData = []; feedIsReal = false; feedPartial = false; feedOldest = null`, context);
+    context.fetch = saved;
+});
+
 await check('switched-off sources hide their items', () => {
     vm.runInContext(`
         feedConfig = JSON.parse(__text);
@@ -2995,6 +3007,26 @@ await check('My collection: add, value, keep in the browser, back up and restore
     run(`renderGamePage('Black')`);
     assert.equal(el('gameCover').innerHTML, '');
     assert.equal(el('gameCover').classList.contains('hidden'), true, 'no cover, no empty frame');
+    // The collection's site does not answer: the same file is asked for once from its GitHub repository, then the picture gives up
+    const fakeImg = (src) => ({ tagName: 'IMG', src, getAttribute() { return this.src; }, setAttribute(_, value) { this.src = value; } });
+    let stopped = 0;
+    const failing = (img) => { context.__event = { target: img, stopImmediatePropagation() { stopped++; } }; run(`coverFailed(__event)`); return img; };
+    const MIRROR = 'https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/';
+    const lost = failing(fakeImg(`${BASE}Kuon%20(USA).png`));
+    assert.equal(lost.src, `${MIRROR}Kuon%20(USA).png`, 'asked for from the mirror');
+    assert.equal(stopped, 1, 'and not hidden yet');
+    assert.equal(run(`coverUrl('Kuon')`), `${MIRROR}Kuon%20(USA).png`, 'the rest of the visit goes straight to the mirror');
+    failing(lost);
+    assert.equal(stopped, 1, 'a mirror picture that fails too is left to its own onerror, which hides it');
+    failing(fakeImg('covers/final-fantasy-x.jpg'));
+    assert.equal(stopped, 1, "the site's own pictures are not touched");
+    run(`coverHost = COVER_BASE; coverHostAnswered = true`);
+    failing(fakeImg(`${BASE}Missing.png`));
+    assert.ok(run(`coverUrl('Kuon')`).startsWith(BASE), 'one missing file on a site that works does not switch the others');
+    run(`coverHostAnswered = false`);
+    assert.equal(run(`withoutEdition("Bully Collector's Edition")`), 'Bully');
+    assert.equal(run(`withoutEdition('Wild Arms 5: 10th Anniversary Edition')`), 'Wild Arms 5');
+    assert.equal(run(`withoutEdition('Shadow of the Colossus')`), 'Shadow of the Colossus');
     // Switching covers off shows none and asks for none
     asked.length = 0;
     run(`setCoversShown(false)`);
@@ -3004,7 +3036,7 @@ await check('My collection: add, value, keep in the browser, back up and restore
     assert.equal(asked.filter(url => url !== 'data/prices/series.json').length, 0);
     assert.doesNotMatch(el('collectionNote').textContent, /libretro/);
     run(`setCoversShown(true)`);
-    assert.match(el('collectionNote').textContent, /thumbnails\.libretro\.com .* names the game and shows that site your address/, 'the page says what leaves the browser');
+    assert.match(el('collectionNote').textContent, /thumbnails\.libretro\.com .*raw\.githubusercontent\.com.* names the game and shows that site your address/, 'the page says what leaves the browser');
     // An index that cannot be read leaves initials and says so; a bad file is not trusted
     for (const bad of [{ ok: false, status: 404, json: async () => ({}) }, { ok: true, json: async () => ({ covers: [] }) }, { ok: true, json: async () => ({ covers: null }) }, { ok: true, json: async () => { throw new SyntaxError('x'); } }]) {
         answer = bad;
