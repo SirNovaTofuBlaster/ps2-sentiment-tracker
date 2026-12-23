@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 20:09:00 UTC",
+  "last_updated": "2026-12-23 20:20:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -157,6 +157,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-23 19:35 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Charlie's Angels",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754449705",
+      "matched_game": "Charlie's Angels",
+      "matched_games": [
+        "Charlie's Angels"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 19:27 UTC"
     },
     {
       "headline": "Four horses mystery walkthrough in GTA 6",
@@ -3531,18 +3550,19 @@
       "timestamp": "2026-12-23 12:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 3 FES and Persona 3",
+      "headline": "Thread on /v/ naming Resident Evil 4, Persona 3 and Persona 3 FES",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754430890",
-      "matched_game": "Persona 3 FES",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Persona 3 FES",
-        "Persona 3"
+        "Resident Evil 4",
+        "Persona 3",
+        "Persona 3 FES"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -5805,15 +5825,15 @@
       "timestamp": "2026-12-23 04:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Final Fantasy XII and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Final Fantasy XII, Final Fantasy X and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754413932",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Final Fantasy XII",
       "matched_games": [
-        "Final Fantasy X",
         "Final Fantasy XII",
+        "Final Fantasy X",
         "Kingdom Hearts"
       ],
       "match_score": 100,
@@ -136115,119 +136135,6 @@
       "hype": 0,
       "timestamp": "2026-12-09 20:21 UTC",
       "views": 20841
-    },
-    {
-      "headline": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:19 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts, God Hand and Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753443743",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "God Hand",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:18 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753443783",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:18 UTC"
-    },
-    {
-      "headline": "The December 2026 PS Plus Catalog Update Is Unbelievably Good",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:15 UTC"
-    },
-    {
-      "headline": "WHO Beat The Legend of Zelda: Ocarina of Time?! - Kinda Funny Gamescast",
-      "source": "YouTube: Kinda Funny Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCT6QFE3peNry9PdO5uGj96g",
-      "link": "https://www.youtube.com/watch?v=3rQlzm4rPFY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:15 UTC",
-      "views": 26928
-    },
-    {
-      "headline": "Thread on /vr/ naming Judge Dredd: Dredd vs. Death, Rogue Trooper and Resident Evil Code: Veronica X",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12976426",
-      "matched_game": "Judge Dredd: Dredd vs. Death",
-      "matched_games": [
-        "Judge Dredd: Dredd vs. Death",
-        "Rogue Trooper",
-        "Resident Evil Code: Veronica X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 20:09 UTC"
     }
   ]
 }
