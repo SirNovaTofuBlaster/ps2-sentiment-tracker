@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-23 08:00:32 UTC",
+  "last_updated": "2026-12-23 08:10:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Shadow of the Colossus",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754422706",
+      "matched_game": "Shadow of the Colossus",
+      "matched_games": [
+        "Shadow of the Colossus"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 08:04 UTC"
+    },
     {
       "headline": "El DLC de Resident Evil Requiem desvela su ajustado precio y Capcom explica la elección de su protagonista",
       "source": "Vandal",
@@ -251,15 +270,15 @@
       "timestamp": "2026-12-23 05:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X-2 and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy X-2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754416971",
-      "matched_game": "Final Fantasy X-2",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy X-2",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Final Fantasy X-2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -138416,23 +138435,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 08:10 UTC"
-    },
-    {
-      "headline": "Los 26 del 26: Saros, puro espíritu arcade de los maestros de la acción",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026343003/los-26-del-26-saros-puro-espiritu-arcade-de-los-maestros-de-la-accion/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 08:03 UTC"
     }
   ]
 }
