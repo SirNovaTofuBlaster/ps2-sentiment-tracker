@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 04:20:39 UTC",
+  "last_updated": "2026-12-23 04:34:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -238,6 +238,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-23 02:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life and Shadow Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754409202",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life",
+        "Shadow Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 02:13 UTC"
     },
     {
       "headline": "Why the Sega Genesis Felt Like Nintendo’s Edgier Big Brother #Shorts",
@@ -3523,13 +3543,14 @@
       "views": 14939
     },
     {
-      "headline": "Thread on /vr/ naming Spider-Man",
+      "headline": "Thread on /vr/ naming Shadow of the Colossus and Spider-Man",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13001684",
-      "matched_game": "Spider-Man",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
+        "Shadow of the Colossus",
         "Spider-Man"
       ],
       "match_score": 100,
@@ -138396,25 +138417,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-09 04:56 UTC"
-    },
-    {
-      "headline": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from Meta and is now an independent developer",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55405466",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 04:23 UTC"
     }
   ]
 }
