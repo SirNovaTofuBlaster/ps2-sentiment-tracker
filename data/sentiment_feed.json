@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 12:24:45 UTC",
+  "last_updated": "2026-12-23 12:38:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -206,6 +206,25 @@
       "is_digital_only": false,
       "sentiment": 50,
       "hype": 1,
+      "timestamp": "2026-12-23 11:43 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Okami",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754429370",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
       "timestamp": "2026-12-23 11:43 UTC"
     },
     {
@@ -4608,18 +4627,18 @@
       "timestamp": "2026-12-22 19:34 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex and Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Deus Ex",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754387506",
-      "matched_game": "Deus Ex",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
-        "Deus Ex",
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -138117,97 +138136,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-09 12:51 UTC"
-    },
-    {
-      "headline": "Warhammer Survivors free content update 1 out now, details and trailer",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/warhammer-survivors-free-content-update-1-out-now-details-and-trailer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 12:37 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XI, Okami, Max Payne and 2 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753417703",
-      "matched_game": "Final Fantasy XI",
-      "matched_games": [
-        "Final Fantasy XI",
-        "Okami",
-        "Max Payne",
-        "Need for Speed Most Wanted",
-        "Resident Evil Code: Veronica X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-09 12:36 UTC"
-    },
-    {
-      "headline": "Polémica por Kill Democracy, el videojuego del Gobierno de España: dudas sobre su coste y acusaciones de plagio",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026343020/polemica-por-kill-democracy-el-videojuego-del-gobierno-de-espana-dudas-sobre-su-coste-y-acusaciones-de-plagio/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 12:35 UTC"
-    },
-    {
-      "headline": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 12:30 UTC"
-    },
-    {
-      "headline": "PAYDAY: Aces High confirma su llegada a PS VR2 para principios de 2027 y un nuevo atraco",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026343019/payday-aces-high-confirma-su-llegada-a-ps-vr2-para-principios-de-2027-y-un-nuevo-atraco/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-09 12:29 UTC"
     }
   ]
 }
