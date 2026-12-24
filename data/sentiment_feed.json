@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 01:31:10 UTC",
+  "last_updated": "2026-12-24 01:47:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -161,6 +161,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 00:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754467132",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 00:54 UTC"
     },
     {
       "headline": "Las voces de Angry Birds 3: Faisy, Cristina Hernández y Claus Maluf nos cuentan su experiencia",
@@ -362,18 +381,19 @@
       "views": 164
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: Vice City and The Sims",
+      "headline": "Thread on /v/ naming The Sims, Grand Theft Auto: Vice City and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754463297",
-      "matched_game": "Grand Theft Auto: Vice City",
+      "matched_game": "The Sims",
       "matched_games": [
+        "The Sims",
         "Grand Theft Auto: Vice City",
-        "The Sims"
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135631,63 +135651,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 01:53 UTC"
-    },
-    {
-      "headline": "Thread on /vrpg/ naming Tales of the Abyss, Kingdom Hearts and Grand Theft Auto: San Andreas",
-      "source": "4chan /vrpg/",
-      "source_type": "4chan",
-      "feed": "4chan:vrpg",
-      "link": "https://boards.4chan.org/vrpg/thread/4186857",
-      "matched_game": "Tales of the Abyss",
-      "matched_games": [
-        "Tales of the Abyss",
-        "Kingdom Hearts",
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 01:39 UTC"
-    },
-    {
-      "headline": "Vol. 492 - E.T. The Extra Terrestrial",
-      "source": "Podcast: Nerd Cave Retro",
-      "source_type": "podcast",
-      "feed": "https://feeds.acast.com/public/shows/6519b599fc8c840012975a4c",
-      "link": "https://shows.acast.com/nerdcaveretro-1/episodes/vol-492-et-the-extra-terrestrial",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 01:38 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Way of the Samurai",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753465094",
-      "matched_game": "Way of the Samurai",
-      "matched_games": [
-        "Way of the Samurai"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 01:32 UTC"
     }
   ]
 }
