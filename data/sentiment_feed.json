@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 10:05:09 UTC",
+  "last_updated": "2026-12-24 10:07:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -520,6 +520,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-24 07:17 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Dark Cloud 2 and Dark Cloud",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754480797",
+      "matched_game": "Dark Cloud 2",
+      "matched_games": [
+        "Dark Cloud 2",
+        "Dark Cloud"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 07:13 UTC"
     },
     {
       "headline": "Thread on /v/ naming Fatal Frame 2: Crimson Butterfly",
@@ -8776,7 +8796,7 @@
       "timestamp": "2026-12-23 06:55 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Cold Fear and Resident Evil 4",
+      "headline": "Thread on /vr/ naming Cold Fear, Resident Evil 4 and Metal Gear Solid 2: Sons of Liberty",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -8784,7 +8804,8 @@
       "matched_game": "Cold Fear",
       "matched_games": [
         "Cold Fear",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135094,42 +135115,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 10:08 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753486829",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
-      "matched_games": [
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 10:06 UTC"
-    },
-    {
-      "headline": "Geoff Keighley lo confirma con ovejas: el nuevo Spyro estará en la gala de The Game Awards 2026",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026344024/geoff-keighley-lo-confirma-con-ovejas-el-nuevo-spyro-estara-en-la-gala-de-the-game-awards-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 10:05 UTC"
     }
   ]
 }
