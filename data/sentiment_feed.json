@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 20:05:38 UTC",
+  "last_updated": "2026-12-24 20:19:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 21:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754510076",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 20:10 UTC"
     },
     {
       "headline": "All FC 27 Pro Live Upgrade SBC rewards",
@@ -407,6 +426,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 18:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754504137",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 18:11 UTC"
     },
     {
       "headline": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
@@ -857,13 +895,14 @@
       "timestamp": "2026-12-24 16:49 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Getaway",
+      "headline": "Thread on /v/ naming Home Alone and The Getaway",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754500210",
-      "matched_game": "The Getaway",
+      "matched_game": "Home Alone",
       "matched_games": [
+        "Home Alone",
         "The Getaway"
       ],
       "match_score": 100,
@@ -4010,6 +4049,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 07:08 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754480352",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 06:56 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
@@ -132751,42 +132809,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 20:19 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Blade 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753519698",
-      "matched_game": "Blade 2",
-      "matched_games": [
-        "Blade 2"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 20:17 UTC"
-    },
-    {
-      "headline": "Counter-Strike 2 enthusiasts collected over 88,000 pet chicken names, and Jeffrey Epstein finished just behind Nugget",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/counter-strike-2-chicken-names-horrible/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 20:11 UTC"
     }
   ]
 }
