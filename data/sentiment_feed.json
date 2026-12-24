@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 18:40:51 UTC",
+  "last_updated": "2026-12-24 18:54:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -499,6 +499,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-24 16:56 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Getaway",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754500210",
+      "matched_game": "The Getaway",
+      "matched_games": [
+        "The Getaway"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 16:44 UTC"
     },
     {
       "headline": "Resident Evil Requiem: Echoes of Spencer descarta a Chris Redfield como jugable y apuesta por Canine",
@@ -1633,15 +1652,15 @@
       "timestamp": "2026-12-24 13:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Metal Gear Solid 3: Snake Eater and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Metal Gear Solid 2: Sons of Liberty and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754492179",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
       "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
         "Metal Gear Solid 3: Snake Eater",
+        "Metal Gear Solid 2: Sons of Liberty",
         "Kingdom Hearts"
       ],
       "match_score": 100,
@@ -132989,79 +133008,6 @@
       "hype": 0,
       "timestamp": "2026-12-10 19:00 UTC",
       "views": 4917
-    },
-    {
-      "headline": "Splinter Cell: Chaos Theory - Xbox 360 Backward Compatibility Gameplay",
-      "source": "YouTube: NeoGamer - The Video Game Archive",
-      "source_type": "youtube",
-      "feed": "youtube:UCDC7X5gNh2LxQ2PnN_OKD5g",
-      "link": "https://www.youtube.com/watch?v=WypqDiT7i_g",
-      "matched_game": "Splinter Cell",
-      "matched_games": [
-        "Splinter Cell"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 18:53 UTC",
-      "views": 1678
-    },
-    {
-      "headline": "Bioshock: Legacy Collection update out now on Nintendo Switch, patch notes – new content, 60 FPS on Switch 2, more",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/bioshock-legacy-collection-update-out-now-on-nintendo-switch-patch-notes-new-content-and-more/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 18:47 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753513453",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 18:46 UTC"
-    },
-    {
-      "headline": "Best players for FC 27 Glow-Up General Evolution",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/best-players-for-fc-27-glow-up-general-evolution/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-10 18:44 UTC"
     }
   ]
 }
