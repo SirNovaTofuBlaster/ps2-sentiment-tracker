@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 04:40:48 UTC",
+  "last_updated": "2026-12-24 04:52:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -533,6 +533,29 @@
       "hype": 1,
       "timestamp": "2026-12-24 00:30 UTC",
       "views": 35
+    },
+    {
+      "headline": "Thread on /v/ naming Fatal Frame, Sniper Elite, Syberia 2 and 2 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754465634",
+      "matched_game": "Fatal Frame",
+      "matched_games": [
+        "Fatal Frame",
+        "Sniper Elite",
+        "Syberia 2",
+        "Final Fantasy XII",
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 00:22 UTC"
     },
     {
       "headline": "Thread on /v/ naming TimeSplitters 2",
@@ -3005,18 +3028,19 @@
       "timestamp": "2026-12-23 17:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Worms 3D and God Hand",
+      "headline": "Thread on /v/ naming Deus Ex, God Hand and Worms 3D",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754444806",
-      "matched_game": "Worms 3D",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Worms 3D",
-        "God Hand"
+        "Deus Ex",
+        "God Hand",
+        "Worms 3D"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -10384,6 +10408,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-22 21:22 UTC"
+    },
+    {
+      "headline": "Thread on /vmg/ naming Crazy Taxi and Persona 4",
+      "source": "4chan /vmg/",
+      "source_type": "4chan",
+      "feed": "4chan:vmg",
+      "link": "https://boards.4chan.org/vmg/thread/2316764",
+      "matched_game": "Crazy Taxi",
+      "matched_games": [
+        "Crazy Taxi",
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 21:21 UTC"
     },
     {
       "headline": "The US Government Is Officially Suing Roblox",
@@ -135495,45 +135539,6 @@
       "hype": 0,
       "timestamp": "2026-12-10 04:53 UTC",
       "views": 1184
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753474985",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 04:47 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Armored Core: Last Raven",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753474675",
-      "matched_game": "Armored Core: Last Raven",
-      "matched_games": [
-        "Armored Core: Last Raven"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 04:40 UTC"
     }
   ]
 }
