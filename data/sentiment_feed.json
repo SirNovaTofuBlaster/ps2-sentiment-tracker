@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 20:32:31 UTC",
+  "last_updated": "2026-12-24 20:34:59 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -3092,6 +3092,25 @@
       "timestamp": "2026-12-24 11:00 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Haunting Ground",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754487076",
+      "matched_game": "Haunting Ground",
+      "matched_games": [
+        "Haunting Ground"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 11:00 UTC"
+    },
+    {
       "headline": "Vingadores: Guerras Secretas é muito mais ambicioso do que Endgame",
       "source": "Eurogamer.pt Latest Articles Feed",
       "source_type": "news",
@@ -4665,19 +4684,20 @@
       "timestamp": "2026-12-24 03:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Persona 4 and Monster Hunter",
+      "headline": "Thread on /v/ naming The Warriors, Persona 4, Monster Hunter and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754472913",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "The Warriors",
       "matched_games": [
-        "Final Fantasy X",
+        "The Warriors",
         "Persona 4",
-        "Monster Hunter"
+        "Monster Hunter",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4756,7 +4776,7 @@
       "timestamp": "2026-12-24 02:52 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Viewtiful Joe, Metal Gear Solid 2 and 2 more",
+      "headline": "Thread on /v/ naming Deus Ex, Metal Gear Solid 2: Sons of Liberty, Viewtiful Joe and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -4764,6 +4784,7 @@
       "matched_game": "Deus Ex",
       "matched_games": [
         "Deus Ex",
+        "Metal Gear Solid 2: Sons of Liberty",
         "Viewtiful Joe",
         "Metal Gear Solid 2",
         "Persona 3",
