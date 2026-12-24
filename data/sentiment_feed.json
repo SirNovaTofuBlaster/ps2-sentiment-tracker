@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-24 22:28:37 UTC",
+  "last_updated": "2026-12-24 22:42:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754515843",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 22:09 UTC"
+    },
     {
       "headline": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
       "source": "PCGamer latest",
@@ -181,15 +200,15 @@
       "timestamp": "2026-12-24 21:09 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sonic Heroes and Shadow the Hedgehog",
+      "headline": "Thread on /v/ naming Shadow the Hedgehog and Sonic Heroes",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754512832",
-      "matched_game": "Sonic Heroes",
+      "matched_game": "Shadow the Hedgehog",
       "matched_games": [
-        "Sonic Heroes",
-        "Shadow the Hedgehog"
+        "Shadow the Hedgehog",
+        "Sonic Heroes"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4249,7 +4268,7 @@
       "timestamp": "2026-12-24 08:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2, Cowboy Bebop, SoulCalibur III and 11 more",
+      "headline": "Thread on /v/ naming Silent Hill 2, Way of the Samurai, Burnout Revenge and 14 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -4257,6 +4276,9 @@
       "matched_game": "Silent Hill 2",
       "matched_games": [
         "Silent Hill 2",
+        "Way of the Samurai",
+        "Burnout Revenge",
+        "LEGO Star Wars",
         "Cowboy Bebop",
         "SoulCalibur III",
         "Final Fantasy X",
@@ -5923,6 +5945,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 23:29 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Metal Slug 3",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13004480",
+      "matched_game": "Metal Slug 3",
+      "matched_games": [
+        "Metal Slug 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -132272,120 +132313,6 @@
       "hype": 0,
       "timestamp": "2026-12-10 22:46 UTC",
       "views": 76396
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts II, Kingdom Hearts, Persona 4 and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753529870",
-      "matched_game": "Kingdom Hearts II",
-      "matched_games": [
-        "Kingdom Hearts II",
-        "Kingdom Hearts",
-        "Persona 4",
-        "Romancing SaGa"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753529876",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter and Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753529707",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753529537",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:34 UTC"
-    },
-    {
-      "headline": "The Game Awards 2026 live stream",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/the-game-awards-2026-live-stream/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:30 UTC"
-    },
-    {
-      "headline": "All kitty litter lab locations in GTA 6",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/gta-6-kitty-litter-lab-locations/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 22:30 UTC"
     }
   ]
 }
