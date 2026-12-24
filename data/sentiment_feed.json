@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 00:34:08 UTC",
+  "last_updated": "2026-12-24 00:36:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -865,6 +865,25 @@
       "matched_game": "Stretch Panic",
       "matched_games": [
         "Stretch Panic"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 21:18 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754456131",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2636,15 +2655,16 @@
       "views": 10840
     },
     {
-      "headline": "Thread on /v/ naming Half-Life and Monster Hunter",
+      "headline": "Thread on /v/ naming Ratchet & Clank, Monster Hunter and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754442907",
-      "matched_game": "Half-Life",
+      "matched_game": "Ratchet & Clank",
       "matched_games": [
-        "Half-Life",
-        "Monster Hunter"
+        "Ratchet & Clank",
+        "Monster Hunter",
+        "Half-Life"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4820,7 +4840,7 @@
       "views": 8329
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Silent Hill 2 and Kingdom Hearts II",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Metal Gear Solid 2: Sons of Liberty, Silent Hill 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -4828,6 +4848,7 @@
       "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
         "Devil May Cry 3: Dante's Awakening",
+        "Metal Gear Solid 2: Sons of Liberty",
         "Silent Hill 2",
         "Kingdom Hearts II"
       ],
@@ -8391,13 +8412,14 @@
       "timestamp": "2026-12-23 00:18 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming SoulCalibur II",
+      "headline": "Thread on /vr/ naming Soul Calibur 2 and SoulCalibur II",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13002547",
-      "matched_game": "SoulCalibur II",
+      "matched_game": "Soul Calibur 2",
       "matched_games": [
+        "Soul Calibur 2",
         "SoulCalibur II"
       ],
       "match_score": 100,
@@ -9083,18 +9105,19 @@
       "timestamp": "2026-12-22 22:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Thing and The Arcade",
+      "headline": "Thread on /v/ naming Silent Hill 2, The Arcade and The Thing",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754397729",
-      "matched_game": "The Thing",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "The Thing",
-        "The Arcade"
+        "Silent Hill 2",
+        "The Arcade",
+        "The Thing"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -53825,19 +53848,20 @@
       "views": 30101
     },
     {
-      "headline": "Thread on /vr/ naming Resident Evil Code: Veronica X, Grandia II and Crazy Taxi",
+      "headline": "Thread on /vr/ naming Marvel vs. Capcom 2, Grandia II, Crazy Taxi and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12990267",
-      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_game": "Marvel vs. Capcom 2",
       "matched_games": [
-        "Resident Evil Code: Veronica X",
+        "Marvel vs. Capcom 2",
         "Grandia II",
-        "Crazy Taxi"
+        "Crazy Taxi",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135997,23 +136021,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 00:36 UTC"
-    },
-    {
-      "headline": "‘Playful colony builder’ Alien Architects announced for PC",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/playful-colony-builder-alien-architects-announced-for-pc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-10 00:34 UTC"
     }
   ]
 }
