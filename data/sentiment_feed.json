@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 03:55:42 UTC",
+  "last_updated": "2026-12-24 04:09:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -648,22 +648,23 @@
       "views": 164
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, The Sims, Grand Theft Auto: Vice City and 3 more",
+      "headline": "Thread on /v/ naming Silent Hill 2, The Sims, Grand Theft Auto: Vice City and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754463297",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
+        "Silent Hill 2",
         "The Sims",
         "Grand Theft Auto: Vice City",
+        "Grand Theft Auto: San Andreas",
         "Grand Theft Auto III",
         "Deus Ex",
         "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2441,19 +2442,20 @@
       "timestamp": "2026-12-23 18:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims, Grand Theft Auto: San Andreas and Grand Theft Auto III",
+      "headline": "Thread on /v/ naming Grand Theft Auto III, Grand Theft Auto: San Andreas, The Sims and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754447162",
-      "matched_game": "The Sims",
+      "matched_game": "Grand Theft Auto III",
       "matched_games": [
-        "The Sims",
+        "Grand Theft Auto III",
         "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III"
+        "The Sims",
+        "Splinter Cell"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -135482,61 +135484,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 04:27 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753473081",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 04:05 UTC"
-    },
-    {
-      "headline": "Saudi Arabia’s Public Investment Fund is reportedly closer to merging Savvy Games Group and Electronic Arts",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55457074",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 04:01 UTC"
-    },
-    {
-      "headline": "Thread on /vrpg/ naming Persona 3",
-      "source": "4chan /vrpg/",
-      "source_type": "4chan",
-      "feed": "4chan:vrpg",
-      "link": "https://boards.4chan.org/vrpg/thread/4186925",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 03:58 UTC"
     }
   ]
 }
