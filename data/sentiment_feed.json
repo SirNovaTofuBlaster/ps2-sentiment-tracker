@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 16:44:41 UTC",
+  "last_updated": "2026-12-24 16:47:10 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1117,6 +1117,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 13:23 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Hitman: Blood Money",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754491967",
+      "matched_game": "Hitman: Blood Money",
+      "matched_games": [
+        "Hitman: Blood Money"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 13:20 UTC"
     },
     {
       "headline": "Raiden I•II•DX Collection announced",
@@ -2720,14 +2739,13 @@
       "timestamp": "2026-12-24 08:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sniper Elite, Home Alone, Cowboy Bebop and 8 more",
+      "headline": "Thread on /v/ naming Home Alone, Cowboy Bebop, SoulCalibur III and 9 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754482717",
-      "matched_game": "Sniper Elite",
+      "matched_game": "Home Alone",
       "matched_games": [
-        "Sniper Elite",
         "Home Alone",
         "Cowboy Bebop",
         "SoulCalibur III",
@@ -2737,7 +2755,9 @@
         "Silent Hill 2",
         "Deus Ex",
         "Persona 3",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Sniper Elite",
+        "Ratchet: Deadlocked"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -133721,25 +133741,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 16:48 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Thing",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753505418",
-      "matched_game": "The Thing",
-      "matched_games": [
-        "The Thing"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 16:44 UTC"
     }
   ]
 }
