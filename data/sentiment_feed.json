@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 15:47:10 UTC",
+  "last_updated": "2026-12-24 15:49:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -72,6 +72,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-24 15:29 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754496965",
+      "matched_game": "Max Payne",
+      "matched_games": [
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 15:25 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
@@ -133879,45 +133898,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 15:53 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The DaVinci Code",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753502214",
-      "matched_game": "The DaVinci Code",
-      "matched_games": [
-        "The DaVinci Code"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 15:48 UTC"
-    },
-    {
-      "headline": "Beating EVERY PS2 Game #147: Singstar Queen (part 1)",
-      "source": "YouTube: PS2 or Die",
-      "source_type": "youtube",
-      "feed": "youtube:UC81naFdSS2bKzj51XDVltBQ",
-      "link": "https://www.youtube.com/watch?v=QlnkYkhuwYg",
-      "matched_game": "SingStar Queen",
-      "matched_games": [
-        "SingStar Queen"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 15:47 UTC",
-      "views": 220
     }
   ]
 }
