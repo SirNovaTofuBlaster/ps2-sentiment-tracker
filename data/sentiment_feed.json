@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 12:17:45 UTC",
+  "last_updated": "2026-12-24 12:29:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -120,6 +120,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-24 12:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754488940",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 11:58 UTC"
     },
     {
       "headline": "La IA facilita una oleada de mods con virus en uno de los juegos mejor valorados de Steam y Valve interviene",
@@ -1221,7 +1240,7 @@
       "timestamp": "2026-12-24 07:17 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Dark Cloud 2 and Dark Cloud",
+      "headline": "Thread on /v/ naming Dark Cloud 2, Dark Cloud and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1229,7 +1248,8 @@
       "matched_game": "Dark Cloud 2",
       "matched_games": [
         "Dark Cloud 2",
-        "Dark Cloud"
+        "Dark Cloud",
+        "Kingdom Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -134750,40 +134770,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 12:32 UTC"
-    },
-    {
-      "headline": "Jensen Huang, CEO da NVIDIA, vai receber apenas 1 dólar de salário até 2028",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/jensen-huang-ceo-da-nvidia-vai-receber-apenas-1-dolar-de-salario-ate-2028",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 12:27 UTC"
-    },
-    {
-      "headline": "How to Unlock All Grimwilds Subclasses",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/how-to-unlock-all-grimwilds-subclasses/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 12:18 UTC"
     }
   ]
 }
