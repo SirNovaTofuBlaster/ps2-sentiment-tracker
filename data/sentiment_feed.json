@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 11:04:57 UTC",
+  "last_updated": "2026-12-24 11:18:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -599,22 +599,23 @@
       "timestamp": "2026-12-24 08:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2, Cowboy Bebop, SoulCalibur III and 3 more",
+      "headline": "Thread on /v/ naming Deus Ex, Cowboy Bebop, SoulCalibur III and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754482717",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Silent Hill 2",
+        "Deus Ex",
         "Cowboy Bebop",
         "SoulCalibur III",
         "Final Fantasy X",
         "God of War II",
-        "Metal Gear Solid 2"
+        "Metal Gear Solid 2",
+        "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4660,21 +4661,22 @@
       "views": 19434
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Monster Hunter, Half-Life and 2 more",
+      "headline": "Thread on /v/ naming Max Payne, Monster Hunter, Half-Life and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754442907",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Max Payne",
       "matched_games": [
-        "Resident Evil 4",
+        "Max Payne",
         "Monster Hunter",
         "Half-Life",
         "Ratchet & Clank",
-        "Tokyo Xtreme Racer"
+        "Tokyo Xtreme Racer",
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -134903,61 +134905,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 11:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753488961",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 11:10 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753488860",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 11:06 UTC"
-    },
-    {
-      "headline": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 2,
-      "timestamp": "2026-12-10 11:04 UTC"
     }
   ]
 }
