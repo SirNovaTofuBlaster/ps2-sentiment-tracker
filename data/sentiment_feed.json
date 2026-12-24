@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 02:30:30 UTC",
+  "last_updated": "2026-12-24 02:44:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -738,6 +738,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-23 22:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Plan",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754461204",
+      "matched_game": "The Plan",
+      "matched_games": [
+        "The Plan"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-23 22:49 UTC"
     },
@@ -2152,6 +2171,25 @@
       "timestamp": "2026-12-23 19:12 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754448482",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-23 19:06 UTC"
+    },
+    {
       "headline": "Monster Hunter Outlanders - Official Yumia Adventurer Skill Overview Trailer",
       "source": "YouTube: IGN",
       "source_type": "youtube",
@@ -2711,13 +2749,14 @@
       "timestamp": "2026-12-23 17:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand",
+      "headline": "Thread on /v/ naming Worms 3D and God Hand",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754444806",
-      "matched_game": "God Hand",
+      "matched_game": "Worms 3D",
       "matched_games": [
+        "Worms 3D",
         "God Hand"
       ],
       "match_score": 100,
@@ -135516,25 +135555,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-10 02:48 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753468791",
-      "matched_game": "Metal Gear Solid 3: Snake Eater",
-      "matched_games": [
-        "Metal Gear Solid 3: Snake Eater"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-10 02:39 UTC"
     }
   ]
 }
