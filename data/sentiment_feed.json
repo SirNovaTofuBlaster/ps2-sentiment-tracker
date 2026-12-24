@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 09:26:55 UTC",
+  "last_updated": "2026-12-24 09:38:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -127,6 +127,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-24 08:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754483580",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 08:45 UTC"
     },
     {
       "headline": "Nintendo anuncia la compra de PUX Corporation, compañía de tecnología de reconocimiento de imágenes mediante IA",
@@ -8594,14 +8613,15 @@
       "timestamp": "2026-12-23 06:55 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Cold Fear",
+      "headline": "Thread on /vr/ naming Cold Fear and Resident Evil 4",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13003075",
       "matched_game": "Cold Fear",
       "matched_games": [
-        "Cold Fear"
+        "Cold Fear",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -135172,110 +135192,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-10 09:39 UTC"
-    },
-    {
-      "headline": "Kingdom Hearts 4 estará nos Game Awards",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/kingdom-hearts-4-estara-nos-game-awards",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 09:34 UTC"
-    },
-    {
-      "headline": "El Gobierno aclara cuánto ha costado Kill Democracy y pide a El Hormiguero que rectifique: No fueron 5 millones",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026344020/el-gobierno-aclara-cuanto-ha-costado-kill-democracy-y-pide-a-el-hormiguero-que-rectifique-no-fueron-5-millones/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 09:34 UTC"
-    },
-    {
-      "headline": "The best games of 2026, picked by NPR's staff",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55466037",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-10 09:33 UTC"
-    },
-    {
-      "headline": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 09:33 UTC"
-    },
-    {
-      "headline": "Trailer de Star Wars: Knights of the Old Republic Remake revelado antecipadamente",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/trailer-de-star-wars-knights-of-the-old-republic-remake-revelado-antecipadamente",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-10 09:29 UTC"
-    },
-    {
-      "headline": "Continúan las filtraciones de Injustice 3: salen a la luz los primeros detalles de su historia",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026344019/continuan-las-filtraciones-de-injustice-3-salen-a-la-luz-los-primeros-detalles-de-su-historia/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-10 09:29 UTC"
     }
   ]
 }
