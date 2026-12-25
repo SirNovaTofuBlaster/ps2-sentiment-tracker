@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-25 15:32:15 UTC",
+  "last_updated": "2026-12-25 15:34:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Yakuza 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754551910",
+      "matched_game": "Yakuza 2",
+      "matched_games": [
+        "Yakuza 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 15:18 UTC"
+    },
     {
       "headline": "Digital Foundry's Games of the Year 2026: The John Linneman Collection",
       "source": "YouTube: Digital Foundry",
@@ -892,6 +911,26 @@
       "views": 1062
     },
     {
+      "headline": "Thread on /v/ naming Final Fantasy X and Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754545245",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X",
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 11:38 UTC"
+    },
+    {
       "headline": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
       "source": "Polygon.com",
       "source_type": "news",
@@ -1427,17 +1466,19 @@
       "views": 11439
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Deus Ex, God Hand and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754535321",
-      "matched_game": "Spider-Man",
+      "matched_game": "Deus Ex",
       "matched_games": [
+        "Deus Ex",
+        "God Hand",
         "Spider-Man"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1594,7 +1635,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
