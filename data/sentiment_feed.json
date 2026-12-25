@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 09:23:36 UTC",
+  "last_updated": "2026-12-25 09:37:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -5855,14 +5855,14 @@
       "timestamp": "2026-12-24 08:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto III, Cowboy Bebop, SoulCalibur III and 19 more",
+      "headline": "Thread on /v/ naming Auto Modellista, Cowboy Bebop, SoulCalibur III and 20 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754482717",
-      "matched_game": "Grand Theft Auto III",
+      "matched_game": "Auto Modellista",
       "matched_games": [
-        "Grand Theft Auto III",
+        "Auto Modellista",
         "Cowboy Bebop",
         "SoulCalibur III",
         "Final Fantasy X",
@@ -5883,10 +5883,11 @@
         "Odin Sphere",
         "Battlestar Galactica",
         "Grand Theft Auto: San Andreas",
-        "Silent Hill 3"
+        "Silent Hill 3",
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -65646,15 +65647,16 @@
       "views": 13239
     },
     {
-      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 2",
+      "headline": "Thread on /vr/ naming Metal Gear Solid 3: Snake Eater, Metal Gear Solid 2 and Metal Gear Solid 2: Sons of Liberty",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12989796",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
       "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
-        "Metal Gear Solid 2"
+        "Metal Gear Solid 3: Snake Eater",
+        "Metal Gear Solid 2",
+        "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -120407,83 +120409,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-11 09:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753625491",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4",
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 09:32 UTC"
-    },
-    {
-      "headline": "Eggs for Bart?! - Simpsons: Hit & Run Remaster Revealed at The Game Awards",
-      "source": "Time Extension",
-      "source_type": "news",
-      "feed": "https://www.timeextension.com/feed",
-      "link": "https://www.timeextension.com/news/2026/12/eggs-for-bart-simpsons-hit-and-run-remaster-revealed-at-the-game-awards",
-      "matched_game": "The Simpsons: Hit & Run",
-      "matched_games": [
-        "The Simpsons: Hit & Run"
-      ],
-      "match_score": 89,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-11 09:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts, God Hand and Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753625198",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "God Hand",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 09:27 UTC"
-    },
-    {
-      "headline": "Segundo teaser de Persona 6",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/segundo-teaser-de-persona-6",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 09:26 UTC"
     }
   ]
 }
