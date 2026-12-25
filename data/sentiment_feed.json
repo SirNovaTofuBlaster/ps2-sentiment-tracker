@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-25 21:44:41 UTC",
+  "last_updated": "2026-12-25 21:58:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754570237",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 21:34 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Everybody's Golf",
       "source": "4chan /v/",
@@ -182,14 +201,15 @@
       "timestamp": "2026-12-25 20:53 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims",
+      "headline": "Thread on /v/ naming The Sims and Persona 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754567285",
       "matched_game": "The Sims",
       "matched_games": [
-        "The Sims"
+        "The Sims",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2431,13 +2451,14 @@
       "timestamp": "2026-12-25 12:05 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Iron Man and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754545827",
-      "matched_game": "Spider-Man",
+      "matched_game": "Iron Man",
       "matched_games": [
+        "Iron Man",
         "Spider-Man"
       ],
       "match_score": 100,
@@ -3917,6 +3938,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-25 00:56 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Manhunt 2",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13006857",
+      "matched_game": "Manhunt 2",
+      "matched_games": [
+        "Manhunt 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 00:55 UTC"
     },
     {
       "headline": "¿Conviene actualizar tu tarjeta de video esta Navidad? Ventajas reales de dar el salto a una tarjeta de última generación",
@@ -11983,16 +12023,17 @@
       "timestamp": "2026-12-23 20:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Capcom Fighting Jam, Tekken 5 and Resident Evil 4",
+      "headline": "Thread on /v/ naming Guitar Hero, Tekken 5, Resident Evil 4 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754452534",
-      "matched_game": "Capcom Fighting Jam",
+      "matched_game": "Guitar Hero",
       "matched_games": [
-        "Capcom Fighting Jam",
+        "Guitar Hero",
         "Tekken 5",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Capcom Fighting Jam"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -115037,98 +115078,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-11 22:00 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming The Arcade",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12980383",
-      "matched_game": "The Arcade",
-      "matched_games": [
-        "The Arcade"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:54 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Okami",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753675425",
-      "matched_game": "Okami",
-      "matched_games": [
-        "Okami"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:48 UTC"
-    },
-    {
-      "headline": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:45 UTC"
-    },
-    {
-      "headline": "ARK: Dragontopia - Launch Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "source_type": "youtube",
-      "feed": "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "link": "https://www.youtube.com/watch?v=GoHzK6l2Cuc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:45 UTC",
-      "views": 77950
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts II",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753675150",
-      "matched_game": "Kingdom Hearts II",
-      "matched_games": [
-        "Kingdom Hearts II"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:44 UTC"
     }
   ]
 }
