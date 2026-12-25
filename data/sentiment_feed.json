@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 14:37:45 UTC",
+  "last_updated": "2026-12-25 14:51:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -126,6 +126,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-25 13:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Unreal Tournament",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754548179",
+      "matched_game": "Unreal Tournament",
+      "matched_games": [
+        "Unreal Tournament"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 13:28 UTC"
     },
     {
       "headline": "All FC 27 TOTY lineup predictions",
@@ -961,19 +980,24 @@
       "timestamp": "2026-12-25 08:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Home Alone, Monster Hunter, Silent Hill 2 and 3 more",
+      "headline": "Thread on /v/ naming Final Fantasy X, God of War II, Home Alone and 8 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754540521",
-      "matched_game": "Home Alone",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
+        "Final Fantasy X",
+        "God of War II",
         "Home Alone",
-        "Monster Hunter",
         "Silent Hill 2",
         "Way of the Samurai",
         "Burnout Revenge",
-        "LEGO Star Wars"
+        "LEGO Star Wars",
+        "Monster Hunter",
+        "Wheel of Fortune",
+        "Taxi 3",
+        "Teen Titans"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -26086,6 +26110,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-21 23:00 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Burnout 3",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/12999915",
+      "matched_game": "Burnout 3",
+      "matched_games": [
+        "Burnout 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-21 22:59 UTC"
     },
     {
       "headline": "Christmas Eve in Manhattan: Remembering Parasite Eve",
@@ -118870,83 +118913,6 @@
       "hype": 1,
       "timestamp": "2026-12-11 14:53 UTC",
       "views": 103186
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753643395",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 14:50 UTC"
-    },
-    {
-      "headline": "BioShock 4 is now BioShock: Memento Mori, and the first trailer is here",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55526785",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 14:49 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Kingdom Hearts, Final Fantasy XII, Final Fantasy X and 2 more",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/590765945",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "Final Fantasy XII",
-        "Final Fantasy X",
-        "Kingdom Hearts II",
-        "Monsters Inc."
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 14:48 UTC"
-    },
-    {
-      "headline": "Which announcement from The Game Awards excited you the most?",
-      "source": "YouTube: PlayStation Access",
-      "source_type": "youtube",
-      "feed": "youtube:UC6yzV_xgKn8r77FkcmZyMSg",
-      "link": "https://www.youtube.com/shorts/6X0Ji0_bPk4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-11 14:38 UTC",
-      "views": 39422
     }
   ]
 }
