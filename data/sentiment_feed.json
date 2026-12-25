@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 21:16:55 UTC",
+  "last_updated": "2026-12-25 21:30:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2361,6 +2361,25 @@
       "timestamp": "2026-12-25 12:05 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754545827",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 12:02 UTC"
+    },
+    {
       "headline": "Feature: We Wish You a Very Merry Christmas",
       "source": "Push Square",
       "source_type": "news",
@@ -2912,14 +2931,14 @@
       "timestamp": "2026-12-25 08:31 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Harry Potter and The Philosopher's Stone, Home Alone, Silent Hill 2 and 9 more",
+      "headline": "Thread on /v/ naming Tales of the Abyss, Home Alone, Silent Hill 2 and 10 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754540521",
-      "matched_game": "Harry Potter and The Philosopher's Stone",
+      "matched_game": "Tales of the Abyss",
       "matched_games": [
-        "Harry Potter and The Philosopher's Stone",
+        "Tales of the Abyss",
         "Home Alone",
         "Silent Hill 2",
         "Way of the Samurai",
@@ -2930,10 +2949,11 @@
         "Taxi 3",
         "Teen Titans",
         "Final Fantasy X",
-        "God of War II"
+        "God of War II",
+        "Harry Potter and The Philosopher's Stone"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -115207,128 +115227,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-11 21:30 UTC"
-    },
-    {
-      "headline": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-11 21:29 UTC"
-    },
-    {
-      "headline": "Mangmi Air X Pro: Quick Look",
-      "source": "YouTube: Joey's Retro Handhelds",
-      "source_type": "youtube",
-      "feed": "youtube:UCwUiHJUm1wpSaUXiQt_H12A",
-      "link": "https://www.youtube.com/watch?v=w2eaapm4i1M",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:27 UTC",
-      "views": 11726
-    },
-    {
-      "headline": "'Witch on the Holy Night' confirma doblaje latino y revela su elenco principal para cines",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/witch-on-the-holy-night/115731/witch-on-the-holy-night-doblaje-latino-elenco-estreno-cines",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:26 UTC"
-    },
-    {
-      "headline": "The Witcher 4: CD Projekt Red explica por qué Lady Gaga es perfecta para interpretar a Aurelia Vanderhoff",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/the-witcher-4-1/115732/the-witcher-4-cd-projekt-red-explica-por-que-lady-gaga-es-perfecta-para-interpretar-a-aurelia-vander",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:26 UTC"
-    },
-    {
-      "headline": "Marathon’s Big Symbiosis Update Is A Step Forward, But Bungie’s Still Got Work To Do",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:22 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753673582",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:21 UTC"
-    },
-    {
-      "headline": "All active Petit Planet codes list",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 21:21 UTC"
     }
   ]
 }
