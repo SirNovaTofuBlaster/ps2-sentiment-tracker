@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 03:11:13 UTC",
+  "last_updated": "2026-12-25 03:13:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -41,6 +41,25 @@
       "timestamp": "2026-12-25 02:42 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754528450",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 02:36 UTC"
+    },
+    {
       "headline": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
       "source": "Polygon.com",
       "source_type": "news",
@@ -58,17 +77,18 @@
       "timestamp": "2026-12-25 02:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming King's Field IV",
+      "headline": "Thread on /v/ naming ICO and King's Field IV",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754527058",
-      "matched_game": "King's Field IV",
+      "matched_game": "ICO",
       "matched_games": [
+        "ICO",
         "King's Field IV"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -571,6 +591,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-24 23:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Area 51 and Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754518516",
+      "matched_game": "Area 51",
+      "matched_games": [
+        "Area 51",
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 23:04 UTC"
     },
     {
       "headline": "Dr. Seuss' The Cat in the Hat - PS2 Gameplay 4k 2160p / HD Textures (PCSX2)",
@@ -125813,78 +125853,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-11 03:13 UTC"
-    },
-    {
-      "headline": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-11 03:12 UTC"
-    },
-    {
-      "headline": "Until Dawn 2 - Official Yoona's Nightmare Trailer | The Game Awards 2026",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=9PJvCl-xmJ4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 03:12 UTC",
-      "views": 1512
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III and Tony Hawk Pro Skater 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753583796",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III",
-        "Tony Hawk Pro Skater 3"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 03:12 UTC"
-    },
-    {
-      "headline": "Back 4 Blood 2 Trailer Revealed At The Game Awards With A Release Date And A Closed Beta Test",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/back-4-blood-2-trailer-revealed-at-the-game-awards-with-a-release-date-and-a-closed-beta-test-2001007185",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 03:11 UTC"
     }
   ]
 }
