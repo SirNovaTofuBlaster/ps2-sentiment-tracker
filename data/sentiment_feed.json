@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 06:04:28 UTC",
+  "last_updated": "2026-12-25 06:18:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -59,6 +59,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-25 05:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4 and God Hand",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754533607",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "God Hand"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 04:42 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -137,15 +157,16 @@
       "timestamp": "2026-12-25 03:35 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tekken 4 and Conflict: Desert Storm",
+      "headline": "Thread on /v/ naming Silent Hill 2, Conflict: Desert Storm and Tekken 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754530547",
-      "matched_game": "Tekken 4",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Tekken 4",
-        "Conflict: Desert Storm"
+        "Silent Hill 2",
+        "Conflict: Desert Storm",
+        "Tekken 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -121359,78 +121380,6 @@
       "hype": 0,
       "timestamp": "2026-12-11 06:18 UTC",
       "views": 42554
-    },
-    {
-      "headline": "Ace Attorney: Next Chapter World Premiere Trailer from The Game Awards 2026",
-      "source": "YouTube: thegameawards",
-      "source_type": "youtube",
-      "feed": "youtube:UCqDS7KWjAPKv-7ZSlro9OiQ",
-      "link": "https://www.youtube.com/watch?v=JnebQyhcw_c",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 06:14 UTC",
-      "views": 53398
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753613964",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-11 06:12 UTC"
-    },
-    {
-      "headline": "Dawnfire World Premiere Trailer from The Game Awards 2026",
-      "source": "YouTube: thegameawards",
-      "source_type": "youtube",
-      "feed": "youtube:UCqDS7KWjAPKv-7ZSlro9OiQ",
-      "link": "https://www.youtube.com/watch?v=4i2BX_Ze7lY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 06:12 UTC",
-      "views": 64030
-    },
-    {
-      "headline": "How to get the Devil's Rope Gauntlet in GTA 6",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-11 06:04 UTC"
     }
   ]
 }
