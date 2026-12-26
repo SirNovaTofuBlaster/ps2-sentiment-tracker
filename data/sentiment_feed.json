@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 17:14:06 UTC",
+  "last_updated": "2026-12-26 17:27:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -484,14 +484,15 @@
       "views": 591
     },
     {
-      "headline": "Thread on /v/ naming Jak X",
+      "headline": "Thread on /v/ naming Jak X and Jak 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754609054",
       "matched_game": "Jak X",
       "matched_games": [
-        "Jak X"
+        "Jak X",
+        "Jak 3"
       ],
       "match_score": 100,
       "match_method": "exact",
@@ -625,15 +626,15 @@
       "timestamp": "2026-12-26 15:18 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Resident Evil Code: Veronica X",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754607717",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
-        "Resident Evil 4",
-        "Resident Evil Code: Veronica X"
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1434,6 +1435,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-26 13:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754603525",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 13:10 UTC"
     },
     {
       "headline": "Thread on /v/ naming Home Alone",
@@ -113347,61 +113367,6 @@
       "hype": 0,
       "timestamp": "2026-12-12 17:30 UTC",
       "views": 71703
-    },
-    {
-      "headline": "Thread on /vg/ naming The Sims",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/590882940",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 17:24 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753732262",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 17:20 UTC"
-    },
-    {
-      "headline": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 17:17 UTC"
     }
   ]
 }
