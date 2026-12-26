@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 13:41:47 UTC",
+  "last_updated": "2026-12-26 13:53:31 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -504,13 +504,14 @@
       "timestamp": "2026-12-26 11:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Armored Core: Silent Line and Armored Core 3",
+      "headline": "Thread on /v/ naming Just Cause, Armored Core: Silent Line and Armored Core 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754600949",
-      "matched_game": "Armored Core: Silent Line",
+      "matched_game": "Just Cause",
       "matched_games": [
+        "Just Cause",
         "Armored Core: Silent Line",
         "Armored Core 3"
       ],
@@ -1448,7 +1449,7 @@
       "timestamp": "2026-12-26 03:34 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 3, The Polar Express, Resident Evil Code: Veronica X and 1 more",
+      "headline": "Thread on /v/ naming Persona 3, Way of the Samurai, Burnout Revenge and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1456,6 +1457,9 @@
       "matched_game": "Persona 3",
       "matched_games": [
         "Persona 3",
+        "Way of the Samurai",
+        "Burnout Revenge",
+        "LEGO Star Wars",
         "The Polar Express",
         "Resident Evil Code: Veronica X",
         "Metal Gear Solid 2: Sons of Liberty"
@@ -113419,83 +113423,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 13:57 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X and Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753720301",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 13:50 UTC"
-    },
-    {
-      "headline": "Dead or Alive 2",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/4liNSOr4BsU",
-      "matched_game": "Dead or Alive 2",
-      "matched_games": [
-        "Dead or Alive 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 13:50 UTC",
-      "views": 2329
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex and Monster Hunter",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753720140",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 13:46 UTC"
-    },
-    {
-      "headline": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-12 13:43 UTC"
     }
   ]
 }
