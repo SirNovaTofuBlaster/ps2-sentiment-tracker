@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 10:48:34 UTC",
+  "last_updated": "2026-12-26 11:02:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -22,17 +22,18 @@
       "timestamp": "2026-12-26 10:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754599594",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -113610,58 +113611,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 11:04 UTC"
-    },
-    {
-      "headline": "Netflix’s 30-Part Zombie-Thriller Series Is a Masterpiece From Start to Finish",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/santa-clarita-diet-netflix-zombie-comedy/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-12 11:00 UTC"
-    },
-    {
-      "headline": "38 Years Later, the Definitive Cold War Panic Thriller Is Officially Free on Tubi",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/miracle-mile-free-tubi/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 11:00 UTC"
-    },
-    {
-      "headline": "BioShock Studio Head Explains Why It Needs a Remake",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=_iucY0e_mjc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-12 11:00 UTC",
-      "views": 226010
     }
   ]
 }
