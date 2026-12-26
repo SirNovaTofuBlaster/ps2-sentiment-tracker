@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-26 03:55:30 UTC",
+  "last_updated": "2026-12-26 04:09:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Romancing SaGa",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754587939",
+      "matched_game": "Romancing SaGa",
+      "matched_games": [
+        "Romancing SaGa"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 04:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754587874",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 03:58 UTC"
+    },
     {
       "headline": "Thread on /v/ naming God of War",
       "source": "4chan /v/",
@@ -1377,16 +1415,16 @@
       "timestamp": "2026-12-25 19:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man, Spider-Man and Fantastic 4",
+      "headline": "Thread on /v/ naming Spider-Man, Fantastic 4 and Iron Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754563102",
-      "matched_game": "Iron Man",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Iron Man",
         "Spider-Man",
-        "Fantastic 4"
+        "Fantastic 4",
+        "Iron Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4366,18 +4404,19 @@
       "timestamp": "2026-12-25 05:16 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy and God of War",
+      "headline": "Thread on /v/ naming Jurassic Park: Operation Genesis, God of War and Jak and Daxter: The Precursor Legacy",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754534598",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_game": "Jurassic Park: Operation Genesis",
       "matched_games": [
-        "Jak and Daxter: The Precursor Legacy",
-        "God of War"
+        "Jurassic Park: Operation Genesis",
+        "God of War",
+        "Jak and Daxter: The Precursor Legacy"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -114018,45 +114057,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 04:12 UTC"
-    },
-    {
-      "headline": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
-      "source": "PlayStation.Blog",
-      "source_type": "news",
-      "feed": "https://blog.playstation.com/feed/",
-      "link": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 04:08 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Deus Ex, Half-Life, Kingdom Hearts II and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753697182",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Half-Life",
-        "Kingdom Hearts II",
-        "Final Fantasy X-2"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 04:02 UTC"
     }
   ]
 }
