@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 19:05:38 UTC",
+  "last_updated": "2026-12-26 19:08:09 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1027,7 +1027,7 @@
       "views": 389
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Resident Evil 4, Okami and 2 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Resident Evil 4, Okami and 7 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -1037,8 +1037,13 @@
         "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
         "Okami",
+        "Breath of Fire: Dragon Quarter",
+        "Capcom Fighting Evolution",
+        "Final Fight: Streetwise",
+        "Shadow of Rome",
         "Viewtiful Joe",
-        "God Hand"
+        "God Hand",
+        "Killer 7"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -1939,6 +1944,25 @@
       "hype": 0,
       "timestamp": "2026-12-26 14:15 UTC",
       "views": 14483
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754605439",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 14:12 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4, Tak and The Power of Juju and Shadow the Hedgehog",
@@ -110770,19 +110794,20 @@
       "views": 1244
     },
     {
-      "headline": "Thread on /vr/ naming Wild ARMs 5, God of War and Gitaroo Man",
+      "headline": "Thread on /vr/ naming The Arcade, Wild ARMs 5, God of War and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12982474",
-      "matched_game": "Wild ARMs 5",
+      "matched_game": "The Arcade",
       "matched_games": [
+        "The Arcade",
         "Wild ARMs 5",
         "God of War",
         "Gitaroo Man"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -113163,24 +113188,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 19:08 UTC"
-    },
-    {
-      "headline": "ROBLOX PIGGY AOTO JUMPSCARE - Roblox Piggy New Update",
-      "source": "YouTube: Video Game News",
-      "source_type": "youtube",
-      "feed": "youtube:UCitsvZeConV2Im24BVFH8hg",
-      "link": "https://www.youtube.com/shorts/0eTEXJxD1sU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 19:06 UTC",
-      "views": 4289
     }
   ]
 }
