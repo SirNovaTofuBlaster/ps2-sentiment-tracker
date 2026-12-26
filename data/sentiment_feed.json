@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 22:26:40 UTC",
+  "last_updated": "2026-12-26 22:40:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,44 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-26 22:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming LEGO Batman",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754626751",
+      "matched_game": "LEGO Batman",
+      "matched_games": [
+        "LEGO Batman"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 22:20 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754626509",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 22:14 UTC"
     },
     {
       "headline": "Thread on /v/ naming Final Fantasy XII, Metal Gear Solid 3: Snake Eater and Final Fantasy X",
@@ -60,7 +98,7 @@
       "timestamp": "2026-12-26 21:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand, Resident Evil 4 and God of War",
+      "headline": "Thread on /v/ naming God Hand, God of War and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -68,8 +106,8 @@
       "matched_game": "God Hand",
       "matched_games": [
         "God Hand",
-        "Resident Evil 4",
-        "God of War"
+        "God of War",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1001,6 +1039,25 @@
       "hype": 0,
       "timestamp": "2026-12-26 18:05 UTC",
       "views": 37036
+    },
+    {
+      "headline": "Thread on /v/ naming WALL-E",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754614537",
+      "matched_game": "WALL-E",
+      "matched_games": [
+        "WALL-E"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 18:03 UTC"
     },
     {
       "headline": "All Escape from Tarkov: UNTAR Control achievements and how to complete them",
@@ -9518,6 +9575,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-25 03:35 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Final Fantasy X",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13007153",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 03:30 UTC"
     },
     {
       "headline": "Thread on /v/ naming Conflict: Desert Storm, Tekken 4 and Silent Hill 2",
@@ -50747,18 +50823,20 @@
       "timestamp": "2026-12-19 17:07 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming TimeSplitters 2 and Fatal Frame",
+      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty, Metal Gear Solid 3: Snake Eater, Fatal Frame and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12994994",
-      "matched_game": "TimeSplitters 2",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
-        "TimeSplitters 2",
-        "Fatal Frame"
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Metal Gear Solid 3: Snake Eater",
+        "Fatal Frame",
+        "TimeSplitters 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112733,43 +112811,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 22:41 UTC"
-    },
-    {
-      "headline": "What is my greatest challenge as a developer ? #gamedev",
-      "source": "YouTube: Modern Vintage Gamer",
-      "source_type": "youtube",
-      "feed": "youtube:UCjFaPUcJU1vwk193mnW_w1w",
-      "link": "https://www.youtube.com/shorts/kmeuvvc8Ot0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-12 22:32 UTC",
-      "views": 62848
-    },
-    {
-      "headline": "Thread on /v/ naming Monster House",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753751336",
-      "matched_game": "Monster House",
-      "matched_games": [
-        "Monster House"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 22:26 UTC"
     }
   ]
 }
