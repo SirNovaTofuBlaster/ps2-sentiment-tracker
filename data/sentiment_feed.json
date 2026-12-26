@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 08:11:35 UTC",
+  "last_updated": "2026-12-26 08:25:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -75,6 +75,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-26 05:08 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Persona 3",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13009929",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 05:01 UTC"
     },
     {
       "headline": "Top 10 Nintendo Switch 2 and Switch games of 2026",
@@ -739,15 +758,17 @@
       "timestamp": "2026-12-26 00:09 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sopranos and Grand Theft Auto III",
+      "headline": "Thread on /v/ naming The Godfather, Miami Vice, Grand Theft Auto III and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754577826",
-      "matched_game": "The Sopranos",
+      "matched_game": "The Godfather",
       "matched_games": [
-        "The Sopranos",
-        "Grand Theft Auto III"
+        "The Godfather",
+        "Miami Vice",
+        "Grand Theft Auto III",
+        "The Sopranos"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -113531,82 +113552,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 08:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753708256",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 08:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter and King's Field IV",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753708101",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter",
-        "King's Field IV"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 08:19 UTC"
-    },
-    {
-      "headline": "GTA 6 te deja arruinar por completo uno de los momentos más esperados y épicos de todo el juego",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026346001/gta-6-te-deja-arruinar-por-completo-uno-de-los-momentos-mas-esperados-y-epicos-de-todo-el-juego/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 08:15 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Red Faction",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753707825",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
-      "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
-        "Red Faction"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 08:13 UTC"
     }
   ]
 }
