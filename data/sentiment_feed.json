@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 20:59:11 UTC",
+  "last_updated": "2026-12-26 21:01:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1214,6 +1214,25 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-26 17:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754611728",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 16:59 UTC"
     },
     {
       "headline": "Thread on /v/ naming MegaMan X7",
@@ -5056,15 +5075,16 @@
       "timestamp": "2026-12-25 23:27 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Fatal Frame and Monster Hunter",
+      "headline": "Thread on /v/ naming Rally Championship, Monster Hunter and Fatal Frame",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754575845",
-      "matched_game": "Fatal Frame",
+      "matched_game": "Rally Championship",
       "matched_games": [
-        "Fatal Frame",
-        "Monster Hunter"
+        "Rally Championship",
+        "Monster Hunter",
+        "Fatal Frame"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112984,24 +113004,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-12 21:02 UTC"
-    },
-    {
-      "headline": "This Game Boy Music Player Plays 1900+ Games",
-      "source": "YouTube: Pat the NES Punk",
-      "source_type": "youtube",
-      "feed": "youtube:UC1wdop56K-ORxh37G6-fs7A",
-      "link": "https://www.youtube.com/watch?v=E-CRHsbUPKk",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 21:00 UTC",
-      "views": 23973
     }
   ]
 }
