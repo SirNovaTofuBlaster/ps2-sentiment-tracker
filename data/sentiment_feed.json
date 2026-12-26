@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 02:01:47 UTC",
+  "last_updated": "2026-12-26 02:15:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-26 01:55 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754582197",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 01:47 UTC"
     },
     {
       "headline": "Pokémon Snap Kiosk",
@@ -391,18 +410,19 @@
       "timestamp": "2026-12-26 00:10 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 4 and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X-2, Final Fantasy X and Persona 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754577887",
-      "matched_game": "Persona 4",
+      "matched_game": "Final Fantasy X-2",
       "matched_games": [
-        "Persona 4",
-        "Final Fantasy X"
+        "Final Fantasy X-2",
+        "Final Fantasy X",
+        "Persona 4"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -627,6 +647,25 @@
       "hype": 0,
       "timestamp": "2026-12-25 22:15 UTC",
       "views": 227
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754571969",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-25 22:06 UTC"
     },
     {
       "headline": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
@@ -1182,16 +1221,16 @@
       "timestamp": "2026-12-25 19:19 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man, Fantastic 4 and Iron Man",
+      "headline": "Thread on /v/ naming Iron Man, Spider-Man and Fantastic 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754563102",
-      "matched_game": "Spider-Man",
+      "matched_game": "Iron Man",
       "matched_games": [
+        "Iron Man",
         "Spider-Man",
-        "Fantastic 4",
-        "Iron Man"
+        "Fantastic 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -43323,7 +43362,7 @@
       "timestamp": "2026-12-19 23:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 2 more",
+      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 3 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -43334,7 +43373,8 @@
         "Fatal Frame",
         "Resident Evil Code: Veronica X",
         "Run Like Hell: Hunt or Be Hunted",
-        "Silent Hill 4: The Room"
+        "Silent Hill 4: The Room",
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -114105,26 +114145,6 @@
       "hype": 0,
       "timestamp": "2026-12-12 02:15 UTC",
       "views": 277546
-    },
-    {
-      "headline": "Thread on /v/ naming Iron Man and Midnight Club 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753691942",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man",
-        "Midnight Club 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 02:08 UTC"
     }
   ]
 }
