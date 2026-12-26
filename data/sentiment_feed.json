@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 09:35:11 UTC",
+  "last_updated": "2026-12-26 09:51:31 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -191,6 +191,25 @@
       "hype": 0,
       "timestamp": "2026-12-26 08:00 UTC",
       "views": 267
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754594964",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 07:28 UTC"
     },
     {
       "headline": "Thread on /v/ naming Astro Boy",
@@ -113533,44 +113552,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-12 09:55 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Arcana Heart, Wheel of Fortune and Dark Angel",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753711356",
-      "matched_game": "Arcana Heart",
-      "matched_games": [
-        "Arcana Heart",
-        "Wheel of Fortune",
-        "Dark Angel"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-12 09:49 UTC"
-    },
-    {
-      "headline": "El jefe de Rockstar estaba harto de que al cine le permitieran mucho más que a los videojuegos, según un ex-GTA",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026346004/el-jefe-de-rockstar-estaba-harto-de-que-al-cine-le-permitieran-mucho-mas-que-a-los-videojuegos-segun-un-exgta/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-12 09:45 UTC"
     }
   ]
 }
