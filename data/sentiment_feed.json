@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27 16:29:45 UTC",
+  "last_updated": "2026-12-27 16:43:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vr/ naming Burnout 3",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13013132",
+      "matched_game": "Burnout 3",
+      "matched_games": [
+        "Burnout 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 16:31 UTC"
+    },
     {
       "headline": "Thread on /v/ naming ICO",
       "source": "4chan /v/",
@@ -4069,17 +4088,18 @@
       "timestamp": "2026-12-26 18:54 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /vr/ naming Splinter Cell and Metal Gear Solid 2: Sons of Liberty",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13011094",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Splinter Cell",
       "matched_games": [
+        "Splinter Cell",
         "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112437,62 +112457,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 16:44 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming SSX 3 and Peter Pan",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753799151",
-      "matched_game": "SSX 3",
-      "matched_games": [
-        "SSX 3",
-        "Peter Pan"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 16:37 UTC"
-    },
-    {
-      "headline": "On the definition of ‘retro games’",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55623225",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 16:34 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Spider-Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753798737",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 16:30 UTC"
     }
   ]
 }
