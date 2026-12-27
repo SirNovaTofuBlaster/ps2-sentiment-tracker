@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 19:49:56 UTC",
+  "last_updated": "2026-12-27 20:03:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -213,6 +213,25 @@
       "timestamp": "2026-12-27 18:46 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754673759",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 18:38 UTC"
+    },
+    {
       "headline": "Everyone FORGOT About This With Nintendo Switch 2....",
       "source": "YouTube: RGT 85",
       "source_type": "youtube",
@@ -303,13 +322,14 @@
       "views": 802
     },
     {
-      "headline": "Thread on /v/ naming Unreal Tournament",
+      "headline": "Thread on /v/ naming Half-Life and Unreal Tournament",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754672387",
-      "matched_game": "Unreal Tournament",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Unreal Tournament"
       ],
       "match_score": 100,
@@ -2733,17 +2753,18 @@
       "views": 3913
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Tekken 4, Soul Calibur 2 and 1 more",
+      "headline": "Thread on /v/ naming Splinter Cell, Soul Calibur 2, Metal Gear Solid 2: Sons of Liberty and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754654750",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Splinter Cell",
       "matched_games": [
-        "Resident Evil 4",
-        "Tekken 4",
+        "Splinter Cell",
         "Soul Calibur 2",
-        "Metal Gear Solid 2: Sons of Liberty"
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Resident Evil 4",
+        "Tekken 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112607,59 +112628,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 20:06 UTC"
-    },
-    {
-      "headline": "Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 20:00 UTC"
-    },
-    {
-      "headline": "Nintendo pre-order updates – December 13, 2026 – Duskbloods, Injustice 3, Spyro, Tales of the Abyss: Reprise, more",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/",
-      "matched_game": "Tales of the Abyss",
-      "matched_games": [
-        "Tales of the Abyss"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 20:00 UTC"
-    },
-    {
-      "headline": "How to beat Anara Chillwind in WoW Forever Hyjal Summit",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/how-to-beat-anara-chillwind-in-wow-forever-hyjal-summit/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:54 UTC"
     }
   ]
 }
