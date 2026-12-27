@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 19:47:24 UTC",
+  "last_updated": "2026-12-27 19:49:56 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -192,6 +192,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-27 18:48 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Digimon Rumble Arena 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754674194",
+      "matched_game": "Digimon Rumble Arena 2",
+      "matched_games": [
+        "Digimon Rumble Arena 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 18:46 UTC"
     },
     {
       "headline": "Everyone FORGOT About This With Nintendo Switch 2....",
@@ -1885,14 +1904,15 @@
       "timestamp": "2026-12-27 14:41 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Rogue Galaxy",
+      "headline": "Thread on /v/ naming Rogue Galaxy and Dark Cloud",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754662125",
       "matched_game": "Rogue Galaxy",
       "matched_games": [
-        "Rogue Galaxy"
+        "Rogue Galaxy",
+        "Dark Cloud"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112640,25 +112660,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 19:54 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Sims",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753811034",
-      "matched_game": "The Sims",
-      "matched_games": [
-        "The Sims"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:47 UTC"
     }
   ]
 }
