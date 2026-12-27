@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 07:28:37 UTC",
+  "last_updated": "2026-12-27 07:42:38 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -105,6 +105,25 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-27 04:38 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Odin Sphere",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754643108",
+      "matched_game": "Odin Sphere",
+      "matched_games": [
+        "Odin Sphere"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 04:33 UTC"
     },
     {
       "headline": "3 Elite Movies To Watch on Netflix This Weekend",
@@ -11584,16 +11603,17 @@
       "timestamp": "2026-12-25 00:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Armored Core 3, Deus Ex and Monster Hunter",
+      "headline": "Thread on /v/ naming Armored Core 2, Deus Ex, Monster Hunter and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754521632",
-      "matched_game": "Armored Core 3",
+      "matched_game": "Armored Core 2",
       "matched_games": [
-        "Armored Core 3",
+        "Armored Core 2",
         "Deus Ex",
-        "Monster Hunter"
+        "Monster Hunter",
+        "Armored Core 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -72339,18 +72359,19 @@
       "views": 30101
     },
     {
-      "headline": "Thread on /vr/ naming Final Fantasy X, Grandia II, Crazy Taxi and 2 more",
+      "headline": "Thread on /vr/ naming Resident Evil Code: Veronica X, Marvel vs. Capcom 2, Dead or Alive 2 and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12990267",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
-        "Final Fantasy X",
-        "Grandia II",
-        "Crazy Taxi",
         "Resident Evil Code: Veronica X",
-        "Marvel vs. Capcom 2"
+        "Marvel vs. Capcom 2",
+        "Dead or Alive 2",
+        "Crazy Taxi",
+        "Grandia II",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -112709,60 +112730,6 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-13 08:00 UTC"
-    },
-    {
-      "headline": "Hunting retro game deals on eBay",
-      "source": "YouTube: PeteDorr",
-      "source_type": "youtube",
-      "feed": "youtube:UCeTvRtfRFyWXdO_ZbyArPjA",
-      "link": "https://www.youtube.com/watch?v=D87Wv3wirzU",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 07:41 UTC",
-      "views": 5680
-    },
-    {
-      "headline": "Thread on /v/ naming Tekken Tag Tournament",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753778508",
-      "matched_game": "Tekken Tag Tournament",
-      "matched_games": [
-        "Tekken Tag Tournament"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 07:33 UTC"
-    },
-    {
-      "headline": "How the BioShock Remake Aims To Improve a Classic – ‘If We Weren’t Cataloging the Biggest Criticisms and Trying To Address Them, We Would Be Making a Mistake’",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55606313",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 1,
-      "timestamp": "2026-12-13 07:31 UTC"
     }
   ]
 }
