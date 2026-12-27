@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 11:16:42 UTC",
+  "last_updated": "2026-12-27 11:30:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -107,6 +107,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-27 10:30 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Arcana Heart",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13012580",
+      "matched_game": "Arcana Heart",
+      "matched_games": [
+        "Arcana Heart"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 10:17 UTC"
     },
     {
       "headline": "Los 26 del 26: Call of Duty Modern Warfare 4, el regreso del shooter por todo lo alto",
@@ -1038,6 +1057,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-27 02:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754635962",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 01:46 UTC"
     },
     {
       "headline": "Exzisus  Taito’s Forgotten Arcade Shooter Is Out of This World",
@@ -11773,21 +11811,22 @@
       "timestamp": "2026-12-25 01:56 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Zone of the Enders, Final Fantasy X, Ratchet & Clank and 2 more",
+      "headline": "Thread on /vr/ naming Final Fantasy X, Deus Ex, Ratchet & Clank and 3 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13006931",
-      "matched_game": "Zone of the Enders",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Zone of the Enders",
         "Final Fantasy X",
+        "Deus Ex",
         "Ratchet & Clank",
         "Ty the Tasmanian Tiger",
-        "Simpsons Road Rage"
+        "Simpsons Road Rage",
+        "Zone of the Enders"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112578,23 +112617,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 11:35 UTC"
-    },
-    {
-      "headline": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 11:29 UTC"
     }
   ]
 }
