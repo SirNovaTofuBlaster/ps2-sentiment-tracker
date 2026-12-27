@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 09:22:36 UTC",
+  "last_updated": "2026-12-27 09:36:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -89,6 +89,25 @@
       "hype": 0,
       "timestamp": "2026-12-27 08:00 UTC",
       "views": 132
+    },
+    {
+      "headline": "Thread on /v/ naming The Hobbit",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754649302",
+      "matched_game": "The Hobbit",
+      "matched_games": [
+        "The Hobbit"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 07:49 UTC"
     },
     {
       "headline": "Day 891 of posting a Daily Screenshots from the games I've been playing",
@@ -365,18 +384,19 @@
       "timestamp": "2026-12-27 03:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Fatal Frame, Radiata Stories, Persona 3 and 2 more",
+      "headline": "Thread on /v/ naming Shadow Hearts, Radiata Stories, Persona 3 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754641334",
-      "matched_game": "Fatal Frame",
+      "matched_game": "Shadow Hearts",
       "matched_games": [
-        "Fatal Frame",
+        "Shadow Hearts",
         "Radiata Stories",
         "Persona 3",
         "Area 51",
-        "Deus Ex"
+        "Deus Ex",
+        "Fatal Frame"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1448,13 +1468,14 @@
       "views": 20773
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754625694",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
+        "Devil May Cry 3: Dante's Awakening",
         "Silent Hill 2"
       ],
       "match_score": 100,
@@ -112625,45 +112646,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 09:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753781840",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 09:25 UTC"
-    },
-    {
-      "headline": "Winning eleven 16",
-      "source": "YouTube: ANGEL PS2",
-      "source_type": "youtube",
-      "feed": "youtube:UCgHPug_ZesHYlCA-Jc25VgQ",
-      "link": "https://www.youtube.com/shorts/9GcVqCi4UkI",
-      "matched_game": "Winning Eleven: Pro Evolution Soccer 2007",
-      "matched_games": [
-        "Winning Eleven: Pro Evolution Soccer 2007"
-      ],
-      "match_score": 92,
-      "match_method": "variant",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 09:23 UTC",
-      "views": 8440
     }
   ]
 }
