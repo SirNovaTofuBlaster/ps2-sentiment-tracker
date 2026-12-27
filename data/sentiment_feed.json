@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 01:46:39 UTC",
+  "last_updated": "2026-12-27 02:00:50 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -688,22 +688,22 @@
       "timestamp": "2026-12-26 21:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, God of War, God Hand and 3 more",
+      "headline": "Thread on /v/ naming God Hand, God of War, Resident Evil 4 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754625520",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "God Hand",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
-        "God of War",
         "God Hand",
+        "God of War",
         "Resident Evil 4",
         "Okami",
+        "Devil May Cry 3: Dante's Awakening",
         "Viewtiful Joe"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -10835,15 +10835,16 @@
       "timestamp": "2026-12-25 00:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter and Deus Ex",
+      "headline": "Thread on /v/ naming Armored Core 3, Deus Ex and Monster Hunter",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754521632",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Armored Core 3",
       "matched_games": [
-        "Monster Hunter",
-        "Deus Ex"
+        "Armored Core 3",
+        "Deus Ex",
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112724,42 +112725,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 02:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753764298",
-      "matched_game": "Tales of the Abyss",
-      "matched_games": [
-        "Tales of the Abyss"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 01:56 UTC"
-    },
-    {
-      "headline": "Super Virtua Fighter with Super FX 2",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55599447",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 01:47 UTC"
     }
   ]
 }
