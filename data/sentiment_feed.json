@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 07:44:51 UTC",
+  "last_updated": "2026-12-27 07:56:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -52,6 +52,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-27 06:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Silent Hill 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754646585",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 06:13 UTC"
     },
     {
       "headline": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
@@ -11620,7 +11640,7 @@
       "timestamp": "2026-12-25 00:08 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Armored Core 2, Deus Ex, Monster Hunter and 1 more",
+      "headline": "Thread on /v/ naming Armored Core 2, Armored Core 3, Deus Ex and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -11628,9 +11648,9 @@
       "matched_game": "Armored Core 2",
       "matched_games": [
         "Armored Core 2",
+        "Armored Core 3",
         "Deus Ex",
-        "Monster Hunter",
-        "Armored Core 3"
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
