@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 06:47:57 UTC",
+  "last_updated": "2026-12-27 06:59:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -363,7 +363,7 @@
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -952,6 +952,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-26 22:59 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Silent Hill 2",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13011693",
+      "matched_game": "Silent Hill 2",
+      "matched_games": [
+        "Silent Hill 2"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 22:55 UTC"
     },
     {
       "headline": "Dora Saves the Snow Princess PS2 Review",
