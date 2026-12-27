@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 00:08:49 UTC",
+  "last_updated": "2026-12-27 00:20:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -275,17 +275,20 @@
       "timestamp": "2026-12-26 22:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Tony Hawk's Underground 2, Unreal Tournament, Grand Theft Auto: San Andreas and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754627149",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Tony Hawk's Underground 2",
       "matched_games": [
-        "Grand Theft Auto: San Andreas"
+        "Tony Hawk's Underground 2",
+        "Unreal Tournament",
+        "Grand Theft Auto: San Andreas",
+        "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -482,20 +485,21 @@
       "timestamp": "2026-12-26 21:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand, God of War, Resident Evil 4 and 1 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, God Hand, God of War and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754625520",
-      "matched_game": "God Hand",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
+        "Resident Evil 4",
         "God Hand",
         "God of War",
-        "Resident Evil 4",
-        "Okami"
+        "Okami",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1137,17 +1141,18 @@
       "views": 7043
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "headline": "Thread on /v/ naming Alone in the Dark and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754616975",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Alone in the Dark",
       "matched_games": [
+        "Alone in the Dark",
         "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2198,7 +2203,7 @@
       "views": 24295
     },
     {
-      "headline": "Thread on /vr/ naming Okami, Tony Hawk's Underground, Rally Championship and 2 more",
+      "headline": "Thread on /vr/ naming Okami, Tony Hawk's Underground, Rally Championship and 4 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -2209,6 +2214,8 @@
         "Tony Hawk's Underground",
         "Rally Championship",
         "Dark Cloud",
+        "Star Wars Bounty Hunter",
+        "The Arcade",
         "Kingdom Hearts"
       ],
       "match_score": 100,
@@ -3089,17 +3096,18 @@
       "timestamp": "2026-12-26 14:38 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow Hearts, SoulCalibur III, The Polar Express and 1 more",
+      "headline": "Thread on /v/ naming Persona 3 FES, SoulCalibur III, The Polar Express and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754606231",
-      "matched_game": "Shadow Hearts",
+      "matched_game": "Persona 3 FES",
       "matched_games": [
-        "Shadow Hearts",
+        "Persona 3 FES",
         "SoulCalibur III",
         "The Polar Express",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Shadow Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112862,43 +112870,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 00:33 UTC"
-    },
-    {
-      "headline": "No Headphone Jack? Use this! 90s Sound Inspired the Monk GTR DAC",
-      "source": "YouTube: Retro Handhelds",
-      "source_type": "youtube",
-      "feed": "youtube:UC3IYhdamzjvEJ9CwkQa4RAw",
-      "link": "https://www.youtube.com/shorts/kHdhgKkG1wA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 00:18 UTC",
-      "views": 2023
-    },
-    {
-      "headline": "Thread on /vr/ naming Deus Ex",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12982085",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 00:11 UTC"
     }
   ]
 }
