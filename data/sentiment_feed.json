@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 08:39:40 UTC",
+  "last_updated": "2026-12-27 08:53:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -314,20 +314,21 @@
       "timestamp": "2026-12-27 03:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex, Radiata Stories, Persona 3 and 1 more",
+      "headline": "Thread on /v/ naming Fatal Frame, Radiata Stories, Persona 3 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754641334",
-      "matched_game": "Deus Ex",
+      "matched_game": "Fatal Frame",
       "matched_games": [
-        "Deus Ex",
+        "Fatal Frame",
         "Radiata Stories",
         "Persona 3",
-        "Area 51"
+        "Area 51",
+        "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112721,40 +112722,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-13 09:00 UTC"
-    },
-    {
-      "headline": "Sony registra una curiosa patente centrada en los jugadores que hacen 'ragequit' en plena partida",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026347002/sony-registra-una-curiosa-patente-centrada-en-los-jugadores-que-hacen-ragequit-en-plena-partida/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 08:45 UTC"
-    },
-    {
-      "headline": "Nintendo Switch 2 and Switch file sizes – Yooka-Laylee and the Impossible Lair: Definitive Edition, Stardust: Wish of Witch, more",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-2-and-switch-file-sizes-yooka-laylee-impossible-lair-definitive-edition-stardust-wish-witches-more/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 08:40 UTC"
     }
   ]
 }
