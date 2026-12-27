@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 19:20:45 UTC",
+  "last_updated": "2026-12-27 19:34:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -999,16 +999,16 @@
       "timestamp": "2026-12-27 16:32 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Burnout 3, Burnout Dominator and Burnout Revenge",
+      "headline": "Thread on /vr/ naming Burnout Dominator, Burnout Revenge and Burnout 3",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13013132",
-      "matched_game": "Burnout 3",
+      "matched_game": "Burnout Dominator",
       "matched_games": [
-        "Burnout 3",
         "Burnout Dominator",
-        "Burnout Revenge"
+        "Burnout Revenge",
+        "Burnout 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1774,6 +1774,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 14:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754662348",
+      "matched_game": "Silent Hill 3",
+      "matched_games": [
+        "Silent Hill 3"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 14:43 UTC"
     },
     {
       "headline": "Thread on /v/ naming Sonic Unleashed",
@@ -3773,14 +3792,15 @@
       "timestamp": "2026-12-27 02:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil 4 and Resident Evil Code: Veronica X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754637097",
       "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Resident Evil Code: Veronica X"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -112683,133 +112703,6 @@
       "hype": 0,
       "timestamp": "2026-12-13 19:34 UTC",
       "views": 3462
-    },
-    {
-      "headline": "Who should you pick from FC 27 Cambiaso vs Wesley Festive Showdowns SBC",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/who-should-you-pick-from-fc-27-cambiaso-vs-wesley-festive-showdowns-sbc/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:33 UTC"
-    },
-    {
-      "headline": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:31 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753809786",
-      "matched_game": "Max Payne",
-      "matched_games": [
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:27 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753809762",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:26 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Dark Cloud",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753809668",
-      "matched_game": "Dark Cloud",
-      "matched_games": [
-        "Dark Cloud"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:25 UTC"
-    },
-    {
-      "headline": "All Barrow Deeps entrances in WoW Forever",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-barrow-deeps-entrances-in-wow-forever/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753809562",
-      "matched_game": "Devil May Cry",
-      "matched_games": [
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 19:23 UTC"
     }
   ]
 }
