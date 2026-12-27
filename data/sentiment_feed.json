@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 20:05:58 UTC",
+  "last_updated": "2026-12-27 20:17:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -70,6 +70,25 @@
       "hype": 0,
       "timestamp": "2026-12-27 19:30 UTC",
       "views": 147
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754675996",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 19:23 UTC"
     },
     {
       "headline": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards",
@@ -262,6 +281,49 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 18:46 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Romancing SaGa, Deus Ex and 3 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754673990",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
+      "matched_games": [
+        "Metal Gear Solid 3: Snake Eater",
+        "Romancing SaGa",
+        "Deus Ex",
+        "God Hand",
+        "Half-Life",
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 18:43 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Top Gun",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754674045",
+      "matched_game": "Top Gun",
+      "matched_games": [
+        "Top Gun"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 18:43 UTC"
     },
     {
       "headline": "Thread on /v/ naming Half-Life",
@@ -2804,21 +2866,21 @@
       "views": 3913
     },
     {
-      "headline": "Thread on /v/ naming Splinter Cell, Soul Calibur 2, Metal Gear Solid 2: Sons of Liberty and 2 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Soul Calibur 2, Metal Gear Solid 2: Sons of Liberty and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754654750",
-      "matched_game": "Splinter Cell",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Splinter Cell",
+        "Resident Evil 4",
         "Soul Calibur 2",
         "Metal Gear Solid 2: Sons of Liberty",
-        "Resident Evil 4",
-        "Tekken 4"
+        "Tekken 4",
+        "Splinter Cell"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3955,15 +4017,15 @@
       "timestamp": "2026-12-27 02:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Resident Evil Code: Veronica X",
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754637097",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Resident Evil Code: Veronica X",
       "matched_games": [
-        "Resident Evil 4",
-        "Resident Evil Code: Veronica X"
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -9654,16 +9716,17 @@
       "timestamp": "2026-12-26 03:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Arcana Heart, The Hulk and Blade 2",
+      "headline": "Thread on /v/ naming SoulCalibur II, The Hulk, Blade 2 and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754586864",
-      "matched_game": "Arcana Heart",
+      "matched_game": "SoulCalibur II",
       "matched_games": [
-        "Arcana Heart",
+        "SoulCalibur II",
         "The Hulk",
-        "Blade 2"
+        "Blade 2",
+        "Arcana Heart"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112642,43 +112705,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 20:31 UTC"
-    },
-    {
-      "headline": "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Park: ‘I Should Be Digging A Hole Right Now’",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 20:16 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Auto Modellista and Gran Turismo 4",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12983471",
-      "matched_game": "Auto Modellista",
-      "matched_games": [
-        "Auto Modellista",
-        "Gran Turismo 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 20:06 UTC"
     }
   ]
 }
