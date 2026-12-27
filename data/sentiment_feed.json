@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 23:08:44 UTC",
+  "last_updated": "2026-12-27 23:22:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -108,6 +108,27 @@
       "hype": 0,
       "timestamp": "2026-12-27 22:00 UTC",
       "views": 416
+    },
+    {
+      "headline": "Thread on /v/ naming Miami Vice, Deus Ex and Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754683385",
+      "matched_game": "Miami Vice",
+      "matched_games": [
+        "Miami Vice",
+        "Deus Ex",
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 21:42 UTC"
     },
     {
       "headline": "Thread on /v/ naming Kingdom Hearts, Devil May Cry, Max Payne and 1 more",
@@ -315,6 +336,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 20:29 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Top Gun",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754679459",
+      "matched_game": "Top Gun",
+      "matched_games": [
+        "Top Gun"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 20:28 UTC"
     },
     {
       "headline": "Finding Super Metroid at the Antique Mall",
@@ -1115,15 +1155,15 @@
       "timestamp": "2026-12-27 17:49 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Enter the Matrix and 10,000 Bullets",
+      "headline": "Thread on /v/ naming 10,000 Bullets and Enter the Matrix",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754671243",
-      "matched_game": "Enter the Matrix",
+      "matched_game": "10,000 Bullets",
       "matched_games": [
-        "Enter the Matrix",
-        "10,000 Bullets"
+        "10,000 Bullets",
+        "Enter the Matrix"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112443,24 +112483,6 @@
       "hype": 0,
       "timestamp": "2026-12-13 23:24 UTC",
       "views": 415975
-    },
-    {
-      "headline": "Stage Tour PS5 Unboxing",
-      "source": "YouTube: Retro Video Game Pickups",
-      "source_type": "youtube",
-      "feed": "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ",
-      "link": "https://www.youtube.com/shorts/nXtexEGsEyI",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 23:12 UTC",
-      "views": 21520
     }
   ]
 }
