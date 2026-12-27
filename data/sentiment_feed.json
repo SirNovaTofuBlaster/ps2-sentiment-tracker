@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 18:50:39 UTC",
+  "last_updated": "2026-12-27 18:53:10 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -72,6 +72,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-27 18:27 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Splinter Cell",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754673162",
+      "matched_game": "Splinter Cell",
+      "matched_games": [
+        "Splinter Cell"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 18:26 UTC"
     },
     {
       "headline": "SONY PS1 🧡",
@@ -660,17 +679,18 @@
       "timestamp": "2026-12-27 17:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Everybody's Golf and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754668753",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Everybody's Golf",
       "matched_games": [
+        "Everybody's Golf",
         "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
