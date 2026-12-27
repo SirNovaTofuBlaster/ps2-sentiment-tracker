@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 09:50:39 UTC",
+  "last_updated": "2026-12-27 10:04:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -105,6 +105,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 08:31 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754649750",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 08:05 UTC"
     },
     {
       "headline": "Prehistoric Isle in 1930  A Dinosaur Filled Arcade Shooter",
@@ -112546,80 +112565,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 10:04 UTC"
-    },
-    {
-      "headline": "The Sunday Papers",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/the-sunday-papers-840",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 10:00 UTC"
-    },
-    {
-      "headline": "Poll: Which Red Steel 2 Box Art Is The Best?",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/features/poll-which-red-steel-2-box-art-is-the-best",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-13 10:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Spider-Man and Iron Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753783025",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man",
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 10:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy X-2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753782848",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Final Fantasy X-2"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 09:55 UTC"
     }
   ]
 }
