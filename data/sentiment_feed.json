@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 01:05:56 UTC",
+  "last_updated": "2026-12-27 01:17:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -461,17 +461,18 @@
       "timestamp": "2026-12-26 22:14 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754626449",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -574,22 +575,22 @@
       "timestamp": "2026-12-26 21:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Viewtiful Joe, Devil May Cry 3: Dante's Awakening and 3 more",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, God of War, God Hand and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754625520",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
-        "Resident Evil 4",
-        "Viewtiful Joe",
         "Devil May Cry 3: Dante's Awakening",
         "God of War",
         "God Hand",
-        "Okami"
+        "Resident Evil 4",
+        "Okami",
+        "Viewtiful Joe"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -615,6 +616,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-26 21:51 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754625160",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 21:46 UTC"
     },
     {
       "headline": "Anything else you'd like to share Jenna?",
@@ -112736,42 +112756,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-13 01:23 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts II",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753761746",
-      "matched_game": "Kingdom Hearts II",
-      "matched_games": [
-        "Kingdom Hearts II"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 01:12 UTC"
-    },
-    {
-      "headline": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": true,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 01:05 UTC"
     }
   ]
 }
