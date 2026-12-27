@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 21:57:41 UTC",
+  "last_updated": "2026-12-27 22:11:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 21:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754682654",
+      "matched_game": "Devil May Cry",
+      "matched_games": [
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 21:28 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 3 and Persona 4",
@@ -965,6 +984,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 17:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Enter the Matrix and 10,000 Bullets",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754671243",
+      "matched_game": "Enter the Matrix",
+      "matched_games": [
+        "Enter the Matrix",
+        "10,000 Bullets"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 17:46 UTC"
     },
     {
       "headline": "Thread on /v/ naming God of War and God of War II",
@@ -2870,13 +2909,14 @@
       "timestamp": "2026-12-27 12:47 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty",
+      "headline": "Thread on /vr/ naming Metal Gear Solid 3: Snake Eater and Metal Gear Solid 2: Sons of Liberty",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13012693",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
       "matched_games": [
+        "Metal Gear Solid 3: Snake Eater",
         "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
@@ -112630,60 +112670,6 @@
       "hype": 0,
       "timestamp": "2026-12-13 22:11 UTC",
       "views": 15307
-    },
-    {
-      "headline": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 22:07 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming God Hand",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753819717",
-      "matched_game": "God Hand",
-      "matched_games": [
-        "God Hand"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-13 22:06 UTC"
-    },
-    {
-      "headline": "ReModel Launcher! A Recomp Launcher for Sega Model 2; But Is It Good?",
-      "source": "YouTube: Video Game Esoterica",
-      "source_type": "youtube",
-      "feed": "youtube:UCn2pQB4jsCTLUtx2NIkCvUg",
-      "link": "https://www.youtube.com/watch?v=HAmJWhW_esk",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-13 22:00 UTC",
-      "views": 14933
     }
   ]
 }
