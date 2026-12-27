@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27 00:47:11 UTC",
+  "last_updated": "2026-12-27 00:49:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vg/ naming Persona 3",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/592400279",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 00:43 UTC"
+    },
     {
       "headline": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
       "source": "Nintendo Life",
@@ -293,20 +312,21 @@
       "timestamp": "2026-12-26 22:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tony Hawk's Underground 2, Unreal Tournament, Grand Theft Auto: San Andreas and 1 more",
+      "headline": "Thread on /v/ naming Deus Ex, Grand Theft Auto: San Andreas, Half-Life and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754627149",
-      "matched_game": "Tony Hawk's Underground 2",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Tony Hawk's Underground 2",
-        "Unreal Tournament",
+        "Deus Ex",
         "Grand Theft Auto: San Andreas",
-        "Half-Life"
+        "Half-Life",
+        "Tony Hawk's Underground 2",
+        "Unreal Tournament"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -49016,7 +49036,7 @@
       "timestamp": "2026-12-19 23:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 3 more",
+      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 4 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -49028,7 +49048,8 @@
         "Resident Evil Code: Veronica X",
         "Run Like Hell: Hunt or Be Hunted",
         "Silent Hill 4: The Room",
-        "Grand Theft Auto III"
+        "Grand Theft Auto III",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
