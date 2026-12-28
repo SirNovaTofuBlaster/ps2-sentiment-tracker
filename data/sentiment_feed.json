@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-28 02:56:45 UTC",
+  "last_updated": "2026-12-28 03:10:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Persona 3 FES",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754699812",
+      "matched_game": "Persona 3 FES",
+      "matched_games": [
+        "Persona 3 FES"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 03:04 UTC"
+    },
+    {
+      "headline": "Thread on /vg/ naming Fatal Frame",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/592513378",
+      "matched_game": "Fatal Frame",
+      "matched_games": [
+        "Fatal Frame"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 02:58 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Half-Life",
       "source": "4chan /v/",
@@ -2482,19 +2520,21 @@
       "timestamp": "2026-12-27 16:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Metal Gear Solid 3: Snake Eater and Monster Hunter",
+      "headline": "Thread on /v/ naming Devil May Cry, Spider-Man 2, Monster Hunter and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754667202",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Devil May Cry",
       "matched_games": [
+        "Devil May Cry",
+        "Spider-Man 2",
+        "Monster Hunter",
         "Metal Gear Solid 2: Sons of Liberty",
-        "Metal Gear Solid 3: Snake Eater",
-        "Monster Hunter"
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112273,48 +112313,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 03:11 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753837826",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 03:05 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Shadow of the Colossus, Gran Turismo 4, God of War and 1 more",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12983914",
-      "matched_game": "Shadow of the Colossus",
-      "matched_games": [
-        "Shadow of the Colossus",
-        "Gran Turismo 4",
-        "God of War",
-        "Tekken 5"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 03:04 UTC"
     }
   ]
 }
