@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-28 04:22:39 UTC",
+  "last_updated": "2026-12-28 04:36:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754703218",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 04:23 UTC"
+    },
     {
       "headline": "PS2 Collecting Is About To Get even MORE INSANE!",
       "source": "YouTube: Legally Insane Gamer",
@@ -112362,46 +112381,6 @@
       "hype": 0,
       "timestamp": "2026-12-14 04:42 UTC",
       "views": 7080
-    },
-    {
-      "headline": "Thread on /v/ naming Ratchet & Clank and God of War",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753841679",
-      "matched_game": "Ratchet & Clank",
-      "matched_games": [
-        "Ratchet & Clank",
-        "God of War"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 04:30 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Silent Hill 2 and Silent Hill 3",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12983967",
-      "matched_game": "Silent Hill 2",
-      "matched_games": [
-        "Silent Hill 2",
-        "Silent Hill 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 04:22 UTC"
     }
   ]
 }
