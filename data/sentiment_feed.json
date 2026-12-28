@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 07:00:48 UTC",
+  "last_updated": "2026-12-28 07:13:29 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -240,6 +240,25 @@
       "hype": 0,
       "timestamp": "2026-12-28 04:16 UTC",
       "views": 5699
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754702347",
+      "matched_game": "Spider-Man 2",
+      "matched_games": [
+        "Spider-Man 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 04:02 UTC"
     },
     {
       "headline": "Thread on /v/ naming The Warriors",
@@ -771,6 +790,29 @@
       "hype": 0,
       "timestamp": "2026-12-28 01:00 UTC",
       "views": 248
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4, Grand Theft Auto: The Trilogy, Everybody's Golf and 2 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754693442",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4",
+        "Grand Theft Auto: The Trilogy",
+        "Everybody's Golf",
+        "Persona 4",
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 00:53 UTC"
     },
     {
       "headline": "Thread on /vg/ naming Deus Ex",
@@ -1538,6 +1580,26 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 20:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man and Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754679792",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man",
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112223,25 +112285,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 07:17 UTC"
-    },
-    {
-      "headline": "Oficial: este día veremos el primer gameplay del remake de The Simpsons Hit and Run",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026348001/oficial-este-dia-veremos-el-primer-gameplay-del-remake-de-the-simpsons-hit-and-run/",
-      "matched_game": "The Simpsons: Hit & Run",
-      "matched_games": [
-        "The Simpsons: Hit & Run"
-      ],
-      "match_score": 91,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-14 07:09 UTC"
     }
   ]
 }
