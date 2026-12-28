@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 01:31:50 UTC",
+  "last_updated": "2026-12-28 01:45:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -599,20 +599,20 @@
       "views": 3820
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening Special Edition, Deus Ex, Max Payne and 1 more",
+      "headline": "Thread on /v/ naming Miami Vice, Deus Ex, Max Payne and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754683385",
-      "matched_game": "Devil May Cry 3: Dante's Awakening Special Edition",
+      "matched_game": "Miami Vice",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening Special Edition",
+        "Miami Vice",
         "Deus Ex",
         "Max Payne",
-        "Miami Vice"
+        "Devil May Cry 3: Dante's Awakening Special Edition"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3375,13 +3375,14 @@
       "views": 3934
     },
     {
-      "headline": "Thread on /v/ naming Pac-Man World 2",
+      "headline": "Thread on /v/ naming Monster Hunter and Pac-Man World 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754660224",
-      "matched_game": "Pac-Man World 2",
+      "matched_game": "Monster Hunter",
       "matched_games": [
+        "Monster Hunter",
         "Pac-Man World 2"
       ],
       "match_score": 100,
