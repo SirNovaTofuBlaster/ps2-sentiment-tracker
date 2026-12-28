@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 21:26:24 UTC",
+  "last_updated": "2026-12-28 21:28:58 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -317,6 +317,25 @@
       "timestamp": "2026-12-28 20:17 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Area 51",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754738143",
+      "matched_game": "Area 51",
+      "matched_games": [
+        "Area 51"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 20:11 UTC"
+    },
+    {
       "headline": "Thread on /vg/ naming Monster Hunter",
       "source": "4chan /vg/",
       "source_type": "4chan",
@@ -361,6 +380,26 @@
       "matched_game": "Iron Man",
       "matched_games": [
         "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 20:06 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Beyond Good & Evil and Beyond Good and Evil",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754737940",
+      "matched_game": "Beyond Good & Evil",
+      "matched_games": [
+        "Beyond Good & Evil",
+        "Beyond Good and Evil"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -890,13 +929,14 @@
       "timestamp": "2026-12-28 18:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Dynasty Warriors 3",
+      "headline": "Thread on /v/ naming Resident Evil Outbreak and Dynasty Warriors 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754733568",
-      "matched_game": "Dynasty Warriors 3",
+      "matched_game": "Resident Evil Outbreak",
       "matched_games": [
+        "Resident Evil Outbreak",
         "Dynasty Warriors 3"
       ],
       "match_score": 100,
@@ -109505,25 +109545,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-14 21:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming God of War",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753887361",
-      "matched_game": "God of War",
-      "matched_games": [
-        "God of War"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:27 UTC"
     }
   ]
 }
