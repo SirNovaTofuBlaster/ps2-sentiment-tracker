@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-28 00:32:12 UTC",
+  "last_updated": "2026-12-28 00:34:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming LEGO Batman",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754691803",
+      "matched_game": "LEGO Batman",
+      "matched_games": [
+        "LEGO Batman"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 00:20 UTC"
+    },
     {
       "headline": "Luigi’s Mansion on Super NES (SFX2)",
       "source": "Forum: Lemmy retrogaming",
@@ -6547,13 +6566,14 @@
       "timestamp": "2026-12-26 18:48 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "headline": "Thread on /v/ naming Kingdom Hearts and Tales of the Abyss",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754616534",
-      "matched_game": "Tales of the Abyss",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Tales of the Abyss"
       ],
       "match_score": 100,
@@ -7572,7 +7592,7 @@
       "views": 120792
     },
     {
-      "headline": "Thread on /vr/ naming Okami, Kingdom Hearts, Tony Hawk's Underground and 6 more",
+      "headline": "Thread on /vr/ naming Okami, Silent Hill 2, Kingdom Hearts and 7 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -7580,6 +7600,7 @@
       "matched_game": "Okami",
       "matched_games": [
         "Okami",
+        "Silent Hill 2",
         "Kingdom Hearts",
         "Tony Hawk's Underground",
         "Rally Championship",
