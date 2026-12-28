@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 01:02:42 UTC",
+  "last_updated": "2026-12-28 01:16:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -37,6 +37,26 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-28 00:45 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Sonic Heroes and The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754691912",
+      "matched_game": "Sonic Heroes",
+      "matched_games": [
+        "Sonic Heroes",
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 00:22 UTC"
     },
     {
       "headline": "Thread on /v/ naming LEGO Batman",
@@ -290,6 +310,25 @@
       "timestamp": "2026-12-27 22:57 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Splinter Cell",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754685535",
+      "matched_game": "Splinter Cell",
+      "matched_games": [
+        "Splinter Cell"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 22:20 UTC"
+    },
+    {
       "headline": "Amazing Must-Play XBOX Bangers",
       "source": "YouTube: TechDweeb",
       "source_type": "youtube",
@@ -397,19 +436,20 @@
       "views": 2184
     },
     {
-      "headline": "Thread on /v/ naming Miami Vice, Deus Ex and Max Payne",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening Special Edition, Deus Ex, Max Payne and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754683385",
-      "matched_game": "Miami Vice",
+      "matched_game": "Devil May Cry 3: Dante's Awakening Special Edition",
       "matched_games": [
-        "Miami Vice",
+        "Devil May Cry 3: Dante's Awakening Special Edition",
         "Deus Ex",
-        "Max Payne"
+        "Max Payne",
+        "Miami Vice"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -787,6 +827,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-27 19:49 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754676545",
+      "matched_game": "Kingdom Hearts",
+      "matched_games": [
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-27 19:34 UTC"
     },
     {
       "headline": "Portta AH180 Scaler Testing",
@@ -112264,80 +112323,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 01:24 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Monster Hunter",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753832125",
-      "matched_game": "Monster Hunter",
-      "matched_games": [
-        "Monster Hunter"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 01:15 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753832058",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 01:14 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753831695",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 01:08 UTC"
-    },
-    {
-      "headline": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-14 01:08 UTC"
     }
   ]
 }
