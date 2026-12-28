@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 21:28:58 UTC",
+  "last_updated": "2026-12-28 21:42:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -889,21 +889,21 @@
       "timestamp": "2026-12-28 18:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2, Silent Hill 3, Black and 2 more",
+      "headline": "Thread on /v/ naming Silent Hill 3, Silent Hill 2, Black and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754733908",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Silent Hill 3",
       "matched_games": [
-        "Silent Hill 2",
         "Silent Hill 3",
+        "Silent Hill 2",
         "Black",
         "Silent Hill: Origins",
         "The Arcade"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1761,6 +1761,25 @@
       "hype": 0,
       "timestamp": "2026-12-28 16:20 UTC",
       "views": 83072
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754726607",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 16:20 UTC"
     },
     {
       "headline": "Thread on /v/ naming Teen Titans",
@@ -60432,7 +60451,7 @@
       "timestamp": "2026-12-19 23:00 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 4 more",
+      "headline": "Thread on /vg/ naming Alone in the Dark, Fatal Frame, Resident Evil Code: Veronica X and 5 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -60445,7 +60464,8 @@
         "Run Like Hell: Hunt or Be Hunted",
         "Silent Hill 4: The Room",
         "Grand Theft Auto III",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -109439,112 +109459,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 21:47 UTC"
-    },
-    {
-      "headline": "Halo: Campaign Evolved recibe gratis su actualización Firefight Winter Update este 15 de diciembre",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/halo-campaign-evolved/115753/halo-campaign-evolved-firefight-fecha-estreno",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:39 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming King Arthur",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753887996",
-      "matched_game": "King Arthur",
-      "matched_games": [
-        "King Arthur"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:39 UTC"
-    },
-    {
-      "headline": "567: THE A1200 Is Here! Behind the Scenes with Retro Games Ltd",
-      "source": "Podcast: The Retro Hour (Retro Gaming Podcast)",
-      "source_type": "podcast",
-      "feed": "https://audioboom.com/channels/4970769.rss",
-      "link": "https://audioboom.com/posts/8993075",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 3",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753887683",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:34 UTC"
-    },
-    {
-      "headline": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:33 UTC"
-    },
-    {
-      "headline": "Matthew Lewis Would Have Played Any Role In The Witcher 4: ‘I’d Have Been A Little Goblin That’s Being Slaughtered In A Cave Somewhere’",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/matthew-lewis-joins-the-witcher-4-cast-as-a-huge-fan-id-have-been-a-little-goblin-thats-being-slaughtered-in-a-cave-somewhere-2001008618",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-14 21:30 UTC"
     }
   ]
 }
