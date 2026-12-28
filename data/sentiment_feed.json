@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 20:32:06 UTC",
+  "last_updated": "2026-12-28 20:45:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -513,15 +513,15 @@
       "timestamp": "2026-12-28 18:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3, Silent Hill 2, Black and 2 more",
+      "headline": "Thread on /v/ naming Silent Hill 2, Silent Hill 3, Black and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754733908",
-      "matched_game": "Silent Hill 3",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Silent Hill 3",
         "Silent Hill 2",
+        "Silent Hill 3",
         "Black",
         "Silent Hill: Origins",
         "The Arcade"
@@ -22791,6 +22791,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-24 19:19 UTC"
+    },
+    {
+      "headline": "Thread on /vm/ naming Unreal Tournament",
+      "source": "4chan /vm/",
+      "source_type": "4chan",
+      "feed": "4chan:vm",
+      "link": "https://boards.4chan.org/vm/thread/3366166",
+      "matched_game": "Unreal Tournament",
+      "matched_games": [
+        "Unreal Tournament"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-24 19:18 UTC"
     },
     {
       "headline": "Best players for FC 27 Frostbite Anchor Evolution",
@@ -109668,62 +109687,6 @@
       "hype": 0,
       "timestamp": "2026-12-14 20:45 UTC",
       "views": 14774
-    },
-    {
-      "headline": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-14 20:38 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Pro Evolution Soccer and Jackie Chan Adventures",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/591119965",
-      "matched_game": "Pro Evolution Soccer",
-      "matched_games": [
-        "Pro Evolution Soccer",
-        "Jackie Chan Adventures"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 20:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753884123",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 20:33 UTC"
     }
   ]
 }
