@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 16:41:27 UTC",
+  "last_updated": "2026-12-28 16:44:08 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -493,6 +493,45 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-28 15:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754724470",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 15:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Metal Gear Solid 3: Snake Eater",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754724338",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_games": [
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Metal Gear Solid 3: Snake Eater"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 15:27 UTC"
     },
     {
       "headline": "M64 AV Adapter",
@@ -1095,19 +1134,19 @@
       "timestamp": "2026-12-28 13:43 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Max Payne, Splinter Cell and SOCOM",
+      "headline": "Thread on /v/ naming SOCOM, Splinter Cell and Max Payne",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754720408",
-      "matched_game": "Max Payne",
+      "matched_game": "SOCOM",
       "matched_games": [
-        "Max Payne",
+        "SOCOM",
         "Splinter Cell",
-        "SOCOM"
+        "Max Payne"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2922,6 +2961,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-28 04:50 UTC"
+    },
+    {
+      "headline": "Thread on /vrpg/ naming Devil May Cry 3: Dante's Awakening Special Edition",
+      "source": "4chan /vrpg/",
+      "source_type": "4chan",
+      "feed": "4chan:vrpg",
+      "link": "https://boards.4chan.org/vrpg/thread/4203132",
+      "matched_game": "Devil May Cry 3: Dante's Awakening Special Edition",
+      "matched_games": [
+        "Devil May Cry 3: Dante's Awakening Special Edition"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 04:34 UTC"
     },
     {
       "headline": "Thread on /v/ naming Freedom Fighters",
@@ -9403,6 +9461,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-26 22:54 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Jak II and Ratchet & Clank",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754627451",
+      "matched_game": "Jak II",
+      "matched_games": [
+        "Jak II",
+        "Ratchet & Clank"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-26 22:35 UTC"
     },
     {
       "headline": "Dora Saves the Snow Princess PS2 Review",
@@ -110669,23 +110747,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 16:44 UTC"
-    },
-    {
-      "headline": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-14 16:42 UTC"
     }
   ]
 }
