@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 03:42:04 UTC",
+  "last_updated": "2026-12-28 03:53:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -5247,20 +5247,22 @@
       "timestamp": "2026-12-27 02:43 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Odin Sphere, Half-Life, Max Payne and 1 more",
+      "headline": "Thread on /v/ naming Silent Hill 2, Half-Life, Max Payne and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754638486",
-      "matched_game": "Odin Sphere",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Odin Sphere",
+        "Silent Hill 2",
         "Half-Life",
         "Max Payne",
-        "Romance of the Three Kingdoms VIII"
+        "Romance of the Three Kingdoms VIII",
+        "Odin Sphere",
+        "Yakuza"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -112237,25 +112239,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 03:53 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753839762",
-      "matched_game": "Jak and Daxter: The Precursor Legacy",
-      "matched_games": [
-        "Jak and Daxter: The Precursor Legacy"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-14 03:46 UTC"
     }
   ]
 }
