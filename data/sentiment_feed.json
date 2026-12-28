@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-28 02:28:39 UTC",
+  "last_updated": "2026-12-28 02:42:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754698420",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 02:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming The Suffering",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754697698",
+      "matched_game": "The Suffering",
+      "matched_games": [
+        "The Suffering"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 02:18 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Deus Ex and Persona 3",
       "source": "4chan /v/",
@@ -1045,17 +1083,18 @@
       "views": 125034
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter, Metal Gear Solid 3: Snake Eater, God of War and 1 more",
+      "headline": "Thread on /v/ naming Forbidden Siren, Metal Gear Solid 3: Snake Eater, God of War and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754677350",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Forbidden Siren",
       "matched_games": [
-        "Monster Hunter",
+        "Forbidden Siren",
         "Metal Gear Solid 3: Snake Eater",
         "God of War",
-        "Devil May Cry"
+        "Devil May Cry",
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -112334,23 +112373,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-14 02:50 UTC"
-    },
-    {
-      "headline": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-14 02:35 UTC"
     }
   ]
 }
