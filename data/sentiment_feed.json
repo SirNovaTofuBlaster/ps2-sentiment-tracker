@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-29 16:45:13 UTC",
+  "last_updated": "2026-12-29 16:56:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Jak and Daxter: The Precursor Legacy",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754788759",
+      "matched_game": "Jak and Daxter: The Precursor Legacy",
+      "matched_games": [
+        "Jak and Daxter: The Precursor Legacy"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 16:48 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Midnight Club",
       "source": "4chan /v/",
@@ -1964,18 +1983,19 @@
       "timestamp": "2026-12-29 11:35 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter and Grandia III",
+      "headline": "Thread on /v/ naming Deus Ex, Grandia III and Monster Hunter",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754775028",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Monster Hunter",
-        "Grandia III"
+        "Deus Ex",
+        "Grandia III",
+        "Monster Hunter"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2035,13 +2055,14 @@
       "timestamp": "2026-12-29 11:28 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Burnout 3",
+      "headline": "Thread on /v/ naming Burnout Revenge and Burnout 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754774510",
-      "matched_game": "Burnout 3",
+      "matched_game": "Burnout Revenge",
       "matched_games": [
+        "Burnout Revenge",
         "Burnout 3"
       ],
       "match_score": 100,
@@ -3085,6 +3106,26 @@
       "hype": 0,
       "timestamp": "2026-12-29 05:45 UTC",
       "views": 6569
+    },
+    {
+      "headline": "Thread on /v/ naming The Plan and Kingdom Hearts",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754763989",
+      "matched_game": "The Plan",
+      "matched_games": [
+        "The Plan",
+        "Kingdom Hearts"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 05:39 UTC"
     },
     {
       "headline": "Thread on /v/ naming The Thing",
@@ -106879,149 +106920,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-15 16:57 UTC"
-    },
-    {
-      "headline": "How to grow plump and strange crops in Petit Planet",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/petit-planet-plump-strange-dreamcrown-crops-layout/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:55 UTC"
-    },
-    {
-      "headline": "Este juego de beber chupitos con una demonio ha vendido 2 millones de unidades en Steam en cinco días",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026349018/este-juego-de-beber-chupitos-con-una-demonio-ha-vendido-2-millones-de-unidades-en-steam-en-cinco-dias/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:48 UTC"
-    },
-    {
-      "headline": "Sistema de condução assistida da Tesla chega a toda a União Europeia",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/sistema-de-conducao-assistida-da-tesla-chega-a-toda-a-uniao-europeia",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:47 UTC"
-    },
-    {
-      "headline": "The Witcher 4’s Matthew Lewis Discusses His First Gaming Role And If He’s Team Triss Or Yennefer",
-      "source": "GameSpot - All Content",
-      "source_type": "news",
-      "feed": "https://www.gamespot.com/feeds/mashup/",
-      "link": "https://www.gamespot.com/articles/the-witcher-4s-matthew-lewis-discusses-his-first-gaming-role-and-if-hes-team-triss-or-yennefer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:47 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Gift, Duel Masters, Devil May Cry and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753939801",
-      "matched_game": "The Gift",
-      "matched_games": [
-        "The Gift",
-        "Duel Masters",
-        "Devil May Cry",
-        "Fight Club"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:46 UTC"
-    },
-    {
-      "headline": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:45 UTC"
-    },
-    {
-      "headline": "Vampire Survivors 'Biggus Discus' Update Is Now Live, Here Are The Full Patch Notes",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/vampire-survivors-biggus-discus-update-is-now-live-here-are-the-full-patch-notes",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:45 UTC"
-    },
-    {
-      "headline": "Monster Jam Mania announced for Nintendo Switch 2 and Switch",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/monster-jam-mania-announced-for-nintendo-switch-2-and-switch/",
-      "matched_game": "Monster Jam",
-      "matched_games": [
-        "Monster Jam"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-15 16:45 UTC"
     }
   ]
 }
