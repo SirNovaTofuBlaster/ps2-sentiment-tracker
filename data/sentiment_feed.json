@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 19:35:58 UTC",
+  "last_updated": "2026-12-29 19:47:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Soul Calibur 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754797653",
+      "matched_game": "Soul Calibur 2",
+      "matched_games": [
+        "Soul Calibur 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 19:42 UTC"
     },
     {
       "headline": "Canon Map: la nueva herramienta de Marvel para evitar contradicciones en el UCM",
@@ -74,6 +93,25 @@
       "timestamp": "2026-12-29 19:09 UTC"
     },
     {
+      "headline": "Thread on /vr/ naming Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13017590",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 19:09 UTC"
+    },
+    {
       "headline": "Actor de Cole Young adelanta novedades de Mortal Kombat 3: \"Hay muchos personajes nuevos que quieren incluir\"",
       "source": "IGN Latinoamérica",
       "source_type": "news",
@@ -109,17 +147,18 @@
       "views": 29
     },
     {
-      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "headline": "Thread on /v/ naming Kingdom Hearts II and Tales of the Abyss",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754795518",
-      "matched_game": "Tales of the Abyss",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
+        "Kingdom Hearts II",
         "Tales of the Abyss"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -579,13 +618,14 @@
       "timestamp": "2026-12-29 17:47 UTC"
     },
     {
-      "headline": "Thread on /v/ naming LEGO Batman",
+      "headline": "Thread on /v/ naming LEGO Star Wars and LEGO Batman",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754791747",
-      "matched_game": "LEGO Batman",
+      "matched_game": "LEGO Star Wars",
       "matched_games": [
+        "LEGO Star Wars",
         "LEGO Batman"
       ],
       "match_score": 100,
@@ -1905,6 +1945,26 @@
       "sentiment": 50,
       "hype": 1,
       "timestamp": "2026-12-29 15:25 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Grand Theft Auto: San Andreas and Grand Theft Auto III",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13017035",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas",
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 15:24 UTC"
     },
     {
       "headline": "Avengers: Doomsday Helps Disney Officially Shatter 2026 Box-Office Record",
@@ -5062,20 +5122,20 @@
       "views": 5394
     },
     {
-      "headline": "Thread on /v/ naming Splinter Cell, Deus Ex, Way of the Samurai and 1 more",
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Splinter Cell, Deus Ex and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754755634",
-      "matched_game": "Splinter Cell",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
       "matched_games": [
+        "Metal Gear Solid 3: Snake Eater",
         "Splinter Cell",
         "Deus Ex",
-        "Way of the Samurai",
-        "Metal Gear Solid 3: Snake Eater"
+        "Way of the Samurai"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -106399,41 +106459,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 19:49 UTC"
-    },
-    {
-      "headline": "Danganronpa 2×2 Is Leaking A Month Ahead Of Launch",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-15 19:40 UTC"
-    },
-    {
-      "headline": "Avengers Buds-Day: Rise of Greenscreen",
-      "source": "YouTube: Ben Heck Hacks",
-      "source_type": "youtube",
-      "feed": "youtube:UCgeStlUnitobx8QcSxTw2aQ",
-      "link": "https://www.youtube.com/watch?v=tlhv9EepZ_0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 19:40 UTC",
-      "views": 5495
     }
   ]
 }
