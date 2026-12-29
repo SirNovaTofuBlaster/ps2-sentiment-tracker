@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 01:32:51 UTC",
+  "last_updated": "2026-12-29 01:44:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -127,6 +127,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 00:27 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754750565",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 00:09 UTC"
     },
     {
       "headline": "Thread on /vr/ naming Top Gun",
@@ -2835,6 +2854,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-28 16:04 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening and Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754725768",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_games": [
+        "Devil May Cry 3: Dante's Awakening",
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 16:02 UTC"
     },
     {
       "headline": "Review: James Pond Collection (Evercade) - Water Way to End 2026",
@@ -108978,25 +109017,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-15 01:52 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming ICO",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753902474",
-      "matched_game": "ICO",
-      "matched_games": [
-        "ICO"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 01:39 UTC"
     }
   ]
 }
