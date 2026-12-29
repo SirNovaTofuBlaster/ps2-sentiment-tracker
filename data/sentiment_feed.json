@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 03:08:16 UTC",
+  "last_updated": "2026-12-29 03:10:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -493,14 +493,15 @@
       "timestamp": "2026-12-28 23:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Shadow of the Colossus",
+      "headline": "Thread on /v/ naming Shadow of the Colossus and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754749107",
       "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "Shadow of the Colossus"
+        "Shadow of the Colossus",
+        "Resident Evil 4"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -13122,7 +13123,7 @@
         "Turok Evolution"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
