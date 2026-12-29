@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 04:05:04 UTC",
+  "last_updated": "2026-12-29 04:07:33 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -39,6 +39,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 03:41 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto III",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754759137",
+      "matched_game": "Grand Theft Auto III",
+      "matched_games": [
+        "Grand Theft Auto III"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 03:25 UTC"
     },
     {
       "headline": "Thread on /v/ naming Fantastic Four",
@@ -98,13 +117,14 @@
       "timestamp": "2026-12-29 02:54 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Sims 2",
+      "headline": "Thread on /v/ naming The Sims and The Sims 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754756631",
-      "matched_game": "The Sims 2",
+      "matched_game": "The Sims",
       "matched_games": [
+        "The Sims",
         "The Sims 2"
       ],
       "match_score": 100,
@@ -388,6 +408,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 00:57 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God Hand",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754752446",
+      "matched_game": "God Hand",
+      "matched_games": [
+        "God Hand"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 00:51 UTC"
     },
     {
       "headline": "Thread on /v/ naming Deus Ex",
@@ -20924,14 +20963,15 @@
       "timestamp": "2026-12-25 15:36 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming King of Fighters 2002",
+      "headline": "Thread on /vr/ naming King of Fighters 2002 and Sonic Unleashed",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13008230",
       "matched_game": "King of Fighters 2002",
       "matched_games": [
-        "King of Fighters 2002"
+        "King of Fighters 2002",
+        "Sonic Unleashed"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
