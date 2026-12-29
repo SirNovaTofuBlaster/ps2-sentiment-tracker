@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 22:38:43 UTC",
+  "last_updated": "2026-12-29 22:52:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Shadow of the Colossus, Final Fantasy X-2 and Death by Degrees",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13017845",
+      "matched_game": "Shadow of the Colossus",
+      "matched_games": [
+        "Shadow of the Colossus",
+        "Final Fantasy X-2",
+        "Death by Degrees"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 22:47 UTC"
     },
     {
       "headline": "Thread on /v/ naming Resident Evil 4",
@@ -107,6 +128,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-29 21:51 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754803978",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 21:43 UTC"
     },
     {
       "headline": "Escape From Tarkov 2027 Roadmap: New seasons, content, and more",
@@ -847,6 +887,25 @@
       "timestamp": "2026-12-29 19:07 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Shadow of the Colossus",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754795851",
+      "matched_game": "Shadow of the Colossus",
+      "matched_games": [
+        "Shadow of the Colossus"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 19:06 UTC"
+    },
+    {
       "headline": "Uh oh It Her Turn",
       "source": "YouTube: GameGrumps",
       "source_type": "youtube",
@@ -1141,13 +1200,14 @@
       "timestamp": "2026-12-29 18:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Viewtiful Joe",
+      "headline": "Thread on /v/ naming God Hand and Viewtiful Joe",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754792585",
-      "matched_game": "Viewtiful Joe",
+      "matched_game": "God Hand",
       "matched_games": [
+        "God Hand",
         "Viewtiful Joe"
       ],
       "match_score": 100,
@@ -5981,19 +6041,19 @@
       "views": 5763
     },
     {
-      "headline": "Thread on /v/ naming Unreal Tournament, Splinter Cell, Deus Ex and 3 more",
+      "headline": "Thread on /v/ naming Splinter Cell, Deus Ex, Way of the Samurai and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754755634",
-      "matched_game": "Unreal Tournament",
+      "matched_game": "Splinter Cell",
       "matched_games": [
-        "Unreal Tournament",
         "Splinter Cell",
         "Deus Ex",
         "Way of the Samurai",
         "Metal Gear Solid 3: Snake Eater",
-        "Hitman: Blood Money"
+        "Hitman: Blood Money",
+        "Unreal Tournament"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -15405,21 +15465,22 @@
       "timestamp": "2026-12-27 16:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Drakengard 2, Monster Hunter, Metal Gear Solid 2: Sons of Liberty and 5 more",
+      "headline": "Thread on /v/ naming God of War, Monster Hunter, Metal Gear Solid 2: Sons of Liberty and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754667202",
-      "matched_game": "Drakengard 2",
+      "matched_game": "God of War",
       "matched_games": [
-        "Drakengard 2",
+        "God of War",
         "Monster Hunter",
         "Metal Gear Solid 2: Sons of Liberty",
         "Metal Gear Solid 3: Snake Eater",
         "Devil May Cry",
         "Spider-Man 2",
         "Silent Hill 3",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Drakengard 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -106026,42 +106087,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 22:53 UTC"
-    },
-    {
-      "headline": "Pre-Raid Gear for Every Class in WoW Forever (Best-in-Slot explained)",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/pre-raid-gear-for-every-class-in-wow-forever-best-in-slot-explained/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-15 22:50 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Spider-Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753961880",
-      "matched_game": "Spider-Man",
-      "matched_games": [
-        "Spider-Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 22:45 UTC"
     }
   ]
 }
