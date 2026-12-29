@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 18:39:02 UTC",
+  "last_updated": "2026-12-29 18:50:53 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -93,14 +93,15 @@
       "views": 58
     },
     {
-      "headline": "Thread on /v/ naming The Godfather",
+      "headline": "Thread on /v/ naming The Godfather and Grand Theft Auto: Vice City",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754793029",
       "matched_game": "The Godfather",
       "matched_games": [
-        "The Godfather"
+        "The Godfather",
+        "Grand Theft Auto: Vice City"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -11654,18 +11655,19 @@
       "timestamp": "2026-12-28 01:01 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming The Thing and Half-Life",
+      "headline": "Thread on /vr/ naming Deus Ex, Half-Life and The Thing",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13014179",
-      "matched_game": "The Thing",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "The Thing",
-        "Half-Life"
+        "Deus Ex",
+        "Half-Life",
+        "The Thing"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -25800,7 +25802,7 @@
       "timestamp": "2026-12-25 15:36 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Sonic Unleashed and King of Fighters 2002",
+      "headline": "Thread on /vr/ naming Sonic Unleashed, Tekken Tag Tournament and King of Fighters 2002",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -25808,6 +25810,7 @@
       "matched_game": "Sonic Unleashed",
       "matched_games": [
         "Sonic Unleashed",
+        "Tekken Tag Tournament",
         "King of Fighters 2002"
       ],
       "match_score": 100,
@@ -106558,40 +106561,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-15 18:55 UTC"
-    },
-    {
-      "headline": "Ringing in the new year with a new PC? These are the best GIGABYTE motherboards to start 2027",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/ringing-in-the-new-year-with-a-new-pc-these-are-the-best-gigabyte-motherboards-to-start-2027/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 60,
-      "hype": 0,
-      "timestamp": "2026-12-15 18:43 UTC"
-    },
-    {
-      "headline": "Demon Slayer recebe novo jogo em 2027",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/demon-slayer-recebe-novo-jogo-em-2027",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 18:42 UTC"
     }
   ]
 }
