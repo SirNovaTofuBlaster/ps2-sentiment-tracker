@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 23:08:08 UTC",
+  "last_updated": "2026-12-29 23:21:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1373,16 +1373,16 @@
       "timestamp": "2026-12-29 18:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming God Hand, Resident Evil 4 and Viewtiful Joe",
+      "headline": "Thread on /v/ naming Resident Evil 4, Viewtiful Joe and God Hand",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754792585",
-      "matched_game": "God Hand",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "God Hand",
         "Resident Evil 4",
-        "Viewtiful Joe"
+        "Viewtiful Joe",
+        "God Hand"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2179,20 +2179,23 @@
       "views": 352
     },
     {
-      "headline": "Thread on /v/ naming The Da Vinci Code, Deus Ex, Max Payne and 1 more",
+      "headline": "Thread on /v/ naming Shadow of the Colossus, Deus Ex, Max Payne and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754789008",
-      "matched_game": "The Da Vinci Code",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "The Da Vinci Code",
+        "Shadow of the Colossus",
         "Deus Ex",
         "Max Payne",
-        "Fatal Frame"
+        "Fatal Frame",
+        "The Da Vinci Code",
+        "Metal Gear Solid 2: Sons of Liberty",
+        "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -105992,84 +105995,6 @@
       "sentiment": 35,
       "hype": 0,
       "timestamp": "2026-12-15 23:25 UTC"
-    },
-    {
-      "headline": "Our Avengers: Doomsday review is here! #Marvel #Avengers #Doomsday #Movies #MCU",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/xrsx1891kyA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 23:20 UTC",
-      "views": 239281
-    },
-    {
-      "headline": "Dome Keeper – Launch Trailer – Nintendo Switch",
-      "source": "YouTube: Nintendo of America",
-      "source_type": "youtube",
-      "feed": "youtube:UCGIY_O-8vW4rfX98KlMkvRg",
-      "link": "https://www.youtube.com/watch?v=bLT7F8bw6us",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 23:19 UTC",
-      "views": 135251
-    },
-    {
-      "headline": "Thread on /v/ naming Zone of the Enders, Metal Gear Solid 3: Snake Eater, Kingdom Hearts and 3 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753963490",
-      "matched_game": "Zone of the Enders",
-      "matched_games": [
-        "Zone of the Enders",
-        "Metal Gear Solid 3: Snake Eater",
-        "Kingdom Hearts",
-        "Metal Gear Solid 2: Sons of Liberty",
-        "God Hand",
-        "Devil May Cry"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 23:11 UTC"
-    },
-    {
-      "headline": "We went to Miami to see Taco Bell’s 8-foot Nacho Fries statue. Presented by @TacoBell",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/2h5CKVQIpl0",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 23:10 UTC",
-      "views": 9535
     }
   ]
 }
