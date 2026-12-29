@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 08:23:42 UTC",
+  "last_updated": "2026-12-29 08:37:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -56,14 +56,15 @@
       "timestamp": "2026-12-29 07:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy XI",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754766912",
       "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Final Fantasy XI"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -391,6 +392,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 03:25 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754758865",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 03:19 UTC"
     },
     {
       "headline": "Thread on /v/ naming Fantastic Four",
@@ -5595,6 +5615,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-28 10:59 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Shadow of the Colossus and Sly 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754715327",
+      "matched_game": "Shadow of the Colossus",
+      "matched_games": [
+        "Shadow of the Colossus",
+        "Sly 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 10:54 UTC"
     },
     {
       "headline": "Un año más, este juego para realidad virtual alcanza su pico de jugadores en Steam justo después de Navidad",
@@ -108272,61 +108312,6 @@
       "hype": 0,
       "timestamp": "2026-12-15 08:38 UTC",
       "views": 8158
-    },
-    {
-      "headline": "Thread on /vr/ naming Resident Evil Code: Veronica X",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12986305",
-      "matched_game": "Resident Evil Code: Veronica X",
-      "matched_games": [
-        "Resident Evil Code: Veronica X"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 08:32 UTC"
-    },
-    {
-      "headline": "Tres nuevos clásicos de SNES llegan al catálogo de Switch Online, incluyendo el primer Umihara Kawase",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026349003/tres-nuevos-clasicos-de-snes-llegan-al-catalogo-de-nintendo-switch-online-incluyendo-el-primer-umihara-kawase/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 08:32 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753920082",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 08:30 UTC"
     }
   ]
 }
