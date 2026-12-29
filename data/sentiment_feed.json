@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 16:26:24 UTC",
+  "last_updated": "2026-12-29 16:28:52 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -1480,17 +1480,18 @@
       "views": 26465
     },
     {
-      "headline": "Thread on /v/ naming God of War",
+      "headline": "Thread on /v/ naming Deus Ex and God of War",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754777915",
-      "matched_game": "God of War",
+      "matched_game": "Deus Ex",
       "matched_games": [
+        "Deus Ex",
         "God of War"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2000,6 +2001,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 11:07 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754774148",
+      "matched_game": "Devil May Cry",
+      "matched_games": [
+        "Devil May Cry"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -17326,19 +17346,20 @@
       "timestamp": "2026-12-26 18:54 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Metal Gear Solid 2: Sons of Liberty, Metal Gear Solid 3: Snake Eater and Splinter Cell",
+      "headline": "Thread on /vr/ naming Half-Life, Metal Gear Solid 2: Sons of Liberty, Splinter Cell and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13011094",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Half-Life",
       "matched_games": [
+        "Half-Life",
         "Metal Gear Solid 2: Sons of Liberty",
-        "Metal Gear Solid 3: Snake Eater",
-        "Splinter Cell"
+        "Splinter Cell",
+        "Metal Gear Solid 3: Snake Eater"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -106944,25 +106965,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 16:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753938723",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 16:27 UTC"
     }
   ]
 }
