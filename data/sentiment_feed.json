@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 20:32:56 UTC",
+  "last_updated": "2026-12-29 20:44:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -520,7 +520,7 @@
       "timestamp": "2026-12-29 18:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry and Resident Evil 4",
+      "headline": "Thread on /v/ naming Devil May Cry, Resident Evil 4 and Devil May Cry 3: Dante's Awakening",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -528,7 +528,8 @@
       "matched_game": "Devil May Cry",
       "matched_games": [
         "Devil May Cry",
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -1046,6 +1047,26 @@
       "timestamp": "2026-12-29 17:17 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Shadow of Rome and Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754790274",
+      "matched_game": "Shadow of Rome",
+      "matched_games": [
+        "Shadow of Rome",
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 17:17 UTC"
+    },
+    {
       "headline": "Arknights: Endfield estrena su Versión 2.0 \"El Final del Pálido\" el 7 de enero",
       "source": "IGN Latinoamérica",
       "source_type": "news",
@@ -1170,15 +1191,15 @@
       "timestamp": "2026-12-29 17:03 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X-2 and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy X-2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754789438",
-      "matched_game": "Final Fantasy X-2",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy X-2",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Final Fantasy X-2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -26354,16 +26375,16 @@
       "timestamp": "2026-12-25 15:36 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Sonic Unleashed, Tekken Tag Tournament and King of Fighters 2002",
+      "headline": "Thread on /vr/ naming Tekken Tag Tournament, King of Fighters 2002 and Sonic Unleashed",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13008230",
-      "matched_game": "Sonic Unleashed",
+      "matched_game": "Tekken Tag Tournament",
       "matched_games": [
-        "Sonic Unleashed",
         "Tekken Tag Tournament",
-        "King of Fighters 2002"
+        "King of Fighters 2002",
+        "Sonic Unleashed"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -106253,42 +106274,6 @@
       "hype": 0,
       "timestamp": "2026-12-15 20:45 UTC",
       "views": 72
-    },
-    {
-      "headline": "Path of Exile 2 1.0 - Before You Buy",
-      "source": "YouTube: gameranx",
-      "source_type": "youtube",
-      "feed": "youtube:UCNvzD7Z-g64bPXxGzaQaa4g",
-      "link": "https://www.youtube.com/watch?v=s2VfwpHhJN8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 20:41 UTC",
-      "views": 975471
-    },
-    {
-      "headline": "For Your GOTY Consideration - Kinda Funny Gamescast",
-      "source": "YouTube: Kinda Funny Games",
-      "source_type": "youtube",
-      "feed": "youtube:UCT6QFE3peNry9PdO5uGj96g",
-      "link": "https://www.youtube.com/watch?v=ufKde9zi9m8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 20:36 UTC",
-      "views": 40522
     }
   ]
 }
