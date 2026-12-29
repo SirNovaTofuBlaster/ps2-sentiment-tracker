@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 05:02:29 UTC",
+  "last_updated": "2026-12-29 05:04:57 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -132,14 +132,34 @@
       "timestamp": "2026-12-29 03:49 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry",
+      "headline": "Thread on /v/ naming WALL-E",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754759993",
+      "matched_game": "WALL-E",
+      "matched_games": [
+        "WALL-E"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 03:47 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry and Fatal Frame",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754759803",
       "matched_game": "Devil May Cry",
       "matched_games": [
-        "Devil May Cry"
+        "Devil May Cry",
+        "Fatal Frame"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -224,6 +244,25 @@
       "hype": 0,
       "timestamp": "2026-12-29 03:10 UTC",
       "views": 7225
+    },
+    {
+      "headline": "Thread on /v/ naming Jak II",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754758295",
+      "matched_game": "Jak II",
+      "matched_games": [
+        "Jak II"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 03:05 UTC"
     },
     {
       "headline": "Thread on /v/ naming Charlie and the Chocolate Factory",
