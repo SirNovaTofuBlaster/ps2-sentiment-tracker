@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 21:30:03 UTC",
+  "last_updated": "2026-12-29 21:41:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -198,18 +198,19 @@
       "views": 372
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter and Okami",
+      "headline": "Thread on /v/ naming Resident Evil 4, Okami and Monster Hunter",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754800336",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Monster Hunter",
-        "Okami"
+        "Resident Evil 4",
+        "Okami",
+        "Monster Hunter"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -267,6 +268,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-29 20:22 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754799717",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 20:22 UTC"
     },
@@ -811,7 +831,7 @@
       "timestamp": "2026-12-29 18:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry, Resident Evil 4 and Devil May Cry 3: Dante's Awakening",
+      "headline": "Thread on /v/ naming Devil May Cry, Resident Evil 4, Devil May Cry 3: Dante's Awakening and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -820,7 +840,8 @@
       "matched_games": [
         "Devil May Cry",
         "Resident Evil 4",
-        "Devil May Cry 3: Dante's Awakening"
+        "Devil May Cry 3: Dante's Awakening",
+        "God Hand"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2225,6 +2246,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-29 15:52 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754785787",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 15:52 UTC"
     },
@@ -11385,6 +11425,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-28 08:38 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13014678",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 08:37 UTC"
     },
     {
       "headline": "Help me decide which Xbox Game Pass games to play",
@@ -106070,165 +106129,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 21:47 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Odin Sphere",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753957837",
-      "matched_game": "Odin Sphere",
-      "matched_games": [
-        "Odin Sphere"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:38 UTC"
-    },
-    {
-      "headline": "Jugador encuentra una planta creciendo dentro de su PS5 y su mayor preocupación es seguir jugando GTA 6",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/playstation-5-1/115773/jugador-encuentra-una-planta-creciendo-dentro-de-su-ps5-y-su-mayor-preocupacion-es-seguir-jugando-gt",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:36 UTC"
-    },
-    {
-      "headline": "What we know about urban open-world RPG ANANTA, coming Jan. 15. Presented by @Ananta_Game",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/_886IacHrtA",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:35 UTC",
-      "views": 31357
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753957640",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:35 UTC"
-    },
-    {
-      "headline": "Splitgate, Empulse devs promise ‘every game we make will be a complete game at launch’ after abandoning multiple live-service projects",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/splitgate-empulse-devs-promise-complete-launch-multiple-projects/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:32 UTC"
-    },
-    {
-      "headline": "Sonic Advance – Cane and Rinse No.744",
-      "source": "Podcast: The Cane and Rinse videogame podcast",
-      "source_type": "podcast",
-      "feed": "https://caneandrinse.com/feed/podcast/",
-      "link": "https://caneandrinse.com/sonic-advance/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:31 UTC"
-    },
-    {
-      "headline": "Guide: Silver Palace Launch Guide: Redemption Codes, Teams, Free Pulls, & Gacha Explained",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/guides/silver-palace-guide",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:30 UTC"
-    },
-    {
-      "headline": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-15 21:30 UTC"
-    },
-    {
-      "headline": "GTA 6 Just Made Every Other Game Look Unfinished",
-      "source": "YouTube: Bellular News",
-      "source_type": "youtube",
-      "feed": "youtube:UC3nPaf5MeeDTHA2JN7clidg",
-      "link": "https://www.youtube.com/watch?v=TpPW2mwh8Y8",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-15 21:30 UTC",
-      "views": 267069
     }
   ]
 }
