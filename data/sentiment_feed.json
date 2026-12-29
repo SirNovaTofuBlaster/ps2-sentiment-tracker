@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 02:13:40 UTC",
+  "last_updated": "2026-12-29 02:27:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -922,6 +922,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-28 21:49 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Crisis Zone",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13015496",
+      "matched_game": "Crisis Zone",
+      "matched_games": [
+        "Crisis Zone"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-28 21:48 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
@@ -7672,22 +7691,23 @@
       "views": 221933
     },
     {
-      "headline": "Thread on /v/ naming Okami, Metal Gear Solid 3: Snake Eater, God of War and 3 more",
+      "headline": "Thread on /v/ naming Kingdom Hearts, Metal Gear Solid 3: Snake Eater, God of War and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754677350",
-      "matched_game": "Okami",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
-        "Okami",
+        "Kingdom Hearts",
         "Metal Gear Solid 3: Snake Eater",
         "God of War",
         "Devil May Cry",
         "Monster Hunter",
-        "Forbidden Siren"
+        "Forbidden Siren",
+        "Okami"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -109014,27 +109034,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-15 02:30 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy X, Final Fantasy X-2 and Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753904472",
-      "matched_game": "Final Fantasy X",
-      "matched_games": [
-        "Final Fantasy X",
-        "Final Fantasy X-2",
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-15 02:15 UTC"
     }
   ]
 }
