@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 17:26:59 UTC",
+  "last_updated": "2026-12-30 17:38:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -71,6 +71,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 17:11 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754848407",
+      "matched_game": "Devil May Cry 3",
+      "matched_games": [
+        "Devil May Cry 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 17:09 UTC"
     },
     {
       "headline": "Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released",
@@ -2236,17 +2255,19 @@
       "views": 2414
     },
     {
-      "headline": "Thread on /v/ naming Splinter Cell",
+      "headline": "Thread on /v/ naming Final Fantasy X, Splinter Cell and Beyond Good & Evil",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754834573",
-      "matched_game": "Splinter Cell",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Splinter Cell"
+        "Final Fantasy X",
+        "Splinter Cell",
+        "Beyond Good & Evil"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2838,19 +2859,20 @@
       "timestamp": "2026-12-30 09:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Grand Theft Auto III and ICO",
+      "headline": "Thread on /v/ naming Persona 3, Final Fantasy X, Grand Theft Auto III and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754831410",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Persona 3",
       "matched_games": [
+        "Persona 3",
         "Final Fantasy X",
         "Grand Theft Auto III",
         "ICO"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -103796,127 +103818,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 17:41 UTC"
-    },
-    {
-      "headline": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 2,
-      "timestamp": "2026-12-16 17:34 UTC"
-    },
-    {
-      "headline": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 17:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Duel Masters",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754007658",
-      "matched_game": "Duel Masters",
-      "matched_games": [
-        "Duel Masters"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 17:33 UTC"
-    },
-    {
-      "headline": "Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 17:30 UTC"
-    },
-    {
-      "headline": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-16 17:30 UTC"
-    },
-    {
-      "headline": "El cofundador de BioWare lamenta que el Gobierno de Canadá haya perdido interés en salvar el estudio",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026350020/el-cofundador-de-bioware-lamenta-que-el-gobierno-de-canada-haya-perdido-interes-en-salvar-el-estudio/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 17:30 UTC"
-    },
-    {
-      "headline": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 17:26 UTC"
     }
   ]
 }
