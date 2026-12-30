@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 12:25:47 UTC",
+  "last_updated": "2026-12-30 12:39:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -2237,17 +2237,18 @@
       "timestamp": "2026-12-30 00:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Deus Ex",
+      "headline": "Thread on /v/ naming Monster Hunter and Deus Ex",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754810295",
-      "matched_game": "Deus Ex",
+      "matched_game": "Monster Hunter",
       "matched_games": [
+        "Monster Hunter",
         "Deus Ex"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -2290,6 +2291,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-29 23:46 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754809903",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 23:42 UTC"
     },
     {
       "headline": "Thread on /v/ naming Final Fantasy XI, Final Fantasy XII and Kingdom Hearts II",
@@ -15916,14 +15936,13 @@
       "timestamp": "2026-12-28 00:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: The Trilogy, Metal Gear Solid 2: Sons of Liberty, Tony Hawk's Pro Skater 3 and 7 more",
+      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Tony Hawk's Pro Skater 3, Grand Theft Auto III and 7 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754691954",
-      "matched_game": "Grand Theft Auto: The Trilogy",
+      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
       "matched_games": [
-        "Grand Theft Auto: The Trilogy",
         "Metal Gear Solid 2: Sons of Liberty",
         "Tony Hawk's Pro Skater 3",
         "Grand Theft Auto III",
@@ -15932,10 +15951,11 @@
         "Silent Hill 2",
         "Max Payne",
         "Shinobido: Way of the Ninja",
-        "Ratchet & Clank"
+        "Ratchet & Clank",
+        "Grand Theft Auto: The Trilogy"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -104999,115 +105019,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 12:42 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Simpsons Road Rage, Crazy Taxi, Metal Gear Solid 3: Snake Eater and 1 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753994004",
-      "matched_game": "Simpsons Road Rage",
-      "matched_games": [
-        "Simpsons Road Rage",
-        "Crazy Taxi",
-        "Metal Gear Solid 3: Snake Eater",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 12:36 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753993797",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 12:30 UTC"
-    },
-    {
-      "headline": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 12:30 UTC"
-    },
-    {
-      "headline": "Vanillaware's Upcoming Wii Remaster Continues To Shine In New Gameplay Footage",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-16 12:30 UTC"
-    },
-    {
-      "headline": "All neighbors and how to get them in Petit Planet",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-neighbors-and-how-to-get-them-in-petit-planet/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 12:29 UTC"
-    },
-    {
-      "headline": "s&box passa a ser gratuito no Steam e dá acesso a centenas de jogos",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/sbox-passa-a-ser-gratuito-no-steam-e-da-acesso-a-centenas-de-jogos",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 12:26 UTC"
     }
   ]
 }
