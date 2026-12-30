@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 20:01:43 UTC",
+  "last_updated": "2026-12-30 20:15:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -766,18 +766,19 @@
       "timestamp": "2026-12-30 17:11 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Devil May Cry 3",
+      "headline": "Thread on /v/ naming Drakengard 2, Devil May Cry 3 and Grand Theft Auto: San Andreas",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754848407",
-      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_game": "Drakengard 2",
       "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Devil May Cry 3"
+        "Drakengard 2",
+        "Devil May Cry 3",
+        "Grand Theft Auto: San Andreas"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -3690,17 +3691,18 @@
       "timestamp": "2026-12-30 09:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 3, Final Fantasy X, Grand Theft Auto III and 1 more",
+      "headline": "Thread on /v/ naming Shadow of the Colossus, Final Fantasy X, Grand Theft Auto III and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754831410",
-      "matched_game": "Persona 3",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
-        "Persona 3",
+        "Shadow of the Colossus",
         "Final Fantasy X",
         "Grand Theft Auto III",
-        "ICO"
+        "ICO",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -5098,7 +5100,7 @@
       "views": 930
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Okami, Silent Hill 2 and 5 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Final Fantasy X, Okami and 6 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -5106,6 +5108,7 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "Final Fantasy X",
         "Okami",
         "Silent Hill 2",
         "Persona 4",
@@ -102899,81 +102902,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 20:17 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Shadow the Hedgehog",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754016538",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Shadow the Hedgehog"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 20:11 UTC"
-    },
-    {
-      "headline": "Kit Harington asegura que el spin-off de Jon Snow sigue con vida y aún tiene oportunidad de hacerse realidad",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/game-of-thrones/115788/kit-harington-asegura-que-el-spin-off-de-jon-snow-sigue-con-vida-y-aun-tiene-oportunidad-de-hacerse",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 20:09 UTC"
-    },
-    {
-      "headline": "Thread on /vg/ naming Deus Ex, Freak Out and Silent Hill 2",
-      "source": "4chan /vg/",
-      "source_type": "4chan",
-      "feed": "4chan:vg",
-      "link": "https://boards.4chan.org/vg/thread/591338708",
-      "matched_game": "Deus Ex",
-      "matched_games": [
-        "Deus Ex",
-        "Freak Out",
-        "Silent Hill 2"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 20:08 UTC"
-    },
-    {
-      "headline": "Activision’s new Halo team reenlists Bungie veteran who worked on the series during its glory days",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/activision-new-halo-team-bungie-veteran-series-glory-days/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 20:07 UTC"
     }
   ]
 }
