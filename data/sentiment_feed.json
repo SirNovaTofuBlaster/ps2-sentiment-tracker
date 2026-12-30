@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 21:53:09 UTC",
+  "last_updated": "2026-12-30 21:55:48 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -141,14 +141,15 @@
       "timestamp": "2026-12-30 21:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life",
+      "headline": "Thread on /v/ naming Half-Life and Shadow of the Colossus",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754860964",
       "matched_game": "Half-Life",
       "matched_games": [
-        "Half-Life"
+        "Half-Life",
+        "Shadow of the Colossus"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -515,17 +516,18 @@
       "timestamp": "2026-12-30 19:36 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man",
+      "headline": "Thread on /v/ naming Shadow of the Colossus and Iron Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754856378",
-      "matched_game": "Iron Man",
+      "matched_game": "Shadow of the Colossus",
       "matched_games": [
+        "Shadow of the Colossus",
         "Iron Man"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1080,6 +1082,27 @@
       "hype": 0,
       "timestamp": "2026-12-30 17:35 UTC",
       "views": 19125
+    },
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Persona 3 and Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754849670",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas",
+        "Persona 3",
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 17:32 UTC"
     },
     {
       "headline": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
@@ -1831,6 +1854,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 16:14 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Tales of the Abyss",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754845357",
+      "matched_game": "Tales of the Abyss",
+      "matched_games": [
+        "Tales of the Abyss"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 16:09 UTC"
     },
     {
       "headline": "Episode 103.75: Off Topic (R.O. Systems, Ocarina of Time Remake, and GTA 6)",
