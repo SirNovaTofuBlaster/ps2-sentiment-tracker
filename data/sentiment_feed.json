@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 00:20:57 UTC",
+  "last_updated": "2026-12-30 00:32:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -92,14 +92,15 @@
       "timestamp": "2026-12-29 23:46 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XI",
+      "headline": "Thread on /v/ naming Final Fantasy XI and Final Fantasy XII",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754809693",
       "matched_game": "Final Fantasy XI",
       "matched_games": [
-        "Final Fantasy XI"
+        "Final Fantasy XI",
+        "Final Fantasy XII"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -145,6 +146,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-29 23:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Soul Calibur 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754808845",
+      "matched_game": "Soul Calibur 2",
+      "matched_games": [
+        "Soul Calibur 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 23:21 UTC"
     },
     {
       "headline": "Championship Pool on NES  The Overlooked Pool Game",
@@ -6010,15 +6030,16 @@
       "timestamp": "2026-12-29 04:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Monster Hunter, Resident Evil 4 and Rule of Rose",
+      "headline": "Thread on /v/ naming Odin Sphere, Resident Evil 4, Monster Hunter and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754762019",
-      "matched_game": "Monster Hunter",
+      "matched_game": "Odin Sphere",
       "matched_games": [
-        "Monster Hunter",
+        "Odin Sphere",
         "Resident Evil 4",
+        "Monster Hunter",
         "Rule of Rose"
       ],
       "match_score": 100,
@@ -105895,40 +105916,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 00:32 UTC"
-    },
-    {
-      "headline": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 00:30 UTC"
-    },
-    {
-      "headline": "Jogos de dezembro do PS Plus Extra e Premium já estão disponíveis",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/jogos-de-dezembro-do-ps-plus-extra-e-premium-ja-estao-disponiveis",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 00:20 UTC"
     }
   ]
 }
