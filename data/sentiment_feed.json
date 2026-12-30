@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 23:47:09 UTC",
+  "last_updated": "2026-12-30 23:49:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -37,6 +37,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 23:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754868801",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 23:25 UTC"
     },
     {
       "headline": "Water Temple dungeon walkthrough in Ocarina of Time",
@@ -69547,17 +69566,17 @@
       "timestamp": "2026-12-20 19:44 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Final Fantasy X-2, Final Fantasy XII, Final Fantasy X and 1 more",
+      "headline": "Thread on /vr/ naming Final Fantasy X, Final Fantasy XII, Kingdom Hearts II and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/12997587",
-      "matched_game": "Final Fantasy X-2",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy X-2",
-        "Final Fantasy XII",
         "Final Fantasy X",
-        "Kingdom Hearts II"
+        "Final Fantasy XII",
+        "Kingdom Hearts II",
+        "Final Fantasy X-2"
       ],
       "match_score": 100,
       "match_method": "alias",
