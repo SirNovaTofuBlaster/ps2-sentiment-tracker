@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-30 06:00:42 UTC",
+  "last_updated": "2026-12-30 06:14:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754825637",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 06:02 UTC"
+    },
     {
       "headline": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
       "source": "Nintendo Life",
@@ -547,14 +566,15 @@
       "timestamp": "2026-12-30 01:03 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts II",
+      "headline": "Thread on /v/ naming Kingdom Hearts II and Final Fantasy X-2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754813894",
       "matched_game": "Kingdom Hearts II",
       "matched_games": [
-        "Kingdom Hearts II"
+        "Kingdom Hearts II",
+        "Final Fantasy X-2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -730,6 +750,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-30 00:21 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754811410",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_games": [
+        "Devil May Cry 3: Dante's Awakening"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 00:11 UTC"
     },
     {
       "headline": "Soulja Boy intenta crear su propio videojuego con IA pidiendo \"gráficos como GTA 6\" y peleas al estilo Def Jam Vendetta",
@@ -105385,40 +105424,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 07:03 UTC"
-    },
-    {
-      "headline": "All Legend of the Silver Ocean Pokémon TCG Pocket (C2) cards",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-legend-of-the-silver-ocean-pokemon-tcg-pocket-c2-cards/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 06:10 UTC"
-    },
-    {
-      "headline": "Ya disponible el Resumen de Steam 2026: así puedes consultar tus estadísticas, juegos más disfrutados y logros",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026350001/ya-disponible-el-resumen-de-steam-2026-asi-puedes-consultar-tus-estadisticas-juegos-mas-disfrutados-y-logros/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 06:03 UTC"
     }
   ]
 }
