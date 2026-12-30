@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-30 12:23:18 UTC",
+  "last_updated": "2026-12-30 12:25:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754836462",
+      "matched_game": "Grand Theft Auto: San Andreas",
+      "matched_games": [
+        "Grand Theft Auto: San Andreas"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 12:24 UTC"
+    },
     {
       "headline": "Best of 2026: The Making of Strider II - One of the Worst Sequels in Video Game History, and I Should Know - I Had to Test It",
       "source": "Time Extension",
@@ -907,6 +926,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-30 08:57 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Star Wars Bounty Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754830498",
+      "matched_game": "Star Wars Bounty Hunter",
+      "matched_games": [
+        "Star Wars Bounty Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-30 08:57 UTC"
     },
@@ -3806,7 +3844,7 @@
       "timestamp": "2026-12-29 18:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry, Resident Evil 4, Devil May Cry 3: Dante's Awakening and 2 more",
+      "headline": "Thread on /v/ naming Devil May Cry, Devil May Cry 3: Dante's Awakening, Resident Evil 4 and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -3814,8 +3852,8 @@
       "matched_game": "Devil May Cry",
       "matched_games": [
         "Devil May Cry",
-        "Resident Evil 4",
         "Devil May Cry 3: Dante's Awakening",
+        "Resident Evil 4",
         "God Hand",
         "Okami"
       ],
