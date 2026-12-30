@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-30 15:16:40 UTC",
+  "last_updated": "2026-12-30 15:30:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Mark Ecko's Getting Up: Contents Under Pressure and Indiana Jones and The Emperor's Tomb",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754842870",
+      "matched_game": "Mark Ecko's Getting Up: Contents Under Pressure",
+      "matched_games": [
+        "Mark Ecko's Getting Up: Contents Under Pressure",
+        "Indiana Jones and The Emperor's Tomb"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 15:13 UTC"
+    },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
       "source": "Eurogamer.net Latest Articles Feed",
@@ -141,6 +161,25 @@
       "hype": 0,
       "timestamp": "2026-12-30 14:39 UTC",
       "views": 9778
+    },
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754841294",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 14:35 UTC"
     },
     {
       "headline": "Thread on /v/ naming Midnight Club 2",
@@ -519,14 +558,15 @@
       "timestamp": "2026-12-30 13:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Guitar Hero",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754838498",
       "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Guitar Hero"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -20662,7 +20702,7 @@
       "timestamp": "2026-12-27 11:58 UTC"
     },
     {
-      "headline": "Thread on /vg/ naming Kingdom Hearts, Monsters Inc. and Kingdom Hearts II",
+      "headline": "Thread on /vg/ naming Kingdom Hearts, Monsters Inc., Kingdom Hearts II and 1 more",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -20671,7 +20711,8 @@
       "matched_games": [
         "Kingdom Hearts",
         "Monsters Inc.",
-        "Kingdom Hearts II"
+        "Kingdom Hearts II",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -104282,58 +104323,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 15:30 UTC"
-    },
-    {
-      "headline": "Avengers: Doomsday | Reseña",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/avengers-doomsday/115777/avengers-doomsday-resena",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 15:27 UTC"
-    },
-    {
-      "headline": "Grand Theft Auto 6 vs The Matrix Awakens - The Big Tech Head To Head",
-      "source": "YouTube: Digital Foundry",
-      "source_type": "youtube",
-      "feed": "youtube:UC9PBzalIcEQCsiIkq36PyUA",
-      "link": "https://www.youtube.com/watch?v=m7GybKgplEs",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 15:23 UTC",
-      "views": 318711
-    },
-    {
-      "headline": "Steam Replay 2026 Is Officially Live, and Here’s How to See Your Year in Games",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/steam-replay-2026-games-summary-spotify-wrapped/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 15:16 UTC"
     }
   ]
 }
