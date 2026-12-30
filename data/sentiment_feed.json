@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 00:04:47 UTC",
+  "last_updated": "2026-12-30 00:18:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-30 01:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Max Payne",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754811101",
+      "matched_game": "Max Payne",
+      "matched_games": [
+        "Max Payne"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 00:05 UTC"
     },
     {
       "headline": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
@@ -783,19 +802,20 @@
       "views": 414
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Okami and Monster Hunter",
+      "headline": "Thread on /v/ naming Crash Twinsanity, Okami, Monster Hunter and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754800336",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Crash Twinsanity",
       "matched_games": [
-        "Resident Evil 4",
+        "Crash Twinsanity",
         "Okami",
-        "Monster Hunter"
+        "Monster Hunter",
+        "Resident Evil 4"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -4615,17 +4635,18 @@
       "timestamp": "2026-12-29 11:35 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Unreal Tournament, Grandia III, Monster Hunter and 1 more",
+      "headline": "Thread on /v/ naming Harvest Moon: A Wonderful Life, Grandia III, Monster Hunter and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754775028",
-      "matched_game": "Unreal Tournament",
+      "matched_game": "Harvest Moon: A Wonderful Life",
       "matched_games": [
-        "Unreal Tournament",
+        "Harvest Moon: A Wonderful Life",
         "Grandia III",
         "Monster Hunter",
-        "Deus Ex"
+        "Deus Ex",
+        "Unreal Tournament"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -105872,43 +105893,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 00:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Shadow of the Colossus and Silent Hill 2",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753966558",
-      "matched_game": "Shadow of the Colossus",
-      "matched_games": [
-        "Shadow of the Colossus",
-        "Silent Hill 2"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 00:06 UTC"
-    },
-    {
-      "headline": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 00:05 UTC"
     }
   ]
 }
