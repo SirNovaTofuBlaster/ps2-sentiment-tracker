@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-30 07:38:05 UTC",
+  "last_updated": "2026-12-30 07:54:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Half-Life",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754828027",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 07:27 UTC"
+    },
     {
       "headline": "All FC 27 Running Riot players and release countdown",
       "source": "Destructoid",
@@ -711,7 +730,7 @@
       "views": 285
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4 and Okami",
+      "headline": "Thread on /v/ naming Resident Evil 4, Silent Hill 2 and Okami",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -719,6 +738,7 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "Silent Hill 2",
         "Okami"
       ],
       "match_score": 100,
@@ -2431,7 +2451,7 @@
       "timestamp": "2026-12-29 18:20 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry, Devil May Cry 3: Dante's Awakening, Resident Evil 4 and 2 more",
+      "headline": "Thread on /v/ naming Devil May Cry, Resident Evil 4, Devil May Cry 3: Dante's Awakening and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -2439,8 +2459,8 @@
       "matched_game": "Devil May Cry",
       "matched_games": [
         "Devil May Cry",
-        "Devil May Cry 3: Dante's Awakening",
         "Resident Evil 4",
+        "Devil May Cry 3: Dante's Awakening",
         "God Hand",
         "Okami"
       ],
@@ -105390,23 +105410,6 @@
       "hype": 0,
       "timestamp": "2026-12-16 07:57 UTC",
       "views": 432
-    },
-    {
-      "headline": "Should you open the Legend of the Silver Ocean (C2) pack in Pokémon TCG Pocket",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/should-you-open-the-legend-of-the-silver-ocean-c2-pack-in-pokemon-tcg-pocket/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 07:38 UTC"
     }
   ]
 }
