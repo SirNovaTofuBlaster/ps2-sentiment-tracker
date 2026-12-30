@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 00:59:16 UTC",
+  "last_updated": "2026-12-30 01:01:49 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "timestamp": "2026-12-30 01:00 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754813690",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 00:59 UTC"
+    },
+    {
       "headline": "New 8-Bit Game roundup for 2026",
       "source": "YouTube: The 8-Bit Guy",
       "source_type": "youtube",
@@ -38,14 +57,15 @@
       "views": 1360
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2",
+      "headline": "Thread on /v/ naming Silent Hill 2 and Silent Hill 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754812189",
       "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Silent Hill 3"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -105742,80 +105762,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 01:09 UTC"
-    },
-    {
-      "headline": "The Master System Directory: (Dra-Dy)",
-      "source": "Retronauts",
-      "source_type": "news",
-      "feed": "https://retronauts.com/feed",
-      "link": "/article/2599/the-master-system-directory-dra-dy",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 01:00 UTC"
-    },
-    {
-      "headline": "Nissan Fairlady Z Version S (CZ32) From Kaido Racer PlayStation 2 #shorts",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/shorts/X5z55jcPEIo",
-      "matched_game": "Kaido Racer",
-      "matched_games": [
-        "Kaido Racer"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 01:00 UTC",
-      "views": 1114
-    },
-    {
-      "headline": "Ratchet & Clank PS5 Inexplicably Axes Boob Enlarging Easter Egg",
-      "source": "Push Square",
-      "source_type": "news",
-      "feed": "https://www.pushsquare.com/feeds/latest",
-      "link": "https://www.pushsquare.com/news/2026/12/ratchet-and-clank-ps5-inexplicably-axes-boob-enlarging-easter-egg",
-      "matched_game": "Ratchet & Clank",
-      "matched_games": [
-        "Ratchet & Clank"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 01:00 UTC"
-    },
-    {
-      "headline": "Hollow Knight: Silksong - Sea of Sorrow Abersham the Insatiable Boss Guide",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=SjEpvc41Hk4",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 01:00 UTC",
-      "views": 30967
     }
   ]
 }
