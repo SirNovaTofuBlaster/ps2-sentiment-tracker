@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 18:05:11 UTC",
+  "last_updated": "2026-12-30 18:07:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -181,7 +181,7 @@
       "timestamp": "2026-12-30 17:25 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Resident Evil 4 and Get On Da Mic",
+      "headline": "Thread on /vr/ naming Resident Evil 4, Jak II, Prince of Persia: Warrior Within and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -189,6 +189,8 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
+        "Jak II",
+        "Prince of Persia: Warrior Within",
         "Get On Da Mic"
       ],
       "match_score": 100,
@@ -288,17 +290,18 @@
       "timestamp": "2026-12-30 17:11 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3",
+      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas and Devil May Cry 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754848407",
-      "matched_game": "Devil May Cry 3",
+      "matched_game": "Grand Theft Auto: San Andreas",
       "matched_games": [
+        "Grand Theft Auto: San Andreas",
         "Devil May Cry 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1522,6 +1525,25 @@
       "hype": 0,
       "timestamp": "2026-12-30 14:39 UTC",
       "views": 97540
+    },
+    {
+      "headline": "Thread on /v/ naming Second Sight",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754841413",
+      "matched_game": "Second Sight",
+      "matched_games": [
+        "Second Sight"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 14:38 UTC"
     },
     {
       "headline": "Thread on /v/ naming Half-Life",
@@ -103719,43 +103741,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-16 18:09 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Burnout Revenge and Jak X",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754009602",
-      "matched_game": "Burnout Revenge",
-      "matched_games": [
-        "Burnout Revenge",
-        "Jak X"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 18:06 UTC"
-    },
-    {
-      "headline": "ReVamp, del estudio español de Moonlighter, tendrá ediciones físicas con todo el juego en el cartucho o disco",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026350021/revamp-del-estudio-espanol-de-moonlighter-tendra-ediciones-fisicas-con-todo-el-juego-en-el-cartucho-o-disco/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 18:05 UTC"
     }
   ]
 }
