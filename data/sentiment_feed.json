@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 06:57:48 UTC",
+  "last_updated": "2026-12-30 07:25:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -20,6 +20,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-30 06:02 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754824628",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 05:29 UTC"
     },
     {
       "headline": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
@@ -5838,20 +5857,20 @@
       "timestamp": "2026-12-29 10:56 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Ben Hur, Spider-Man, The Hulk and 1 more",
+      "headline": "Thread on /v/ naming Spider-Man, The Hulk, Iron Man and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754773518",
-      "matched_game": "Ben Hur",
+      "matched_game": "Spider-Man",
       "matched_games": [
-        "Ben Hur",
         "Spider-Man",
         "The Hulk",
-        "Iron Man"
+        "Iron Man",
+        "Ben Hur"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -105406,81 +105425,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-16 07:31 UTC"
-    },
-    {
-      "headline": "Wuthering Waves Huge 4.0 Expansion Release Date Announced",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/shorts/Oh2IyCIrnnY",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-16 07:24 UTC",
-      "views": 65
-    },
-    {
-      "headline": "Path of Exile 2 Full Release Incredible Concurrent Player Count",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/shorts/hAZ58bNV3mE",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 07:24 UTC",
-      "views": 206
-    },
-    {
-      "headline": "Injustice 3 Reveal And Release Date Officially Announced",
-      "source": "YouTube: Mithrie - Gaming News",
-      "source_type": "youtube",
-      "feed": "youtube:UCDbiEgV3Y7JQtaftgN7lyPw",
-      "link": "https://www.youtube.com/shorts/JzrhlDGF-YQ",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-16 07:23 UTC",
-      "views": 113
-    },
-    {
-      "headline": "Thread on /v/ naming Area 51, Grand Theft Auto: San Andreas and Max Payne",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/753984349",
-      "matched_game": "Area 51",
-      "matched_games": [
-        "Area 51",
-        "Grand Theft Auto: San Andreas",
-        "Max Payne"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 07:03 UTC"
     }
   ]
 }
