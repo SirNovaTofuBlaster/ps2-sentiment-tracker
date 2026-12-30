@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 16:11:13 UTC",
+  "last_updated": "2026-12-30 16:13:47 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -925,15 +925,15 @@
       "timestamp": "2026-12-30 13:30 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 2 and Guitar Hero",
+      "headline": "Thread on /v/ naming Guitar Hero and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754838498",
-      "matched_game": "Silent Hill 2",
+      "matched_game": "Guitar Hero",
       "matched_games": [
-        "Silent Hill 2",
-        "Guitar Hero"
+        "Guitar Hero",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -2615,6 +2615,25 @@
       "timestamp": "2026-12-30 06:25 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754825758",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 06:06 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -3407,7 +3426,7 @@
       "views": 892
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Devil May Cry 3: Dante's Awakening, Okami and 3 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Okami, Silent Hill 2 and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -3415,11 +3434,11 @@
       "matched_game": "Resident Evil 4",
       "matched_games": [
         "Resident Evil 4",
-        "Devil May Cry 3: Dante's Awakening",
         "Okami",
         "Silent Hill 2",
         "Persona 4",
-        "Devil May Cry"
+        "Devil May Cry",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -104016,42 +104035,6 @@
       "hype": 0,
       "timestamp": "2026-12-16 16:13 UTC",
       "views": 2332
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754003258",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-16 16:12 UTC"
-    },
-    {
-      "headline": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-16 16:11 UTC"
     }
   ]
 }
