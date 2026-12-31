@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 00:46:39 UTC",
+  "last_updated": "2026-12-31 01:00:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -668,6 +668,25 @@
       "matched_games": [
         "Half-Life",
         "Shadow of the Colossus"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 20:56 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754860982",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -102102,23 +102121,6 @@
       "hype": 1,
       "timestamp": "2026-12-17 01:00 UTC",
       "views": 41159
-    },
-    {
-      "headline": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 00:55 UTC"
     }
   ]
 }
