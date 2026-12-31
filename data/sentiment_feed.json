@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 00:05:47 UTC",
+  "last_updated": "2026-12-31 00:17:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -33,6 +33,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 60,
+      "hype": 0,
+      "timestamp": "2026-12-31 00:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Duel Masters",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754870598",
+      "matched_game": "Duel Masters",
+      "matched_games": [
+        "Duel Masters"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-31 00:00 UTC"
     },
@@ -73,13 +92,34 @@
       "timestamp": "2026-12-30 23:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Odin Sphere and Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754868839",
+      "matched_game": "Odin Sphere",
+      "matched_games": [
+        "Odin Sphere",
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 23:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4 and Resident Evil 4",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754868801",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Persona 4",
       "matched_games": [
+        "Persona 4",
         "Resident Evil 4"
       ],
       "match_score": 100,
@@ -102154,25 +102194,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 00:19 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Space Channel 5",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754029671",
-      "matched_game": "Space Channel 5",
-      "matched_games": [
-        "Space Channel 5"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 00:12 UTC"
     }
   ]
 }
