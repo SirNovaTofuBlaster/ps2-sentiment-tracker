@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 13:05:10 UTC",
+  "last_updated": "2026-12-31 13:07:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -892,13 +892,14 @@
       "timestamp": "2026-12-31 08:34 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Sonic Heroes and Shadow the Hedgehog",
+      "headline": "Thread on /v/ naming Sonic Unleashed, Sonic Heroes and Shadow the Hedgehog",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754888630",
-      "matched_game": "Sonic Heroes",
+      "matched_game": "Sonic Unleashed",
       "matched_games": [
+        "Sonic Unleashed",
         "Sonic Heroes",
         "Shadow the Hedgehog"
       ],
@@ -1191,15 +1192,15 @@
       "timestamp": "2026-12-31 05:58 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X-2 and Final Fantasy X",
+      "headline": "Thread on /v/ naming Final Fantasy X and Final Fantasy X-2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754884226",
-      "matched_game": "Final Fantasy X-2",
+      "matched_game": "Final Fantasy X",
       "matched_games": [
-        "Final Fantasy X-2",
-        "Final Fantasy X"
+        "Final Fantasy X",
+        "Final Fantasy X-2"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -100847,43 +100848,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 13:10 UTC"
-    },
-    {
-      "headline": "Famitsu Sales: 12/7/26 – 12/13/26 [Update]",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/famitsu-sales-12-7-26-12-13-26",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 13:06 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Star Wars: Clone Wars and Fire Warrior",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754057890",
-      "matched_game": "Star Wars: Clone Wars",
-      "matched_games": [
-        "Star Wars: Clone Wars",
-        "Fire Warrior"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 13:05 UTC"
     }
   ]
 }
