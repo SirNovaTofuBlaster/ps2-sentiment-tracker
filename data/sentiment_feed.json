@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 00:44:10 UTC",
+  "last_updated": "2026-12-31 00:46:39 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -286,6 +286,25 @@
       "hype": 0,
       "timestamp": "2026-12-30 23:00 UTC",
       "views": 86
+    },
+    {
+      "headline": "Thread on /v/ naming The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754867183",
+      "matched_game": "The Sims",
+      "matched_games": [
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 22:54 UTC"
     },
     {
       "headline": "La nueva película de X-Men en el MCU tendría a Beast y Gambit, pero con actores completamente nuevos",
@@ -28080,7 +28099,7 @@
       "views": 137993
     },
     {
-      "headline": "Thread on /vr/ naming Okami, Metal Gear Solid 2: Sons of Liberty, Beyond Good & Evil and 9 more",
+      "headline": "Thread on /vr/ naming Okami, Beyond Good & Evil, Kingdom Hearts and 9 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -28088,7 +28107,6 @@
       "matched_game": "Okami",
       "matched_games": [
         "Okami",
-        "Metal Gear Solid 2: Sons of Liberty",
         "Beyond Good & Evil",
         "Kingdom Hearts",
         "Tony Hawk's Underground",
@@ -28098,7 +28116,8 @@
         "The Arcade",
         "Final Fantasy XII",
         "Shadow Hearts",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
       "match_method": "exact",
