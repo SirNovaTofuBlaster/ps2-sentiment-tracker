@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 16:53:10 UTC",
+  "last_updated": "2026-12-31 16:55:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -372,6 +372,25 @@
       "timestamp": "2026-12-31 15:53 UTC"
     },
     {
+      "headline": "Thread on /vr/ naming Altered Beast",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13021265",
+      "matched_game": "Altered Beast",
+      "matched_games": [
+        "Altered Beast"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 15:50 UTC"
+    },
+    {
       "headline": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
       "source": "Eurogamer.net Latest Articles Feed",
       "source_type": "news",
@@ -547,6 +566,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-31 15:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754901692",
+      "matched_game": "Final Fantasy XII",
+      "matched_games": [
+        "Final Fantasy XII"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 15:13 UTC"
     },
     {
       "headline": "Square trabajó en un Final Fantasy VII Remake años antes de la trilogía: estaba dirigido por Tetsuya Nomura",
@@ -2659,15 +2697,17 @@
       "timestamp": "2026-12-31 06:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Half-Life, Metal Slug 3 and 12 more",
+      "headline": "Thread on /v/ naming Half-Life, Metal Gear Solid 3: Snake Eater, Marvel: Ultimate Alliance 2 and 14 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754884468",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Half-Life",
       "matched_games": [
-        "Resident Evil 4",
         "Half-Life",
+        "Metal Gear Solid 3: Snake Eater",
+        "Marvel: Ultimate Alliance 2",
+        "Resident Evil 4",
         "Metal Slug 3",
         "We Love Katamari",
         "Kingdom Hearts",
@@ -2683,7 +2723,7 @@
         "Onimusha: Warlords"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -11032,13 +11072,14 @@
       "timestamp": "2026-12-29 21:40 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming SSX Tricky",
+      "headline": "Thread on /vr/ naming Enter the Matrix and SSX Tricky",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13017770",
-      "matched_game": "SSX Tricky",
+      "matched_game": "Enter the Matrix",
       "matched_games": [
+        "Enter the Matrix",
         "SSX Tricky"
       ],
       "match_score": 100,
@@ -99705,23 +99746,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-17 16:55 UTC"
-    },
-    {
-      "headline": "Los creadores de Lies of P registran un nuevo nombre que vuelve a apuntar su inspiración en El mago de Oz",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026351041/los-creadores-de-lies-of-p-registran-un-nuevo-nombre-que-vuelve-a-apuntar-su-inspiracion-en-el-mago-de-oz/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 16:54 UTC"
     }
   ]
 }
