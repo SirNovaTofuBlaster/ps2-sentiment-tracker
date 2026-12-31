@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 07:25:32 UTC",
+  "last_updated": "2026-12-31 07:39:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -783,6 +783,25 @@
       "hype": 0,
       "timestamp": "2026-12-31 01:00 UTC",
       "views": 4
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754873406",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 00:58 UTC"
     },
     {
       "headline": "Thread on /v/ naming Silent Hill 2",
@@ -28496,13 +28515,14 @@
       "views": 775
     },
     {
-      "headline": "Thread on /vr/ naming Spider-Man 2",
+      "headline": "Thread on /vr/ naming God of War and Spider-Man 2",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13011013",
-      "matched_game": "Spider-Man 2",
+      "matched_game": "God of War",
       "matched_games": [
+        "God of War",
         "Spider-Man 2"
       ],
       "match_score": 100,
@@ -101962,60 +101982,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 07:49 UTC"
-    },
-    {
-      "headline": "Mega Man: Dual Override ya tiene fecha de lanzamiento y muestra sus nuevos jefes en un espectacular tráiler",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026351004/mega-man-dual-override-ya-tiene-fecha-de-lanzamiento-y-muestra-sus-nuevos-jefes-en-un-espectacular-trailer/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 07:35 UTC"
-    },
-    {
-      "headline": "GOLDIN ELITE ENDING NOW! LAST OF THE YEAR!🎉",
-      "source": "YouTube: GetTheGreg",
-      "source_type": "youtube",
-      "feed": "youtube:https://www.youtube.com/@getthegreg",
-      "link": "https://www.youtube.com/watch?v=yjkhNgRSu7I",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 07:26 UTC",
-      "views": 2360
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754047032",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 07:26 UTC"
     }
   ]
 }
