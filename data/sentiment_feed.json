@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-31 20:03:14 UTC",
+  "last_updated": "2026-12-31 20:14:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754916226",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 20:09 UTC"
+    },
     {
       "headline": "Steam’s 10/10 City-Builder Officially Gets a Limited-Time 70% Off Deal",
       "source": "Polygon.com",
@@ -4010,7 +4029,7 @@
       "timestamp": "2026-12-31 06:04 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Fatal Frame 2: Crimson Butterfly, Resident Evil 4, Metal Slug 3 and 15 more",
+      "headline": "Thread on /v/ naming Fatal Frame 2: Crimson Butterfly, Grand Theft Auto: Vice City, Shin Megami Tensei: Nocturne and 18 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -4018,13 +4037,16 @@
       "matched_game": "Fatal Frame 2: Crimson Butterfly",
       "matched_games": [
         "Fatal Frame 2: Crimson Butterfly",
+        "Grand Theft Auto: Vice City",
+        "Shin Megami Tensei: Nocturne",
+        "Grand Theft Auto III",
+        "Persona 3 FES",
+        "Persona 3",
         "Resident Evil 4",
         "Metal Slug 3",
         "We Love Katamari",
         "Kingdom Hearts",
-        "Persona 3",
         "Resident Evil Code: Veronica X",
-        "Grand Theft Auto: Vice City",
         "Grand Theft Auto: Liberty City Stories",
         "Devil May Cry",
         "Silent Hill 2",
@@ -98320,62 +98342,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-17 20:14 UTC"
-    },
-    {
-      "headline": "5 Funniest ‘Far Side’ Comics About the Meaning of Life",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 20:05 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754079715",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 20:04 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Kingdom Hearts and Burnout Revenge",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754079608",
-      "matched_game": "Kingdom Hearts",
-      "matched_games": [
-        "Kingdom Hearts",
-        "Burnout Revenge"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 20:03 UTC"
     }
   ]
 }
