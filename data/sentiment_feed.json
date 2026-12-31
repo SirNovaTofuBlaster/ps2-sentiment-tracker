@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 04:19:42 UTC",
+  "last_updated": "2026-12-31 04:48:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -59,6 +59,26 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-31 03:26 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4 and King Arthur",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754879064",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4",
+        "King Arthur"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 03:19 UTC"
     },
     {
       "headline": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
@@ -131,13 +151,14 @@
       "timestamp": "2026-12-31 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Iron Man",
+      "headline": "Thread on /v/ naming Fantastic 4 and Iron Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754877381",
-      "matched_game": "Iron Man",
+      "matched_game": "Fantastic 4",
       "matched_games": [
+        "Fantastic 4",
         "Iron Man"
       ],
       "match_score": 100,
@@ -6006,6 +6027,25 @@
       "views": 4463
     },
     {
+      "headline": "Thread on /vr/ naming Half-Life",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13018678",
+      "matched_game": "Half-Life",
+      "matched_games": [
+        "Half-Life"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 06:59 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Teen Titans",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -6397,17 +6437,19 @@
       "timestamp": "2026-12-30 03:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Capcom Fighting Evolution, Persona 4, Kingdom Hearts and 1 more",
+      "headline": "Thread on /v/ naming Godzilla: Save The Earth, Persona 4, Kingdom Hearts and 3 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754820295",
-      "matched_game": "Capcom Fighting Evolution",
+      "matched_game": "Godzilla: Save The Earth",
       "matched_games": [
-        "Capcom Fighting Evolution",
+        "Godzilla: Save The Earth",
         "Persona 4",
         "Kingdom Hearts",
-        "Iron Man"
+        "Iron Man",
+        "Capcom Fighting Evolution",
+        "Mortal Kombat: Deadly Alliance"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -102116,23 +102158,6 @@
       "hype": 0,
       "timestamp": "2026-12-17 05:00 UTC",
       "views": 975
-    },
-    {
-      "headline": "Melty Blood: Type Lumina shipments and digital sales top 700,000",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 04:21 UTC"
     }
   ]
 }
