@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 02:40:38 UTC",
+  "last_updated": "2026-12-31 02:54:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -22,7 +22,7 @@
       "timestamp": "2026-12-31 02:39 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Persona 4 and Iron Man",
+      "headline": "Thread on /v/ naming Persona 4, Iron Man and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
@@ -30,7 +30,8 @@
       "matched_game": "Persona 4",
       "matched_games": [
         "Persona 4",
-        "Iron Man"
+        "Iron Man",
+        "Kingdom Hearts"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -4060,13 +4061,14 @@
       "timestamp": "2026-12-30 13:26 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Ghost Rider and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754838432",
-      "matched_game": "Spider-Man",
+      "matched_game": "Ghost Rider",
       "matched_games": [
+        "Ghost Rider",
         "Spider-Man"
       ],
       "match_score": 100,
@@ -6539,6 +6541,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-30 01:42 UTC"
+    },
+    {
+      "headline": "Thread on /vm/ naming Resident Evil 4",
+      "source": "4chan /vm/",
+      "source_type": "4chan",
+      "feed": "4chan:vm",
+      "link": "https://boards.4chan.org/vm/thread/3386932",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-30 01:40 UTC"
     },
     {
       "headline": "Explorando GTA 6 a pie",
@@ -12783,6 +12804,26 @@
       "hype": 0,
       "timestamp": "2026-12-29 07:04 UTC",
       "views": 764
+    },
+    {
+      "headline": "Thread on /vr/ naming Terminator 3: Rise of the Machines and Spider-Man",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13016118",
+      "matched_game": "Terminator 3: Rise of the Machines",
+      "matched_games": [
+        "Terminator 3: Rise of the Machines",
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-29 07:03 UTC"
     },
     {
       "headline": "Thread on /vg/ naming LEGO Batman",
@@ -102112,61 +102153,6 @@
       "hype": 0,
       "timestamp": "2026-12-17 03:00 UTC",
       "views": 66407
-    },
-    {
-      "headline": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/anime-rilakkuma-goyururi-chara-cross-announced-for-switch-2-switch",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-17 02:51 UTC"
-    },
-    {
-      "headline": "Doomsday is the lowest-rated Avengers movie on RT, but how does it compare to the rest of the MCU?",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/bGbZ60T13Sc",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 02:51 UTC",
-      "views": 92644
-    },
-    {
-      "headline": "PAC-MAN WORLD 2 Re-PAC | Part 3",
-      "source": "YouTube: Bandai Namco Entertainment America",
-      "source_type": "youtube",
-      "feed": "youtube:UC_ntXHv-XdKCD7CPynVvnQw",
-      "link": "https://www.youtube.com/watch?v=3lOjqhkTqSg",
-      "matched_game": "Pac-Man World 2",
-      "matched_games": [
-        "Pac-Man World 2"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-17 02:44 UTC",
-      "views": 12457
     }
   ]
 }
