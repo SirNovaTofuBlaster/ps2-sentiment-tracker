@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 07:39:40 UTC",
+  "last_updated": "2026-12-31 07:53:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -18,6 +18,26 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-31 07:02 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil Code: Veronica X and Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754884735",
+      "matched_game": "Resident Evil Code: Veronica X",
+      "matched_games": [
+        "Resident Evil Code: Veronica X",
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 06:06 UTC"
     },
     {
       "headline": "Thread on /v/ naming Kingdom Hearts, Resident Evil 4, Metal Slug 3 and 1 more",
@@ -1901,18 +1921,20 @@
       "timestamp": "2026-12-30 20:16 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty and Spider-Man",
+      "headline": "Thread on /v/ naming Indigo Prophecy, Spider-Man, Metal Gear Solid 2: Sons of Liberty and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754857968",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
+      "matched_game": "Indigo Prophecy",
       "matched_games": [
+        "Indigo Prophecy",
+        "Spider-Man",
         "Metal Gear Solid 2: Sons of Liberty",
-        "Spider-Man"
+        "Grand Theft Auto III"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -6813,19 +6835,20 @@
       "timestamp": "2026-12-30 03:29 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Godzilla: Save The Earth, Persona 4, Kingdom Hearts and 3 more",
+      "headline": "Thread on /v/ naming NeoGeo Battle Coliseum, Persona 4, Kingdom Hearts and 4 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754820295",
-      "matched_game": "Godzilla: Save The Earth",
+      "matched_game": "NeoGeo Battle Coliseum",
       "matched_games": [
-        "Godzilla: Save The Earth",
+        "NeoGeo Battle Coliseum",
         "Persona 4",
         "Kingdom Hearts",
         "Iron Man",
         "Capcom Fighting Evolution",
-        "Mortal Kombat: Deadly Alliance"
+        "Mortal Kombat: Deadly Alliance",
+        "Godzilla: Save The Earth"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -101963,25 +101986,6 @@
       "hype": 0,
       "timestamp": "2026-12-17 07:56 UTC",
       "views": 331
-    },
-    {
-      "headline": "Thread on /v/ naming Persona 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754047735",
-      "matched_game": "Persona 4",
-      "matched_games": [
-        "Persona 4"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-17 07:49 UTC"
     }
   ]
 }
