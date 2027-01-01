@@ -1,16 +1,17 @@
 {
-  "last_updated": "2027-01-01 06:14:41 UTC",
+  "last_updated": "2027-01-01 06:28:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
-      "headline": "Thread on /v/ naming Spider-Man",
+      "headline": "Thread on /v/ naming Spider-Man and The Punisher",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754940463",
       "matched_game": "Spider-Man",
       "matched_games": [
-        "Spider-Man"
+        "Spider-Man",
+        "The Punisher"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -77,7 +78,26 @@
       "timestamp": "2027-01-01 05:00 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Devil May Cry 3, Resident Evil 4, Space Channel 5 and 5 more",
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754938895",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 05:00 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Devil May Cry 3, Resident Evil 4, Space Channel 5 and 8 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -91,7 +111,10 @@
         "Ape Escape 3",
         "Astro Boy",
         "Gradius V",
-        "God Hand"
+        "God Hand",
+        "Okami",
+        "Shadow of the Colossus",
+        "Silent Hill 2"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -735,19 +758,14 @@
       "timestamp": "2026-12-31 23:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Combat Ace, Ecco the Dolphin: Defender of the Future, Resident Evil Code: Veronica X and 12 more",
+      "headline": "Thread on /v/ naming Metal Gear Solid 3: Snake Eater, Tomb Raider: Anniversary, Silent Hill 2 and 14 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754926289",
-      "matched_game": "Combat Ace",
+      "matched_game": "Metal Gear Solid 3: Snake Eater",
       "matched_games": [
-        "Combat Ace",
-        "Ecco the Dolphin: Defender of the Future",
-        "Resident Evil Code: Veronica X",
-        "Marvel vs. Capcom 2",
-        "Space Channel 5",
-        "Grandia II",
+        "Metal Gear Solid 3: Snake Eater",
         "Tomb Raider: Anniversary",
         "Silent Hill 2",
         "Resident Evil 4",
@@ -756,10 +774,17 @@
         "Deus Ex",
         "Legacy of Kain: Soul Reaver 2",
         "Legacy of Kain: Blood Omen 2",
-        "Persona 4"
+        "Persona 4",
+        "Combat Ace",
+        "Ecco the Dolphin: Defender of the Future",
+        "Resident Evil Code: Veronica X",
+        "Marvel vs. Capcom 2",
+        "Space Channel 5",
+        "Grandia II",
+        "Persona 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1063,6 +1088,25 @@
       "timestamp": "2026-12-31 22:39 UTC"
     },
     {
+      "headline": "Thread on /vr/ naming Okami",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13021972",
+      "matched_game": "Okami",
+      "matched_games": [
+        "Okami"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 22:28 UTC"
+    },
+    {
       "headline": "We hope your 2027 is better than Bryan's journey in Resident Evil! #repost #residentevil #movie #ign",
       "source": "YouTube: IGN",
       "source_type": "youtube",
@@ -1275,6 +1319,25 @@
       "hype": 0,
       "timestamp": "2026-12-31 21:45 UTC",
       "views": 9441
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754921204",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 21:45 UTC"
     },
     {
       "headline": "Thread on /vr/ naming International Superstar Soccer",
@@ -1927,20 +1990,21 @@
       "timestamp": "2026-12-31 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Vexx, Monster Hunter, Kingdom Hearts and 1 more",
+      "headline": "Thread on /v/ naming Dark Cloud 2, Monster Hunter, Kingdom Hearts and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754911971",
-      "matched_game": "Vexx",
+      "matched_game": "Dark Cloud 2",
       "matched_games": [
-        "Vexx",
+        "Dark Cloud 2",
         "Monster Hunter",
         "Kingdom Hearts",
-        "The Warriors"
+        "The Warriors",
+        "Vexx"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
