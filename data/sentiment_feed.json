@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01 05:18:43 UTC",
+  "last_updated": "2027-01-01 05:32:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754939068",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 05:05 UTC"
+    },
     {
       "headline": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
       "source": "Polygon.com",
@@ -97195,44 +97214,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 05:49 UTC"
-    },
-    {
-      "headline": "Retroid Pocket Flip 3 Teased + rg47G1 Hands-On & Gaming on XTEINK X4 Pro",
-      "source": "YouTube: Retro Handhelds",
-      "source_type": "youtube",
-      "feed": "youtube:UC3IYhdamzjvEJ9CwkQa4RAw",
-      "link": "https://www.youtube.com/watch?v=jq-AlAv6B8g",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 05:28 UTC",
-      "views": 11782
-    },
-    {
-      "headline": "Let's Play GTA San Andreas DE (PS4) - Part 20",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/watch?v=GG9AfQ9bqLk",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 05:20 UTC",
-      "views": 1485
     }
   ]
 }
