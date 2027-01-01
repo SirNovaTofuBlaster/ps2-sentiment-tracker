@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01 10:29:37 UTC",
+  "last_updated": "2027-01-01 10:43:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754947101",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 10:23 UTC"
+    },
     {
       "headline": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
       "source": "Eurogamer.net Latest Articles Feed",
@@ -1392,17 +1411,16 @@
       "timestamp": "2026-12-31 23:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X, Tomb Raider: Anniversary, Silent Hill 2 and 15 more",
+      "headline": "Thread on /v/ naming Resident Evil 4, Tomb Raider: Anniversary, Silent Hill 2 and 15 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754926289",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Final Fantasy X",
+        "Resident Evil 4",
         "Tomb Raider: Anniversary",
         "Silent Hill 2",
-        "Resident Evil 4",
         "Soul Reaver 2: Legacy of Kain",
         "Legacy of Kain: Defiance",
         "Deus Ex",
@@ -1416,10 +1434,11 @@
         "Space Channel 5",
         "Grandia II",
         "Persona 3",
-        "Metal Gear Solid 3: Snake Eater"
+        "Metal Gear Solid 3: Snake Eater",
+        "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -96820,76 +96839,6 @@
       "hype": 0,
       "timestamp": "2026-12-18 10:43 UTC",
       "views": 15788
-    },
-    {
-      "headline": "Sony quiere reemplazar trabajadores y mitigar gastos con la inteligencia artificial",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026352014/sony-quiere-reemplazar-trabajadores-y-mitigar-gastos-con-la-inteligencia-artificial/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 10:40 UTC"
-    },
-    {
-      "headline": "Persona 3 Reload alcança novo marco de vendas",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/persona-3-reload-alcanca-novo-marco-de-vendas",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 10:37 UTC"
-    },
-    {
-      "headline": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": true,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 1,
-      "timestamp": "2026-12-18 10:36 UTC"
-    },
-    {
-      "headline": "Samsung Galaxy S27 Pro - novas informações do ecrã e processador",
-      "source": "Eurogamer.pt Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.pt/feed",
-      "link": "https://www.eurogamer.pt/samsung-galaxy-s27-pro-novas-informacoes-do-ecra-e-processador",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 10:32 UTC"
     }
   ]
 }
