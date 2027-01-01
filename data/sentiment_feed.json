@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 08:05:16 UTC",
+  "last_updated": "2027-01-01 08:07:43 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -448,6 +448,30 @@
       "hype": 0,
       "timestamp": "2027-01-01 03:31 UTC",
       "views": 809
+    },
+    {
+      "headline": "Thread on /v/ naming King's Field IV, Grand Theft Auto: Vice City, Grand Theft Auto III and 3 more",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754935145",
+      "matched_game": "King's Field IV",
+      "matched_games": [
+        "King's Field IV",
+        "Grand Theft Auto: Vice City",
+        "Grand Theft Auto III",
+        "Jak X",
+        "Hitman: Contracts",
+        "Sonic Unleashed"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 03:08 UTC"
     },
     {
       "headline": "Favorite older game you played for the first time this year?",
@@ -2871,19 +2895,20 @@
       "timestamp": "2026-12-31 17:24 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry, Fatal Frame and Everybody's Golf",
+      "headline": "Thread on /v/ naming Deus Ex, Fatal Frame, Everybody's Golf and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754907492",
-      "matched_game": "Devil May Cry",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Devil May Cry",
+        "Deus Ex",
         "Fatal Frame",
-        "Everybody's Golf"
+        "Everybody's Golf",
+        "Devil May Cry"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
