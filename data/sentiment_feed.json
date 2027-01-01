@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 09:12:46 UTC",
+  "last_updated": "2027-01-01 09:18:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -685,20 +685,21 @@
       "timestamp": "2027-01-01 02:13 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Silent Hill 2, SpongeBob SquarePants: Battle for Bikini Bottom and 1 more",
+      "headline": "Thread on /v/ naming War of the Monsters, Silent Hill 2, SpongeBob SquarePants: Battle for Bikini Bottom and 2 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754932750",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "War of the Monsters",
       "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
+        "War of the Monsters",
         "Silent Hill 2",
         "SpongeBob SquarePants: Battle for Bikini Bottom",
-        "Half-Life"
+        "Half-Life",
+        "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -96986,40 +96987,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 09:24 UTC"
-    },
-    {
-      "headline": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "source": "Eurogamer.net Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.eurogamer.net/feed",
-      "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 09:17 UTC"
-    },
-    {
-      "headline": "The Witcher 4 tendrá en cuenta los distintos finales de The Witcher 3: 'Tenemos una solución'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026352010/the-witcher-4-tendra-en-cuenta-los-distintos-finales-de-the-witcher-3-tenemos-una-solucion/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 09:15 UTC"
     }
   ]
 }
