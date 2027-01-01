@@ -1,7 +1,27 @@
 {
-  "last_updated": "2027-01-01 01:13:42 UTC",
+  "last_updated": "2027-01-01 01:15:57 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Looking for a new Racing Game",
+      "source": "Forum: Lemmy games",
+      "source_type": "forum",
+      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
+      "link": "https://lemmy.world/post/56481085",
+      "matched_game": "Need for Speed Underground 2",
+      "matched_games": [
+        "Need for Speed Underground 2",
+        "Need for Speed Most Wanted"
+      ],
+      "match_score": 92,
+      "match_method": "variant",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2027-01-01 01:09 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Spider-Man",
       "source": "4chan /v/",
@@ -97317,23 +97337,6 @@
       "hype": 0,
       "timestamp": "2026-12-18 01:15 UTC",
       "views": 120797
-    },
-    {
-      "headline": "Avengers: Doomsday Post-Credits Scenes, Explained",
-      "source": "Kotaku",
-      "source_type": "news",
-      "feed": "https://kotaku.com/rss",
-      "link": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 01:14 UTC"
     }
   ]
 }
