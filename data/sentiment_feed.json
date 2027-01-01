@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 10:56:08 UTC",
+  "last_updated": "2027-01-01 10:58:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -217,18 +217,19 @@
       "timestamp": "2027-01-01 08:50 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Silent Hill 3 and LEGO Batman",
+      "headline": "Thread on /v/ naming Deus Ex, LEGO Batman and Silent Hill 3",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754944805",
-      "matched_game": "Silent Hill 3",
+      "matched_game": "Deus Ex",
       "matched_games": [
-        "Silent Hill 3",
-        "LEGO Batman"
+        "Deus Ex",
+        "LEGO Batman",
+        "Silent Hill 3"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -1411,16 +1412,17 @@
       "timestamp": "2026-12-31 23:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4, Tomb Raider: Anniversary, Silent Hill 2 and 15 more",
+      "headline": "Thread on /v/ naming Theme Park World, Tomb Raider: Anniversary, Silent Hill 2 and 16 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754926289",
-      "matched_game": "Resident Evil 4",
+      "matched_game": "Theme Park World",
       "matched_games": [
-        "Resident Evil 4",
+        "Theme Park World",
         "Tomb Raider: Anniversary",
         "Silent Hill 2",
+        "Resident Evil 4",
         "Soul Reaver 2: Legacy of Kain",
         "Legacy of Kain: Defiance",
         "Deus Ex",
@@ -67620,6 +67622,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-22 06:19 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Midnight Club 2",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13000806",
+      "matched_game": "Midnight Club 2",
+      "matched_games": [
+        "Midnight Club 2"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-22 06:04 UTC"
     },
     {
       "headline": "Console of the Year Award (2026).",
