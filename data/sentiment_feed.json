@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 20:58:51 UTC",
+  "last_updated": "2027-01-01 21:10:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -200,15 +200,16 @@
       "timestamp": "2027-01-01 19:23 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life and Persona 4",
+      "headline": "Thread on /v/ naming Persona 4, Resident Evil Code: Veronica X and Half-Life",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754966048",
-      "matched_game": "Half-Life",
+      "matched_game": "Persona 4",
       "matched_games": [
-        "Half-Life",
-        "Persona 4"
+        "Persona 4",
+        "Resident Evil Code: Veronica X",
+        "Half-Life"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -578,6 +579,25 @@
       "views": 12072
     },
     {
+      "headline": "Thread on /v/ naming Blade 2",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754961872",
+      "matched_game": "Blade 2",
+      "matched_games": [
+        "Blade 2"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 17:38 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming God of War II and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -688,6 +708,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2027-01-01 17:15 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming God of War",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754960596",
+      "matched_game": "God of War",
+      "matched_games": [
+        "God of War"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 17:11 UTC"
     },
     {
       "headline": "New Blanka Cameo Found in Street Fighter: The Movie Coin-Op 31 Years After Release",
@@ -93449,93 +93488,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-18 21:11 UTC"
-    },
-    {
-      "headline": "Nueva patente de Sony sugiere que PS6 apostará fuerte por el ray tracing con reconstrucción por IA",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/playstation-6/115830/nueva-patente-de-sony-sugiere-que-ps6-apostara-fuerte-por-el-ray-tracing-con-reconstruccion-por-ia",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 21:05 UTC"
-    },
-    {
-      "headline": "Sony AI Denoiser Patente –Imágenes",
-      "source": "IGN Latinoamérica",
-      "source_type": "news",
-      "feed": "https://latam.ign.com/feed.xml",
-      "link": "https://latam.ign.com/playstation-5-2/115832/sony-ai-denoiser-patente-imagenes",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 21:04 UTC"
-    },
-    {
-      "headline": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 21:03 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754148496",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 21:00 UTC"
-    },
-    {
-      "headline": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 21:00 UTC"
     }
   ]
 }
