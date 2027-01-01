@@ -1,7 +1,24 @@
 {
-  "last_updated": "2027-01-01 20:42:38 UTC",
+  "last_updated": "2027-01-01 20:58:51 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Great way to start the year, shiny Slugma!",
+      "source": "Forum: Lemmy retrogaming",
+      "source_type": "forum",
+      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
+      "link": "https://lemmy.world/post/56519262",
+      "matched_game": null,
+      "matched_games": [],
+      "match_score": 0,
+      "match_method": null,
+      "matched_in": null,
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": 60,
+      "hype": 0,
+      "timestamp": "2027-01-01 20:35 UTC"
+    },
     {
       "headline": "Cards After Midnight announced for Nintendo Switch",
       "source": "Nintendo Everything",
@@ -93519,44 +93536,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-18 21:00 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Iron Man",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754147650",
-      "matched_game": "Iron Man",
-      "matched_games": [
-        "Iron Man"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 20:45 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming The Sopranos",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754147539",
-      "matched_game": "The Sopranos",
-      "matched_games": [
-        "The Sopranos"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 20:43 UTC"
     }
   ]
 }
