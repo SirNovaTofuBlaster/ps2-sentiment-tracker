@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 11:04:44 UTC",
+  "last_updated": "2027-01-01 11:12:45 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -416,6 +416,25 @@
       "timestamp": "2027-01-01 07:54 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754943676",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 07:51 UTC"
+    },
+    {
       "headline": "Thread on /v/ naming Persona 3",
       "source": "4chan /v/",
       "source_type": "4chan",
@@ -433,6 +452,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2027-01-01 07:40 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754943079",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 07:24 UTC"
     },
     {
       "headline": "Thread on /v/ naming Deus Ex",
@@ -15308,6 +15346,25 @@
       "is_remaster_rumor": false,
       "is_digital_only": false,
       "sentiment": 50,
+      "hype": 0,
+      "timestamp": "2026-12-29 21:00 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Tekken Tag Tournament",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13017732",
+      "matched_game": "Tekken Tag Tournament",
+      "matched_games": [
+        "Tekken Tag Tournament"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-29 21:00 UTC"
     },
@@ -96618,40 +96675,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-18 11:17 UTC"
-    },
-    {
-      "headline": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 11:08 UTC"
-    },
-    {
-      "headline": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 11:07 UTC"
     }
   ]
 }
