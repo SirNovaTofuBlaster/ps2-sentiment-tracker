@@ -1,7 +1,30 @@
 {
-  "last_updated": "2027-01-01 04:04:39 UTC",
+  "last_updated": "2027-01-01 04:08:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /vr/ naming Xenosaga Episode II, Death by Degrees, Shadow of the Colossus and 2 more",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13022537",
+      "matched_game": "Xenosaga Episode II",
+      "matched_games": [
+        "Xenosaga Episode II",
+        "Death by Degrees",
+        "Shadow of the Colossus",
+        "Final Fantasy X-2",
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 03:59 UTC"
+    },
     {
       "headline": "Tomba! — The Capcom Veteran Who Refused to Abandon 2D",
       "source": "Forum: Lemmy retrogaming",
@@ -594,6 +617,25 @@
       "hype": 0,
       "timestamp": "2026-12-31 23:04 UTC",
       "views": 31245
+    },
+    {
+      "headline": "Thread on /v/ naming Monster Hunter",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754925118",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2026-12-31 23:04 UTC"
     },
     {
       "headline": "GTA 6 controls Rockstar doesn't tell you",
@@ -1625,19 +1667,20 @@
       "timestamp": "2026-12-31 18:57 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Warriors, Monster Hunter and Kingdom Hearts",
+      "headline": "Thread on /v/ naming Vexx, Monster Hunter, Kingdom Hearts and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754911971",
-      "matched_game": "The Warriors",
+      "matched_game": "Vexx",
       "matched_games": [
-        "The Warriors",
+        "Vexx",
         "Monster Hunter",
-        "Kingdom Hearts"
+        "Kingdom Hearts",
+        "The Warriors"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
