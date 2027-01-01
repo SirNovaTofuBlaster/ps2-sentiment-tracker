@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01 07:24:33 UTC",
+  "last_updated": "2027-01-01 07:52:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Persona 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754943435",
+      "matched_game": "Persona 3",
+      "matched_games": [
+        "Persona 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 07:40 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Deus Ex",
       "source": "4chan /v/",
@@ -172,7 +191,7 @@
       "timestamp": "2027-01-01 05:00 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Devil May Cry 3, Resident Evil 4, Space Channel 5 and 8 more",
+      "headline": "Thread on /vr/ naming Devil May Cry 3, Resident Evil 4, Space Channel 5 and 12 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -189,7 +208,11 @@
         "God Hand",
         "Okami",
         "Shadow of the Colossus",
-        "Silent Hill 2"
+        "Silent Hill 2",
+        "Gun",
+        "Katamari Damacy",
+        "Urban Reign",
+        "Raw Danger"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -97070,156 +97093,6 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2026-12-18 08:00 UTC"
-    },
-    {
-      "headline": "Persona 3 Reload supera los 4 millones de copias y suma su último millón en menos de seis meses",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026352004/persona-3-reload-supera-los-4-millones-de-copias-y-suma-su-ultimo-millon-en-menos-de-seis-meses/",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:49 UTC"
-    },
-    {
-      "headline": "Need for Speed: Most Wanted (2012) review | ColourShed",
-      "source": "YouTube: Colour Shed Productions",
-      "source_type": "youtube",
-      "feed": "youtube:https://www.youtube.com/@colourshedproductions",
-      "link": "https://www.youtube.com/watch?v=WdDsgNk506w",
-      "matched_game": "Need for Speed Most Wanted",
-      "matched_games": [
-        "Need for Speed Most Wanted"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:47 UTC",
-      "views": 66564
-    },
-    {
-      "headline": "Thread on /v/ naming Okami and Killer 7",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754112141",
-      "matched_game": "Okami",
-      "matched_games": [
-        "Okami",
-        "Killer 7"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:43 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming ICO",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754111996",
-      "matched_game": "ICO",
-      "matched_games": [
-        "ICO"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:39 UTC"
-    },
-    {
-      "headline": "Thread on /vr/ naming Half-Life",
-      "source": "4chan /vr/",
-      "source_type": "4chan",
-      "feed": "4chan:vr",
-      "link": "https://boards.4chan.org/vr/thread/12991823",
-      "matched_game": "Half-Life",
-      "matched_games": [
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:38 UTC"
-    },
-    {
-      "headline": "Alix Wilton Regan on Living Her Dream as Lara Croft | Tomb Raider: Legacy of Atlantis",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55852526",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:33 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754111838",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:33 UTC"
-    },
-    {
-      "headline": "I'm enjoying the ATS Road Trip DLC",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55852414",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 07:30 UTC"
     }
   ]
 }
