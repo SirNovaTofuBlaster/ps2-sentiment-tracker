@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01 05:46:40 UTC",
+  "last_updated": "2027-01-01 06:00:40 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754940463",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 05:46 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Grand Theft Auto III",
       "source": "4chan /v/",
@@ -56,6 +75,32 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2027-01-01 05:00 UTC"
+    },
+    {
+      "headline": "Thread on /vr/ naming Devil May Cry 3, Resident Evil 4, Space Channel 5 and 5 more",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13022606",
+      "matched_game": "Devil May Cry 3",
+      "matched_games": [
+        "Devil May Cry 3",
+        "Resident Evil 4",
+        "Space Channel 5",
+        "Viewtiful Joe",
+        "Ape Escape 3",
+        "Astro Boy",
+        "Gradius V",
+        "God Hand"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 04:21 UTC"
     },
     {
       "headline": "HellHeart Breaker coming to Nintendo Switch",
@@ -228,19 +273,20 @@
       "timestamp": "2027-01-01 02:44 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Half-Life, Silent Hill 2 and SpongeBob SquarePants: Battle for Bikini Bottom",
+      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Silent Hill 2, SpongeBob SquarePants: Battle for Bikini Bottom and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754932750",
-      "matched_game": "Half-Life",
+      "matched_game": "Devil May Cry 3: Dante's Awakening",
       "matched_games": [
-        "Half-Life",
+        "Devil May Cry 3: Dante's Awakening",
         "Silent Hill 2",
-        "SpongeBob SquarePants: Battle for Bikini Bottom"
+        "SpongeBob SquarePants: Battle for Bikini Bottom",
+        "Half-Life"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -97192,68 +97238,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-18 06:00 UTC"
-    },
-    {
-      "headline": "Persona 3 Reload shipments and digital sales top four million",
-      "source": "Gematsu",
-      "source_type": "news",
-      "feed": "https://www.gematsu.com/feed",
-      "link": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
-      "matched_game": "Persona 3",
-      "matched_games": [
-        "Persona 3"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "title",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-18 05:50 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming King's Field IV",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754108609",
-      "matched_game": "King's Field IV",
-      "matched_games": [
-        "King's Field IV"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 05:49 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Metal Gear Solid 2: Sons of Liberty, Final Fantasy XII, Final Fantasy X and 3 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754108593",
-      "matched_game": "Metal Gear Solid 2: Sons of Liberty",
-      "matched_games": [
-        "Metal Gear Solid 2: Sons of Liberty",
-        "Final Fantasy XII",
-        "Final Fantasy X",
-        "Prince of Persia: The Sands of Time",
-        "Red Faction 2",
-        "Red Faction"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-18 05:49 UTC"
     }
   ]
 }
