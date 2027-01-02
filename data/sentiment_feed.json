@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-02 12:10:46 UTC",
+  "last_updated": "2027-01-02 12:22:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Crazy Taxi",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/755003482",
+      "matched_game": "Crazy Taxi",
+      "matched_games": [
+        "Crazy Taxi"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 12:20 UTC"
+    },
     {
       "headline": "For Honor January 2027 roadmap: Anniversary Week, events, and more",
       "source": "Destructoid",
@@ -1143,13 +1162,14 @@
       "timestamp": "2027-01-02 03:33 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening",
+      "headline": "Thread on /v/ naming Final Fantasy XII and Devil May Cry 3: Dante's Awakening",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754987398",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
+      "matched_game": "Final Fantasy XII",
       "matched_games": [
+        "Final Fantasy XII",
         "Devil May Cry 3: Dante's Awakening"
       ],
       "match_score": 100,
@@ -92415,40 +92435,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 12:25 UTC"
-    },
-    {
-      "headline": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-      "source": "PCGamer latest",
-      "source_type": "news",
-      "feed": "https://www.pcgamer.com/rss/",
-      "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 12:16 UTC"
-    },
-    {
-      "headline": "Clutch, del director de Forza Horizon 5, no funcionará a 60 FPS en XBOX Series S",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 12:15 UTC"
     }
   ]
 }
