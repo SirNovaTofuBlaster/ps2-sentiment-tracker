@@ -1,7 +1,64 @@
 {
-  "last_updated": "2027-01-02 01:27:42 UTC",
+  "last_updated": "2027-01-02 01:41:54 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Crazy Taxi",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754982737",
+      "matched_game": "Crazy Taxi",
+      "matched_games": [
+        "Crazy Taxi"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 01:34 UTC"
+    },
+    {
+      "headline": "Thread on /vg/ naming Monster Hunter",
+      "source": "4chan /vg/",
+      "source_type": "4chan",
+      "feed": "4chan:vg",
+      "link": "https://boards.4chan.org/vg/thread/593045141",
+      "matched_game": "Monster Hunter",
+      "matched_games": [
+        "Monster Hunter"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "title",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 01:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Silent Hill 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754982476",
+      "matched_game": "Silent Hill 3",
+      "matched_games": [
+        "Silent Hill 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 01:28 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Deus Ex",
       "source": "4chan /v/",
@@ -987,6 +1044,26 @@
       "sentiment": 60,
       "hype": 0,
       "timestamp": "2027-01-01 18:59 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Ratchet & Clank and Sonic Unleashed",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754964908",
+      "matched_game": "Ratchet & Clank",
+      "matched_games": [
+        "Ratchet & Clank",
+        "Sonic Unleashed"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 18:45 UTC"
     },
     {
       "headline": "GTA RESIDENT EVIL MOD",
@@ -5614,14 +5691,15 @@
       "timestamp": "2026-12-31 20:53 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Spider-Man",
+      "headline": "Thread on /vr/ naming Spider-Man and Crazy Taxi",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
       "link": "https://boards.4chan.org/vr/thread/13021743",
       "matched_game": "Spider-Man",
       "matched_games": [
-        "Spider-Man"
+        "Spider-Man",
+        "Crazy Taxi"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -36567,7 +36645,7 @@
       "timestamp": "2026-12-27 04:13 UTC"
     },
     {
-      "headline": "Thread on /vr/ naming Deus Ex, Half-Life, Metal Gear Solid 2: Sons of Liberty and 1 more",
+      "headline": "Thread on /vr/ naming Deus Ex, Half-Life, Unreal Tournament and 1 more",
       "source": "4chan /vr/",
       "source_type": "4chan",
       "feed": "4chan:vr",
@@ -36576,8 +36654,8 @@
       "matched_games": [
         "Deus Ex",
         "Half-Life",
-        "Metal Gear Solid 2: Sons of Liberty",
-        "Unreal Tournament"
+        "Unreal Tournament",
+        "Metal Gear Solid 2: Sons of Liberty"
       ],
       "match_score": 100,
       "match_method": "exact",
@@ -92861,59 +92939,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 01:55 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Ratchet & Clank",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754162871",
-      "matched_game": "Ratchet & Clank",
-      "matched_games": [
-        "Ratchet & Clank"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 01:36 UTC"
-    },
-    {
-      "headline": "Before the Vita was a Vita: The people behind Sony's remarkable handheld",
-      "source": "Forum: Lemmy games",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/games.xml?sort=New",
-      "link": "https://lemmy.world/post/55889838",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 01:30 UTC"
-    },
-    {
-      "headline": "Before the Vita was a Vita: The people behind Sony's remarkable handheld",
-      "source": "Forum: Lemmy retrogaming",
-      "source_type": "forum",
-      "feed": "https://lemmy.world/feeds/c/retrogaming.xml?sort=New",
-      "link": "https://lemmy.world/post/55889837",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 01:30 UTC"
     }
   ]
 }
