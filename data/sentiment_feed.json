@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 01:44:06 UTC",
+  "last_updated": "2027-01-02 01:55:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -232,6 +232,25 @@
       "timestamp": "2027-01-02 00:10 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754979054",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 00:06 UTC"
+    },
+    {
       "headline": "Talking Point: What Are You Playing This Weekend? - Issue 665",
       "source": "Push Square",
       "source_type": "news",
@@ -285,20 +304,20 @@
       "timestamp": "2027-01-01 23:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming ICO, Shadow of the Colossus, God of War and 1 more",
+      "headline": "Thread on /v/ naming God of War, The Godfather, ICO and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754976939",
-      "matched_game": "ICO",
+      "matched_game": "God of War",
       "matched_games": [
-        "ICO",
-        "Shadow of the Colossus",
         "God of War",
-        "The Godfather"
+        "The Godfather",
+        "ICO",
+        "Shadow of the Colossus"
       ],
       "match_score": 100,
-      "match_method": "exact",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
