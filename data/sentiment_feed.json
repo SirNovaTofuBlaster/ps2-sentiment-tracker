@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 05:03:46 UTC",
+  "last_updated": "2027-01-02 05:15:42 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -71,6 +71,25 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2027-01-02 04:28 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754989787",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 04:24 UTC"
     },
     {
       "headline": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
@@ -160,17 +179,18 @@
       "timestamp": "2027-01-02 03:15 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy X",
+      "headline": "Thread on /v/ naming Kingdom Hearts and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754986535",
-      "matched_game": "Final Fantasy X",
+      "matched_game": "Kingdom Hearts",
       "matched_games": [
+        "Kingdom Hearts",
         "Final Fantasy X"
       ],
       "match_score": 100,
-      "match_method": "alias",
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -92698,46 +92718,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 05:21 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Harry Potter and The Chamber of Secrets, Grand Theft Auto: San Andreas and Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754171176",
-      "matched_game": "Harry Potter and The Chamber of Secrets",
-      "matched_games": [
-        "Harry Potter and The Chamber of Secrets",
-        "Grand Theft Auto: San Andreas",
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 05:06 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming LEGO Star Wars II: The Original Trilogy",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754171082",
-      "matched_game": "LEGO Star Wars II: The Original Trilogy",
-      "matched_games": [
-        "LEGO Star Wars II: The Original Trilogy"
-      ],
-      "match_score": 100,
-      "match_method": "exact",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 05:04 UTC"
     }
   ]
 }
