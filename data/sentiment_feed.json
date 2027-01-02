@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 05:43:34 UTC",
+  "last_updated": "2027-01-02 05:58:22 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -92,6 +92,25 @@
       "timestamp": "2027-01-02 04:24 UTC"
     },
     {
+      "headline": "Thread on /v/ naming Deus Ex",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754989407",
+      "matched_game": "Deus Ex",
+      "matched_games": [
+        "Deus Ex"
+      ],
+      "match_score": 100,
+      "match_method": "exact",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 04:14 UTC"
+    },
+    {
       "headline": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
       "source": "Polygon.com",
       "source_type": "news",
@@ -107,6 +126,25 @@
       "sentiment": 60,
       "hype": 1,
       "timestamp": "2027-01-02 04:07 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Final Fantasy X",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754989002",
+      "matched_game": "Final Fantasy X",
+      "matched_games": [
+        "Final Fantasy X"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 04:04 UTC"
     },
     {
       "headline": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
@@ -237,18 +275,19 @@
       "timestamp": "2027-01-02 02:40 UTC"
     },
     {
-      "headline": "Thread on /v/ naming FlatOut 2 and Silent Hill 2",
+      "headline": "Thread on /v/ naming Deus Ex, FlatOut 2 and Silent Hill 2",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754985280",
-      "matched_game": "FlatOut 2",
+      "matched_game": "Deus Ex",
       "matched_games": [
+        "Deus Ex",
         "FlatOut 2",
         "Silent Hill 2"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -92668,40 +92707,6 @@
       "hype": 0,
       "timestamp": "2026-12-19 06:00 UTC",
       "views": 2375
-    },
-    {
-      "headline": "Nintendo Switch eShop charts – December 19, 2026 – Smash Bros. Ultimate holds off BioShock",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-eshop-charts-december-19-2026/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 05:50 UTC"
-    },
-    {
-      "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 05:45 UTC"
     }
   ]
 }
