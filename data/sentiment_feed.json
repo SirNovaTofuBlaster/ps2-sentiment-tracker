@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-02 08:22:50 UTC",
+  "last_updated": "2027-01-02 08:34:37 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754996783",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 08:11 UTC"
+    },
     {
       "headline": "What are we all playing this weekend?",
       "source": "Rock Paper Shotgun Latest Articles Feed",
@@ -92637,44 +92656,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 08:40 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Secret Agent Clank",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754176753",
-      "matched_game": "Secret Agent Clank",
-      "matched_games": [
-        "Secret Agent Clank"
-      ],
-      "match_score": 100,
-      "match_method": "fuzzy",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:24 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754176730",
-      "matched_game": "Final Fantasy XII",
-      "matched_games": [
-        "Final Fantasy XII"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:23 UTC"
     }
   ]
 }
