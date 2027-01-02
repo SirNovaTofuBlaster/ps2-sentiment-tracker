@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-02 09:48:45 UTC",
+  "last_updated": "2027-01-02 10:00:41 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Spider-Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754999512",
+      "matched_game": "Spider-Man",
+      "matched_games": [
+        "Spider-Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 09:54 UTC"
+    },
     {
       "headline": "Thread on /v/ naming Starcraft: Ghost",
       "source": "4chan /v/",
@@ -288,15 +307,16 @@
       "timestamp": "2027-01-02 06:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Spider-Man and Half-Life",
+      "headline": "Thread on /v/ naming Silent Hill 2, Half-Life and Spider-Man",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754992829",
-      "matched_game": "Spider-Man",
+      "matched_game": "Silent Hill 2",
       "matched_games": [
-        "Spider-Man",
-        "Half-Life"
+        "Silent Hill 2",
+        "Half-Life",
+        "Spider-Man"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -796,17 +816,37 @@
       "timestamp": "2027-01-02 02:37 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Resident Evil 4",
+      "headline": "Thread on /v/ naming Resident Evil 4 and Alone in the Dark",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754985164",
       "matched_game": "Resident Evil 4",
       "matched_games": [
-        "Resident Evil 4"
+        "Resident Evil 4",
+        "Alone in the Dark"
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 02:34 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Battlestar Galactica",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754985158",
+      "matched_game": "Battlestar Galactica",
+      "matched_games": [
+        "Battlestar Galactica"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -830,6 +870,27 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2027-01-02 02:30 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Red Faction, Grand Theft Auto: San Andreas and The Sims",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754984521",
+      "matched_game": "Red Faction",
+      "matched_games": [
+        "Red Faction",
+        "Grand Theft Auto: San Andreas",
+        "The Sims"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 02:18 UTC"
     },
     {
       "headline": "Thread on /v/ naming Persona 4",
@@ -3703,6 +3764,25 @@
       "hype": 0,
       "timestamp": "2027-01-01 14:00 UTC",
       "views": 17953
+    },
+    {
+      "headline": "Thread on /vr/ naming Persona 4",
+      "source": "4chan /vr/",
+      "source_type": "4chan",
+      "feed": "4chan:vr",
+      "link": "https://boards.4chan.org/vr/thread/13023208",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-01 13:59 UTC"
     },
     {
       "headline": "Thread on /v/ naming Iron Man",
@@ -92714,27 +92794,6 @@
       "hype": 0,
       "timestamp": "2026-12-19 10:00 UTC",
       "views": 19355
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto: San Andreas, Heroes of Might and Magic and Half-Life",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754179156",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "matched_games": [
-        "Grand Theft Auto: San Andreas",
-        "Heroes of Might and Magic",
-        "Half-Life"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 09:50 UTC"
     }
   ]
 }
