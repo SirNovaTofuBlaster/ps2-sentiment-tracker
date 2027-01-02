@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-02 03:07:48 UTC",
+  "last_updated": "2027-01-02 03:21:44 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Resident Evil 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754985164",
+      "matched_game": "Resident Evil 4",
+      "matched_games": [
+        "Resident Evil 4"
+      ],
+      "match_score": 100,
+      "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 02:34 UTC"
+    },
     {
       "headline": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
       "source": "Polygon.com",
@@ -132,6 +151,25 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2027-01-02 02:00 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Iron Man",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754983313",
+      "matched_game": "Iron Man",
+      "matched_games": [
+        "Iron Man"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 01:48 UTC"
     },
     {
       "headline": "Thread on /v/ naming Crazy Taxi",
@@ -92879,52 +92917,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 03:22 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Grand Theft Auto III",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754167417",
-      "matched_game": "Grand Theft Auto III",
-      "matched_games": [
-        "Grand Theft Auto III"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 03:20 UTC"
-    },
-    {
-      "headline": "Thread on /v/ naming Devil May Cry 3: Dante's Awakening, Metal Gear Solid 3: Snake Eater, Shadow of the Colossus and 6 more",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754167327",
-      "matched_game": "Devil May Cry 3: Dante's Awakening",
-      "matched_games": [
-        "Devil May Cry 3: Dante's Awakening",
-        "Metal Gear Solid 3: Snake Eater",
-        "Shadow of the Colossus",
-        "Kingdom Hearts II",
-        "Resident Evil 4",
-        "Zone of the Enders",
-        "Odin Sphere",
-        "Max Payne",
-        "God Hand"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 03:17 UTC"
     }
   ]
 }
