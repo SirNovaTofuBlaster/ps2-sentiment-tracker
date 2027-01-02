@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-02 01:11:14 UTC",
+  "last_updated": "2027-01-02 01:13:46 UTC",
   "total_tracked_feeds": 255,
   "items": [
+    {
+      "headline": "Thread on /v/ naming Burnout 3",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754981386",
+      "matched_game": "Burnout 3",
+      "matched_games": [
+        "Burnout 3"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 01:03 UTC"
+    },
     {
       "headline": "Le Mans 24 Hours PS2 Gameplay HD (PCSX2) DLSS 5",
       "source": "YouTube: xTimelessGaming",
@@ -154,17 +173,20 @@
       "timestamp": "2027-01-01 23:32 UTC"
     },
     {
-      "headline": "Thread on /v/ naming The Godfather",
+      "headline": "Thread on /v/ naming ICO, Shadow of the Colossus, God of War and 1 more",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754976939",
-      "matched_game": "The Godfather",
+      "matched_game": "ICO",
       "matched_games": [
+        "ICO",
+        "Shadow of the Colossus",
+        "God of War",
         "The Godfather"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "exact",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
