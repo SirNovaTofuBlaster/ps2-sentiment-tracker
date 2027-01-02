@@ -541,12 +541,16 @@
     "ok": true
   },
   "https://lemmy.world/feeds/c/games.xml?sort=New": {
+    "error": "HTTP 503",
+    "failing_since": "2027-01-02 00:18 UTC",
     "latest": "2027-01-01 23:04 UTC",
-    "ok": true
+    "ok": false
   },
   "https://lemmy.world/feeds/c/retrogaming.xml?sort=New": {
+    "error": "HTTP 503",
+    "failing_since": "2027-01-02 00:18 UTC",
     "latest": "2027-01-01 23:03 UTC",
-    "ok": true
+    "ok": false
   },
   "https://news.xbox.com/en-us/feed/": {
     "error": "HTTP 403",
@@ -675,7 +679,7 @@
     "ok": true
   },
   "https://www.nintendolife.com/feeds/latest": {
-    "latest": "2027-01-01 14:00 UTC",
+    "latest": "2027-01-02 00:00 UTC",
     "ok": true
   },
   "https://www.patreon.com/public-rss/80117?show=800722": {
@@ -695,7 +699,7 @@
     "ok": true
   },
   "https://www.pushsquare.com/feeds/latest": {
-    "latest": "2027-01-01 20:00 UTC",
+    "latest": "2027-01-02 00:00 UTC",
     "ok": true
   },
   "https://www.rockpapershotgun.com/feed/": {
