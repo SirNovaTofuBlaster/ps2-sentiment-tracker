@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 11:13:47 UTC",
+  "last_updated": "2027-01-02 11:25:35 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -54,17 +54,18 @@
       "timestamp": "2027-01-02 10:45 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Kingdom Hearts",
+      "headline": "Thread on /v/ naming Kingdom Hearts II and Kingdom Hearts",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/755000616",
-      "matched_game": "Kingdom Hearts",
+      "matched_game": "Kingdom Hearts II",
       "matched_games": [
+        "Kingdom Hearts II",
         "Kingdom Hearts"
       ],
       "match_score": 100,
-      "match_method": "fuzzy",
+      "match_method": "alias",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -9801,7 +9802,7 @@
       "views": 286273
     },
     {
-      "headline": "Thread on /vg/ naming Persona 4 and Crazy Taxi",
+      "headline": "Thread on /vg/ naming Persona 4, Crazy Taxi and Persona 3",
       "source": "4chan /vg/",
       "source_type": "4chan",
       "feed": "4chan:vg",
@@ -9809,7 +9810,8 @@
       "matched_game": "Persona 4",
       "matched_games": [
         "Persona 4",
-        "Crazy Taxi"
+        "Crazy Taxi",
+        "Persona 3"
       ],
       "match_score": 100,
       "match_method": "fuzzy",
@@ -92597,57 +92599,6 @@
       "sentiment": 50,
       "hype": 0,
       "timestamp": "2026-12-19 11:25 UTC"
-    },
-    {
-      "headline": "Los 26 de 2026: Onimusha Way of the Sword, puro espectáculo chulesco y precisión letal",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026353009/los-26-de-2026-onimusha-way-of-the-sword-puro-espectaculo-chulesco-y-precision-letal/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 11:23 UTC"
-    },
-    {
-      "headline": "Es un nuevo 'shooter' de extracción gratuito y promete un universo de pesadillas: así es Rules of Engagement",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026353008/es-un-nuevo-shooter-de-extraccion-gratuito-y-promete-un-universo-de-pesadillas-asi-es-rules-of-engagement/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 11:23 UTC"
-    },
-    {
-      "headline": "CD Projekt responde sobre Lady Gaga en The Witcher 4: 'El personaje siempre es lo primero'",
-      "source": "Vandal",
-      "source_type": "news",
-      "feed": "https://vandal.elespanol.com/xml.cgi",
-      "link": "https://vandal.elespanol.com/noticia/2026353007/cd-projekt-responde-sobre-lady-gaga-en-the-witcher-4-el-personaje-siempre-es-lo-primero/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 11:15 UTC"
     }
   ]
 }
