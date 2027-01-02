@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 07:54:38 UTC",
+  "last_updated": "2027-01-02 08:06:36 UTC",
   "total_tracked_feeds": 255,
   "items": [
     {
@@ -186,14 +186,15 @@
       "timestamp": "2027-01-02 05:00 UTC"
     },
     {
-      "headline": "Thread on /v/ naming Final Fantasy XII",
+      "headline": "Thread on /v/ naming Final Fantasy XII and Final Fantasy X",
       "source": "4chan /v/",
       "source_type": "4chan",
       "feed": "4chan:v",
       "link": "https://boards.4chan.org/v/thread/754990802",
       "matched_game": "Final Fantasy XII",
       "matched_games": [
-        "Final Fantasy XII"
+        "Final Fantasy XII",
+        "Final Fantasy X"
       ],
       "match_score": 100,
       "match_method": "alias",
@@ -343,6 +344,25 @@
       ],
       "match_score": 100,
       "match_method": "alias",
+      "matched_in": "body",
+      "is_remaster_rumor": false,
+      "is_digital_only": false,
+      "sentiment": null,
+      "hype": 0,
+      "timestamp": "2027-01-02 04:04 UTC"
+    },
+    {
+      "headline": "Thread on /v/ naming Persona 4",
+      "source": "4chan /v/",
+      "source_type": "4chan",
+      "feed": "4chan:v",
+      "link": "https://boards.4chan.org/v/thread/754988974",
+      "matched_game": "Persona 4",
+      "matched_games": [
+        "Persona 4"
+      ],
+      "match_score": 100,
+      "match_method": "fuzzy",
       "matched_in": "body",
       "is_remaster_rumor": false,
       "is_digital_only": false,
@@ -92714,95 +92734,6 @@
       "sentiment": null,
       "hype": 0,
       "timestamp": "2026-12-19 08:09 UTC"
-    },
-    {
-      "headline": "HistoricNerd Live: 32X Homebrew",
-      "source": "YouTube: HistoricNerd",
-      "source_type": "youtube",
-      "feed": "youtube:https://www.youtube.com/@historicnerd",
-      "link": "https://www.youtube.com/watch?v=x2sf-dQqwNM",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:05 UTC",
-      "views": 227
-    },
-    {
-      "headline": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:00 UTC"
-    },
-    {
-      "headline": "What are we all playing this weekend?",
-      "source": "Rock Paper Shotgun Latest Articles Feed",
-      "source_type": "news",
-      "feed": "https://www.rockpapershotgun.com/feed/",
-      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:00 UTC"
-    },
-    {
-      "headline": "Dirt Dash  Namco’s Forgotten Arcade Racing Gem",
-      "source": "YouTube: John Riggs (Rigg'd Games)",
-      "source_type": "youtube",
-      "feed": "youtube:UC8cZ9g1sopNc50D9NqVBbug",
-      "link": "https://www.youtube.com/shorts/qRoS65ubu-U",
-      "matched_game": null,
-      "matched_games": [],
-      "match_score": 0,
-      "match_method": null,
-      "matched_in": null,
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": 50,
-      "hype": 0,
-      "timestamp": "2026-12-19 08:00 UTC",
-      "views": 824
-    },
-    {
-      "headline": "Thread on /v/ naming Resident Evil 4",
-      "source": "4chan /v/",
-      "source_type": "4chan",
-      "feed": "4chan:v",
-      "link": "https://boards.4chan.org/v/thread/754176043",
-      "matched_game": "Resident Evil 4",
-      "matched_games": [
-        "Resident Evil 4"
-      ],
-      "match_score": 100,
-      "match_method": "alias",
-      "matched_in": "body",
-      "is_remaster_rumor": false,
-      "is_digital_only": false,
-      "sentiment": null,
-      "hype": 0,
-      "timestamp": "2026-12-19 07:58 UTC"
     }
   ]
 }
