@@ -1,0 +1,172 @@
+{
+  "fetched_at": "2027-01-02T14:29:36Z",
+  "what": "Asking prices of used Buy It Now listings still for sale on eBay. Not sold prices.",
+  "source": "eBay Browse API",
+  "markets": {
+    "EBAY_US": {
+      "label": "US",
+      "site": "www.ebay.com",
+      "currency": "USD"
+    },
+    "EBAY_GB": {
+      "label": "UK",
+      "site": "www.ebay.co.uk",
+      "currency": "GBP"
+    },
+    "EBAY_DE": {
+      "label": "DE",
+      "site": "www.ebay.de",
+      "currency": "EUR"
+    },
+    "EBAY_FR": {
+      "label": "FR",
+      "site": "www.ebay.fr",
+      "currency": "EUR"
+    },
+    "EBAY_IT": {
+      "label": "IT",
+      "site": "www.ebay.it",
+      "currency": "EUR"
+    },
+    "EBAY_ES": {
+      "label": "ES",
+      "site": "www.ebay.es",
+      "currency": "EUR"
+    }
+  },
+  "searches_used": 1,
+  "stopped_early": "",
+  "games": [
+    {
+      "title": "International Superstar Soccer",
+      "level": "normal",
+      "search": "international superstar soccer",
+      "queries": [
+        "international superstar soccer"
+      ],
+      "left_out_if_named": [
+        "international superstar soccer 2",
+        "international superstar soccer 2002",
+        "international superstar soccer 3"
+      ],
+      "markets": {
+        "EBAY_GB": {
+          "search_url": "https://www.ebay.co.uk/sch/i.html?_nkw=international%20superstar%20soccer%20ps2&_sacat=139973&LH_ItemCondition=2750%7C3000%7C4000%7C5000&LH_BIN=1&LH_PrefLoc=1",
+          "currency": "GBP",
+          "status": "ok",
+          "platform_filter": "item_specific",
+          "on_ebay": 67,
+          "fetched": 67,
+          "truncated": false,
+          "counted": 36,
+          "skipped": {
+            "other_game": 28,
+            "other_platform": 3
+          },
+          "skipped_examples": {
+            "other_game": [
+              "Sony Playstation 2 Games, All £1.99 Each With Free Postage, Discs Only",
+              "PS2 GAMES",
+              "PS2 GAMES",
+              "PS2 PLAYSTATION 2 GAMES BUNDLE - Retro Classic Original RARE PAL",
+              "International Superstar Soccer 2 - PlayStation 2 PS2 | TheGameWorld"
+            ],
+            "other_platform": [
+              "International Superstar Soccer PS1 Playstation 1 Video Game Original UK Release",
+              "39802 International Superstar Soccer Pro - Sony PS1 Playstation 1 (1997) SLES 00",
+              "International Superstar Soccer PS1 Playstation 1 Video Game Original UK Release"
+            ]
+          },
+          "lowest": 1.69,
+          "median": 6.52,
+          "postage_known": 36,
+          "median_postage": 1.4,
+          "confirmed_counted": 10,
+          "confirmed_median": 4.86,
+          "listings": [
+            {
+              "title": "INTERNATIONAL SUPERSTAR SOCCER PLAYSTATION 2 PS2 PAL GAME COMPLETE PREOWNED",
+              "price": 1.69,
+              "postage": 1.85,
+              "condition": "Very Good",
+              "listed": "2025-02-26T18:19:12.000Z",
+              "url": "https://www.ebay.co.uk/itm/335833780986"
+            },
+            {
+              "title": "Konami International Superstar Soccer PS2 PAL (SLES-50339)",
+              "price": 2.0,
+              "postage": 2.7,
+              "condition": "Good",
+              "listed": "2026-07-27T18:55:15.000Z",
+              "url": "https://www.ebay.co.uk/itm/336711742261"
+            },
+            {
+              "title": "ISS INTERNATIONAL SUPERSTAR SOCCER (PLAYSTATION 2) HARD TO FIND",
+              "price": 2.77,
+              "postage": 2.7,
+              "condition": "Very Good",
+              "listed": "2026-03-22T09:00:27.000Z",
+              "url": "https://www.ebay.co.uk/itm/397746231357"
+            },
+            {
+              "title": "International SuperStar Soccer - Playstation 2 Game Complete With Manual",
+              "price": 2.99,
+              "postage": 1.99,
+              "condition": "Very Good",
+              "listed": "2026-12-02T21:21:40.000Z",
+              "url": "https://www.ebay.co.uk/itm/257882768489"
+            },
+            {
+              "title": "PS2 Game : International Superstar Soccer",
+              "price": 3.31,
+              "postage": 2.7,
+              "condition": "Good",
+              "listed": "2026-05-24T21:56:44.000Z",
+              "url": "https://www.ebay.co.uk/itm/267679735836"
+            },
+            {
+              "title": "International Superstar Soccer Play Station 2",
+              "price": 3.31,
+              "postage": 2.7,
+              "condition": "Very Good",
+              "listed": "2026-09-10T15:35:37.000Z",
+              "url": "https://www.ebay.co.uk/itm/267781537644"
+            },
+            {
+              "title": "PS2 Game - International Superstar Soccer - FREE 1 DAY SHIPPING",
+              "price": 3.92,
+              "postage": 0.0,
+              "condition": "Very Good",
+              "listed": "2026-01-05T16:36:40.000Z",
+              "url": "https://www.ebay.co.uk/itm/187918216881"
+            },
+            {
+              "title": "Konami International Superstar Soccer PS2 PAL Manual Included",
+              "price": 4.38,
+              "postage": 2.7,
+              "condition": "Good",
+              "listed": "2026-11-27T08:44:23.000Z",
+              "url": "https://www.ebay.co.uk/itm/147700359162"
+            },
+            {
+              "title": "International Superstar Soccer Game Sony PlayStation 2 Complete With Manual",
+              "price": 4.38,
+              "postage": 2.7,
+              "condition": "Very Good",
+              "listed": "2026-08-23T15:34:30.000Z",
+              "url": "https://www.ebay.co.uk/itm/168633857255"
+            },
+            {
+              "title": "PS2 Game - International Superstar Soccer - Manual Included",
+              "price": 4.38,
+              "postage": 1.8,
+              "condition": "Very Good",
+              "listed": "2026-09-06T18:24:58.000Z",
+              "url": "https://www.ebay.co.uk/itm/366652871303"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
